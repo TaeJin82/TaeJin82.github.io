@@ -931,12 +931,12 @@
       <div class="mt-12">
         <label class="field-label" for="modelSelect">사용 모델</label>
         <select id="modelSelect" onchange="toggleCustomModelInput()">
-          <option value="gemini-2.5-flash">gemini-2.5-flash (기본·빠르고 정확함)</option>
-          <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite (초경량)</option>
-          <option value="gemini-2.5-pro">gemini-2.5-pro (심화 계산·추론)</option>
+          <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (기본·최신 권장)</option>
+          <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite (경량 모델)</option>
+          <option value="gemini-3.5-pro">gemini-3.5-pro (심화 계산·추론)</option>
           <option value="custom">직접 입력...</option>
         </select>
-        <input type="text" id="customModelInput" class="mt-8 hidden" placeholder="예: gemini-2.5-flash-lite" />
+        <input type="text" id="customModelInput" class="mt-8 hidden" placeholder="예: gemini-3.5-flash-lite" />
       </div>
       <div class="toggle-row mt-12">
         <label style="display:flex;align-items:center;gap:6px;cursor:pointer;">
@@ -963,7 +963,15 @@
       <button class="close-x" onclick="closeModal('dataModal')">×</button>
     </div>
     <div class="modal-body">
-      <div style="font-weight:800;font-size:14px;margin-bottom:6px;">1. JSON 파일 업로드 (복수 선택 가능)</div>
+      <div style="background:var(--primary-bg);border:1px solid #bfdbfe;border-radius:10px;padding:10px 12px;margin-bottom:14px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <div style="font-size:13px;font-weight:700;color:var(--primary);" id="ghSyncStatus">☁️ GitHub 저장소 자동 동기화 대기 중</div>
+          <button class="mini-btn primary" onclick="syncFromGitHub(true)">🔄 다시 불러오기</button>
+        </div>
+        <div class="muted" style="font-size:12px;margin-top:4px;">GitHub 저장소에 <code>index.html</code>, <code>exams.json</code>, 기출 <code>.json</code> 파일을 함께 올리면 PC·아이폰 모두에서 자동으로 불러옵니다.</div>
+      </div>
+
+      <div style="font-weight:800;font-size:14px;margin-bottom:6px;">1. 수동 JSON 파일 업로드 (현재 기기만 저장)</div>
       <input type="file" id="jsonFileInput" accept=".json,application/json" multiple onchange="handleFileUpload(event)" />
       <div class="muted mt-8">※ 같은 ID의 문제는 자동으로 덮어쓰기(중복 방지)되며, 새 회차는 기존 데이터에 누적 추가됩니다.</div>
 
@@ -1095,6 +1103,81 @@ function loadState() {
 
   updateAiStatusUI();
   renderHome();
+  syncFromGitHub(false);
+}
+
+// ==================== GITHUB PAGES AUTO-SYNC ====================
+const FALLBACK_EXAM_FILES = [
+  "자동차정비기능장_20110417.json",
+  "자동차정비기능장_20120722.json",
+  "자동차정비기능장_20130414.json",
+  "자동차정비기능장_20130721.json",
+  "자동차정비기능장_20140406.json",
+  "자동차정비기능장_20140720.json",
+  "자동차정비기능장_20150404.json",
+  "자동차정비기능장_20150719.json",
+  "자동차정비기능장_20180331.json"
+];
+
+async function syncFromGitHub(manual = false) {
+  const statusEl = document.getElementById("ghSyncStatus");
+  if (location.protocol === "file:") {
+    if (statusEl) statusEl.textContent = "💻 로컬 파일 모드 (GitHub에 올리면 자동 동기화됩니다)";
+    return;
+  }
+  if (statusEl) statusEl.textContent = "☁️ GitHub 저장소에서 기출문제 확인 중...";
+
+  const bust = Date.now();
+  let fileList = [];
+  try {
+    const manifestRes = await fetch(`./exams.json?v=${bust}`, { cache: "no-store" });
+    if (manifestRes.ok) {
+      const parsed = await manifestRes.json();
+      if (Array.isArray(parsed)) {
+        fileList = parsed.map(String).filter(Boolean);
+      }
+    }
+  } catch (e) {
+    console.warn("exams.json fetch skipped:", e);
+  }
+
+  if (fileList.length === 0) {
+    fileList = [...FALLBACK_EXAM_FILES];
+  }
+
+  let loadedFiles = 0;
+  let loadedQuestions = [];
+
+  for (const filename of fileList) {
+    try {
+      const url = encodeURI(`./${filename}`) + `?v=${bust}`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) continue;
+      const data = await res.json();
+      const normalized = normalizeImportedData(data);
+      if (normalized.length > 0) {
+        loadedFiles++;
+        loadedQuestions.push(...normalized);
+      }
+    } catch (e) {
+      console.warn(`Failed to load ${filename}:`, e);
+    }
+  }
+
+  if (loadedQuestions.length > 0) {
+    // Remove default sample questions once real GitHub exams are loaded
+    const existingReal = allQuestions.filter(q => !String(q.id).startsWith("sample-"));
+    const map = new Map(existingReal.map(q => [q.id, q]));
+    loadedQuestions.forEach(q => map.set(q.id, q));
+    allQuestions = [...map.values()];
+    saveQuestions();
+    renderHome();
+    if (statusEl) statusEl.textContent = `✅ GitHub 자동 로드 완료 (${loadedFiles}개 파일 · ${loadedQuestions.length}문항)`;
+    if (manual) showToast(`GitHub에서 ${loadedFiles}개 파일(${loadedQuestions.length}문항)을 불러왔습니다!`);
+  } else {
+    if (statusEl) statusEl.textContent = "ℹ️ 저장소에 연결된 JSON 기출 파일이 아직 없습니다";
+    if (manual) showToast("저장소에서 기출 JSON 파일을 찾지 못했습니다.");
+  }
 }
 
 function saveQuestions() {
@@ -1634,10 +1717,18 @@ function reviewExamResult(onlyWrong, startIndex = 0) {
 }
 
 // ==================== GEMINI AI INTEGRATION ====================
+const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
+const DEPRECATED_MODELS = new Set(["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-pro"]);
+
 function getAiConfig() {
+  let savedModel = (localStorage.getItem(KEYS.AI_MODEL) || "").trim();
+  if (!savedModel || DEPRECATED_MODELS.has(savedModel)) {
+    savedModel = DEFAULT_GEMINI_MODEL;
+    localStorage.setItem(KEYS.AI_MODEL, savedModel);
+  }
   return {
     apiKey: (localStorage.getItem(KEYS.AI_KEY) || "").trim(),
-    model: (localStorage.getItem(KEYS.AI_MODEL) || "gemini-2.5-flash").trim(),
+    model: savedModel,
     auto: localStorage.getItem(KEYS.AI_AUTO) !== "false"
   };
 }
@@ -1669,7 +1760,7 @@ function toggleCustomModelInput() {
 function saveAiSettings() {
   const key = document.getElementById("apiKeyInput").value.trim();
   const sel = document.getElementById("modelSelect").value;
-  const model = sel === "custom" ? (document.getElementById("customModelInput").value.trim() || "gemini-2.5-flash") : sel;
+  const model = sel === "custom" ? (document.getElementById("customModelInput").value.trim() || DEFAULT_GEMINI_MODEL) : sel;
   const auto = document.getElementById("modalAutoAiCheck").checked;
 
   localStorage.setItem(KEYS.AI_KEY, key);

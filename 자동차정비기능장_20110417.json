@@ -1,0 +1,963 @@
+[
+  {
+    "id": "20110417-01",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 1,
+    "question": "엔진 냉각수가 비등점이 낮아져 냉각수 내에 기포가 발생되어 물 펌프의 임펠러 및 펌프 몸체를 손상시킬 수 있는 현상을 무엇이라 하는가?",
+    "options": [
+      "캐비테이션(cavitation)",
+      "퍼컬레이션(percolation)",
+      "베이퍼 록(vapor lock)",
+      "헤지테이션(hesitation)"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "냉각수 내 국부적인 압력 저하로 비등점이 낮아져 기포가 발생하고, 이 기포가 고압부에서 급격히 붕괴하면서 발생하는 충격압으로 물 펌프 임펠러나 실린더 라이너 외벽을 침식·손상시키는 현상을 캐비테이션(공동현상)이라고 합니다."
+  },
+  {
+    "id": "20110417-02",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 2,
+    "question": "직접분사방식(GDI)을 간접분사방식과 비교했을 때 단점은?",
+    "options": [
+      "연료분사압력이 상대적으로 낮다.",
+      "희박혼합기 모드에서는 $\\text{NO}_x$의 발생량이 현저하게 증가한다.",
+      "분사밸브의 작동전압이 너무 낮다.",
+      "내부 냉각효과가 너무 낮다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "GDI 엔진은 초희박 연소(성층 연소) 시 공기과잉률이 높아 기존 삼원촉매만으로 질소산화물($\\text{NO}_x$)을 환원하기 어렵고 발생량이 증가하는 단점이 있습니다. 또한 분사압력과 작동전압은 간접분사(MPI)보다 높으며, 연소실 내 직접 기화로 내부 냉각효과가 우수합니다."
+  },
+  {
+    "id": "20110417-03",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 3,
+    "question": "실린더에 건식 라이너를 사용할 때의 특징으로 가장 거리가 먼 것은?",
+    "options": [
+      "실린더 블록의 강성이 저하된다.",
+      "일체형의 실린더가 마모된 경우에 사용한다.",
+      "가솔린 엔진에 많이 사용한다.",
+      "실린더 블록의 구조가 복잡하다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "건식 라이너는 실린더 블록에 압입되어 냉각수와 직접 닿지 않으므로 실린더 블록의 강성이 높습니다. 강성이 저하되는 것은 습식 라이너의 특징입니다."
+  },
+  {
+    "id": "20110417-04",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 4,
+    "question": "고속 디젤 엔진의 기본 사이클은?",
+    "options": [
+      "정적 사이클",
+      "정압 사이클",
+      "등온 사이클",
+      "복합 사이클"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "고속 디젤 엔진은 정적 연소와 정압 연소가 결합된 복합 사이클(사바테 사이클)을 기본 사이클로 합니다. (가솔린=정적 사이클, 저속 디젤=정압 사이클)"
+  },
+  {
+    "id": "20110417-05",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 5,
+    "question": "전자제어 연료 분사방식의 엔진에 사용되는 센서 중 서미스터(thermistor) 소자를 이용한 센서는?",
+    "options": [
+      "냉각수온센서, 산소센서",
+      "흡기온센서, 대기압센서",
+      "대기압센서, 스로틀포지션센서",
+      "냉각수온센서, 흡기온센서"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "온도를 감지하는 냉각수온센서(WTS)와 흡기온센서(ATS)는 온도가 올라갈수록 저항이 감소하는 부특성 서미스터(NTC) 소자를 사용합니다."
+  },
+  {
+    "id": "20110417-06",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 6,
+    "question": "연소에 있어서 공연비란 무엇을 의미하는가?",
+    "options": [
+      "배기 중에 포함되는 산소량",
+      "흡입공기량과 연료량의 중량비",
+      "배기공기체적과 연료량의 비",
+      "흡입공기량과 연료체적의 비"
+    ],
+    "answer": 1,
+    "formula": "$\\text{공연비}(A/F) = \\frac{\\text{흡입공기 중량}}{\\text{연료 중량}}$",
+    "explanation": "공연비(Air-Fuel Ratio)는 체적비가 아니라 흡입공기량과 연료량의 '중량비(질량비)'를 의미합니다. 가솔린의 이론 공연비는 약 14.7:1입니다."
+  },
+  {
+    "id": "20110417-07",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 7,
+    "question": "4행정 사이클 가솔린엔진에서 제동마력이 $53\\text{ PS}$, 실린더 수는 2개, 회전수가 $3600\\text{ rpm}$일 때 평균유효압력을 $9\\text{ kgf/cm}^2$이라고 하면 실린더 내경은? (단, 피스톤 행정 : 실린더 내경 $= 1.03 : 1$이다.)",
+    "options": [
+      "약 $8.12\\text{ cm}$",
+      "약 $8.74\\text{ cm}$",
+      "약 $9.00\\text{ cm}$",
+      "약 $9.70\\text{ cm}$"
+    ],
+    "answer": 3,
+    "formula": "$P_b = \\frac{P_m \\cdot A \\cdot S \\cdot N \\cdot z}{4500 \\times 2},\\quad S = 1.03D$",
+    "explanation": "단위를 맞추어($S$를 $\\text{m}$로 환산하기 위해 $100$으로 나눔) 식을 정리하면:\n$$53 = \\frac{9 \\times \\frac{\\pi}{4} D^2 \\times \\frac{1.03 D}{100} \\times 3600 \\times 2}{4500 \\times 2}$$\n$$D^3 = \\frac{53 \\times 9000 \\times 100}{9 \\times 0.7854 \\times 1.03 \\times 7200} \\approx 910.42$$\n따라서 $D = \\sqrt[3]{910.42} \\approx 9.69\\text{ cm} \\approx 9.70\\text{ cm}$입니다."
+  },
+  {
+    "id": "20110417-08",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 8,
+    "question": "가솔린 기관의 연료분사 장치에서 흡기관의 절대압력과 기관의 회전수로부터 흡입공기량을 간접적으로 계량하는 방식은?",
+    "options": [
+      "MAP센서방식",
+      "핫 와이어식",
+      "핫 필름식",
+      "메저링 플레이트식"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "속도-밀도(Speed-Density) 방식인 MAP 센서 방식은 흡기 다기관의 절대압력(밀도)과 엔진 회전수(속도)를 이용해 흡입공기량을 간접 계량합니다."
+  },
+  {
+    "id": "20110417-09",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 9,
+    "question": "전자제어 가솔린 기관에서 속도-밀도 방식의 공기유량센서가 직접 계측하는 것은?",
+    "options": [
+      "흡기관의 압력",
+      "흡기관의 유속",
+      "흡입공기의 질량유량",
+      "흡입공기의 체적유량"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "속도-밀도 방식(MAP 센서)은 흡기 다기관 내부의 절대압력을 직접 계측하고, 이를 바탕으로 흡입공기량을 간접 산출합니다."
+  },
+  {
+    "id": "20110417-10",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 10,
+    "question": "열효율이 $32\\%$, 출력이 $70\\text{ PS}$, 사용연료의 저위발열량이 $10,500\\text{ kcal/kg}$인 기관의 1시간 동안 연료 소비량은?",
+    "options": [
+      "약 $1.32\\text{ kg/h}$",
+      "약 $4.21\\text{ kg/h}$",
+      "약 $13.2\\text{ kg/h}$",
+      "약 $42.1\\text{ kg/h}$"
+    ],
+    "answer": 2,
+    "formula": "$\\eta = \\frac{632.3 \\times P}{B \\times H_l} \\Rightarrow B = \\frac{632.3 \\times P}{\\eta \\times H_l}$",
+    "explanation": "$1\\text{ PS}\\cdot\\text{h} = 632.3\\text{ kcal}$이므로 1시간당 연료 소비량 $B$는:\n$$B = \\frac{632.3 \\times 70}{0.32 \\times 10500} = \\frac{44261}{3360} \\approx 13.17\\text{ kg/h} \\approx 13.2\\text{ kg/h}$$"
+  },
+  {
+    "id": "20110417-11",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 11,
+    "question": "피스톤과 실린더의 간극을 측정할 때 피스톤의 어느 부분에서 측정하여 피스톤과 실린더의 간극을 측정하는가?",
+    "options": [
+      "피스톤 헤드부",
+      "피스톤 보스부",
+      "피스톤링 홈부",
+      "피스톤 스커트부"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "피스톤 헤드부는 열팽창을 고려해 지름이 작게 설계되어 있으므로, 실제 실린더 벽과 접촉해 안내 역할을 하는 피스톤 스커트부(핀 구멍과 직각 방향)에서 간극을 측정합니다."
+  },
+  {
+    "id": "20110417-12",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 12,
+    "question": "압축비가 $9:1$인 오토사이클 기관의 열효율은? (단, $k=1.4$이다.)",
+    "options": [
+      "약 $35\\%$",
+      "약 $45\\%$",
+      "약 $58\\%$",
+      "약 $66\\%$"
+    ],
+    "answer": 2,
+    "formula": "$\\eta_{\\text{otto}} = 1 - \\frac{1}{\\varepsilon^{k-1}}$",
+    "explanation": "압축비 $\\varepsilon = 9$, 비열비 $k = 1.4$를 대입하면:\n$$\\eta = 1 - \\frac{1}{9^{1.4-1}} = 1 - \\frac{1}{9^{0.4}} \\approx 1 - \\frac{1}{2.408} \\approx 0.585 = 58.5\\% \\approx 58\\%$$"
+  },
+  {
+    "id": "20110417-13",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 13,
+    "question": "디젤기관의 분사장치에서 고압의 연료가 노즐에서 분사될 때 3대 구비요건 중 거리가 먼 것은?",
+    "options": [
+      "관통력",
+      "희석도",
+      "미립화",
+      "분포"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "디젤 연료 분무의 3대 구비요건은 관통력, 미립화(무화), 분포(분산)입니다. 희석도는 해당하지 않습니다."
+  },
+  {
+    "id": "20110417-14",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 14,
+    "question": "대체 연료 중의 하나인 메탄올의 특징을 가솔린 연료와 비교하여 나타낸 것 중 틀린 것은?",
+    "options": [
+      "일반적인 CO, HC가 감소된다.",
+      "흡습성이 커서 층 분리 현상이 나타난다.",
+      "이론 공연비가 커서 유리하다.",
+      "연료계통이 부식, 용해 등의 문제가 있다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "메탄올은 분자 내에 산소를 포함하고 있어 이론 공연비가 약 6.4:1로 가솔린(14.7:1)보다 훨씬 작습니다. 발열량도 가솔린의 절반 수준이어서 연료 소비량이 많아집니다."
+  },
+  {
+    "id": "20110417-15",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 15,
+    "question": "디젤 배기가스 전처리장치 적용방식에 속하지 않는 것은?",
+    "options": [
+      "과급기제어",
+      "PM포집제어",
+      "가변 및 다밸브 제어",
+      "커먼레일 분사제어"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "PM 포집제어(DPF)는 연소 후 배출되는 배기가스를 정화하는 '후처리장치'에 해당합니다. 과급기, 가변밸브, 커먼레일 분사제어는 연소 자체를 개선하는 전처리 방식입니다."
+  },
+  {
+    "id": "20110417-16",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 16,
+    "question": "윤활유 첨가제로 사용되는 것을 보기에서 모두 고른 것은?\n[보기]\na. 점도지수 향상제  b. 유동점 강하제  c. 탄화 방지제\nd. 산화 향상제      e. 기포 방지제    f. 유성 향상제",
+    "options": [
+      "a - b - c - e - f",
+      "a - b - c - d - f",
+      "a - b - e - f",
+      "a - b - c - d - e - f"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "윤활유 첨가제에는 산화 '방지제'가 사용되며, 산화를 촉진하는 '산화 향상제(d)'는 사용되지 않습니다. 따라서 d를 제외한 a, b, c, e, f가 정답입니다."
+  },
+  {
+    "id": "20110417-17",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 17,
+    "question": "기관에서 배기장치의 기능으로 틀린 것은?",
+    "options": [
+      "배출가스의 강한 충격음을 완화시킨다.",
+      "배기가스가 유출되는 데 큰 저항을 주지 않도록 한다.",
+      "배기가스가 차실 내로 유입되지 않게 한다.",
+      "소음기가 설치되어 배기가스의 유해물질을 저감시킨다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "소음기(머플러)는 배기가스의 압력과 온도를 낮추어 배기 소음을 줄이는 장치이며, 유해물질(CO, HC, NOx)을 저감시키는 장치는 촉매변환기입니다."
+  },
+  {
+    "id": "20110417-18",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차엔진",
+    "num": 18,
+    "question": "LPG(액화석유가스)의 특성이 아닌 것은?",
+    "options": [
+      "순수한 LPG는 무색, 무취, 무미이다.",
+      "액체 LPG는 물보다 가벼우나 기체 LPG는 공기보다 무겁다.",
+      "액체 LPG는 기화할 때 약 250배 팽창한다.",
+      "가솔린의 옥탄가가 LPG의 옥탄가보다 높다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "LPG는 옥탄가가 약 100~110 정도로 일반 가솔린(약 91~94)보다 옥탄가가 높아 노킹에 강합니다."
+  },
+  {
+    "id": "20110417-19",
+    "exam": "2011년 04월 17일",
+    "subject": "공업경영",
+    "num": 19,
+    "question": "품질코스트(quality cost)를 예방코스트, 실패코스트, 평가코스트로 분류할 때, 다음 중 실패코스트(failure cost)에 속하는 것이 아닌 것은?",
+    "options": [
+      "시험 코스트",
+      "불량대책 코스트",
+      "재가공 코스트",
+      "설계변경 코스트"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "시험 코스트와 검사 코스트는 제품이 품질 기준에 맞는지 확인하는 '평가코스트(Appraisal Cost)'에 속합니다."
+  },
+  {
+    "id": "20110417-20",
+    "exam": "2011년 04월 17일",
+    "subject": "공업경영",
+    "num": 20,
+    "question": "로트 크기 $1000$, 부적합품률이 $15\\%$인 로트에서 $5$개의 랜덤 시료 중에서 발견된 부적합품 수가 $1$개일 확률을 이항분포로 계산하면 약 얼마인가?",
+    "options": [
+      "$0.1648$",
+      "$0.3915$",
+      "$0.6085$",
+      "$0.8352$"
+    ],
+    "answer": 1,
+    "formula": "$P(X=x) = \\binom{n}{x} p^x (1-p)^{n-x}$",
+    "explanation": "$n=5, p=0.15, x=1$을 이항분포 공식에 대입하면:\n$$P(X=1) = \\binom{5}{1} (0.15)^1 (0.85)^4 = 5 \\times 0.15 \\times 0.5220 = 0.3915$$"
+  },
+  {
+    "id": "20110417-21",
+    "exam": "2011년 04월 17일",
+    "subject": "공업경영",
+    "num": 21,
+    "question": "다음 검사의 종류 중 검사공정에 의한 분류에 해당되지 않는 것은?",
+    "options": [
+      "수입검사",
+      "출하검사",
+      "출장검사",
+      "공정검사"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "검사공정(단계)에 의한 분류는 수입검사, 공정검사, 최종(제품)검사, 출하검사 등입니다. 출장검사는 '검사장소'에 의한 분류(정위치검사, 순회검사, 출장검사)에 해당합니다."
+  },
+  {
+    "id": "20110417-22",
+    "exam": "2011년 04월 17일",
+    "subject": "공업경영",
+    "num": 22,
+    "question": "다음 중 계량값 관리도에 해당되는 것은?",
+    "options": [
+      "$c$ 관리도",
+      "$nP$ 관리도",
+      "$R$ 관리도",
+      "$u$ 관리도"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "계량값 관리도에는 $\\bar{X}-R$, $\\tilde{X}-R$, $X-Rs$, $R$ 관리도 등이 있으며, $p, np, c, u$ 관리도는 모두 계수값 관리도입니다."
+  },
+  {
+    "id": "20110417-23",
+    "exam": "2011년 04월 17일",
+    "subject": "공업경영",
+    "num": 23,
+    "question": "그림과 같은 계획공정도(Network)에서 주공정(주공점)은? (단, 화살표 아래의 숫자는 활동시간을 나타낸 것이다.)\n[경로 정보: ①→②(10), ①→③(15), ②→⑤(20), ②→④(8), ③→④(더미 0), ④→⑤(14), ⑤→⑥(12), ③→⑥(30)]",
+    "options": [
+      "① - ③ - ⑥",
+      "① - ② - ⑤ - ⑥",
+      "① - ② - ④ - ⑤ - ⑥",
+      "① - ③ - ④ - ⑤ - ⑥"
+    ],
+    "answer": 0,
+    "formula": "",
+    "image": "data:image/webp;base64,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",
+    "explanation": "각 경로별 총 소요시간을 계산하면:\n- ①-③-⑥: $15 + 30 = 45$ (최장 경로 = 주공정)\n- ①-②-⑤-⑥: $10 + 20 + 12 = 42$\n- ①-②-④-⑤-⑥: $10 + 8 + 14 + 12 = 44$\n- ①-③-④-⑤-⑥: $15 + 0 + 14 + 12 = 41$\n따라서 소요시간이 가장 긴 ①-③-⑥이 주공정(Critical Path)입니다."
+  },
+  {
+    "id": "20110417-24",
+    "exam": "2011년 04월 17일",
+    "subject": "공업경영",
+    "num": 24,
+    "question": "Ralph M. Barnes 교수가 제시한 동작경제의 원칙 중 작업장 배치에 관한 원칙(Arrangement of the workplace)에 해당되지 않는 것은?",
+    "options": [
+      "가급적이면 낙하식 운반방법을 이용한다.",
+      "모든 공구나 재료는 지정된 위치에 있도록 한다.",
+      "충분한 조명을 하여 작업자가 잘 볼 수 있도록 한다.",
+      "가급적 용이하고 자연스런 리듬을 타고 일할 수 있도록 작업을 구성하여야 한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "자연스러운 리듬을 타고 일할 수 있도록 작업을 구성하는 것은 '신체 사용에 관한 원칙'에 해당합니다."
+  },
+  {
+    "id": "20110417-25",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 25,
+    "question": "주행 중 기관을 급가속 하였을 때 기관의 회전은 상승하나 차량의 속도가 증가하지 않으면 그 원인으로 적합한 것은?",
+    "options": [
+      "릴리스 포크가 마멸되었다.",
+      "파일럿 베어링이 마모되었다.",
+      "클러치 스프링의 장력이 감소되었다.",
+      "클러치 페달의 유격이 규정보다 크다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "엔진 회전수만 올라가고 차속이 증가하지 않는 현상은 '클러치 미끄럼'입니다. 클러치 스프링의 장력이 감소하거나 페이싱 마모, 페달 유격이 과소(없음)일 때 발생합니다."
+  },
+  {
+    "id": "20110417-26",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 26,
+    "question": "사이드슬립 시험결과 왼쪽 바퀴가 바깥쪽으로 $4\\text{ mm}$, 오른쪽 바퀴는 안쪽으로 $6\\text{ mm}$ 움직일 때 전체 미끄럼량은?",
+    "options": [
+      "안쪽으로 $1\\text{ mm}$",
+      "안쪽으로 $2\\text{ mm}$",
+      "바깥쪽으로 $1\\text{ mm}$",
+      "바깥쪽으로 $2\\text{ mm}$"
+    ],
+    "answer": 0,
+    "formula": "$S = \\frac{\\text{좌측} + \\text{우측}}{2}$",
+    "explanation": "바깥쪽을 $(+)$, 안쪽을 $(-)$로 두고 좌우 평균 미끄럼량을 구하면:\n$$S = \\frac{(+4) + (-6)}{2} = \\frac{-2}{2} = -1\\text{ mm}$$\n즉, 안쪽(IN)으로 $1\\text{ mm}$입니다."
+  },
+  {
+    "id": "20110417-27",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 27,
+    "question": "전자제어 자동변속기에서 컴퓨터 제어장치(TCU)에 입력되는 각 부품 신호와 거리가 먼 것은?",
+    "options": [
+      "펄스 제네레이터 신호",
+      "시프트 솔레노이드 신호",
+      "스로틀포지션센서 신호",
+      "유온센서 신호"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "시프트 솔레노이드 밸브는 TCU가 제어 명령을 내보내는 '출력 요소(액추에이터)'입니다."
+  },
+  {
+    "id": "20110417-28",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 28,
+    "question": "주행속도 $90\\text{ km/h}$의 자동차에 브레이크를 작용시켰을 때 정지거리는? (단, 차륜과 도로면의 마찰 계수는 $0.2$이다.)",
+    "options": [
+      "$45\\text{ m}$",
+      "$90\\text{ m}$",
+      "$159\\text{ m}$",
+      "$180\\text{ m}$"
+    ],
+    "answer": 2,
+    "formula": "$S = \\frac{V^2}{254\\mu}$",
+    "explanation": "$V = 90\\text{ km/h}, \\mu = 0.2$를 제동거리 공식에 대입하면:\n$$S = \\frac{90^2}{254 \\times 0.2} = \\frac{8100}{50.8} \\approx 159.45\\text{ m} \\approx 159\\text{ m}$$"
+  },
+  {
+    "id": "20110417-29",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 29,
+    "question": "유량 제어식 전자제어 동력 조향장치의 파워 실린더 작동압을 제어하는 방법으로 알맞은 것은?",
+    "options": [
+      "솔레노이드 밸브가 열리면 고압측 오일이 드레인에 연결되어 있는 저압측과 통해 작동압이 저하하여 배력작용이 감소",
+      "솔레노이드 밸브가 열리면 저압측 오일이 드레인에 연결되어 있는 고압측과 통해 작동압이 증가하여 배력작용이 증가",
+      "솔레노이드 밸브가 닫히면 고압측 오일이 드레인에 연결되어 있는 저압측과 통해 작동압이 저하하여 배력작용이 감소",
+      "솔레노이드 밸브가 닫히면 저압측 오일이 드레인에 연결되어 있는 고압측과 통해 작동압이 증가하여 배력작용이 증가"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "고속 주행 시 솔레노이드 밸브가 열리면 고압측 오일 일부가 저압측(드레인)으로 바이패스되어 파워 실린더의 작동압이 낮아지고 배력작용이 감소해 핸들이 적당히 무거워집니다."
+  },
+  {
+    "id": "20110417-30",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 30,
+    "question": "오버 드라이브(over drive) 장치의 목적과 관계없는 것은?",
+    "options": [
+      "연료 소비율의 향상",
+      "출력 회전수 증가로 전달 효율 향상",
+      "엔진의 소음 감소",
+      "엔진의 회전력 증가"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "오버 드라이브는 변속비가 1보다 작은 증속 기어단으로, 엔진 회전수를 낮추어 연비 향상, 소음 감소, 엔진 마모 저감 효과가 있으나 구동 토크(회전력)는 오히려 감소합니다."
+  },
+  {
+    "id": "20110417-31",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 31,
+    "question": "차량 충돌 시 충격을 흡수하기 위한 범퍼의 구성품이 아닌 것은?",
+    "options": [
+      "범퍼 가드",
+      "플라스틱 범퍼",
+      "범퍼 빔",
+      "범퍼 페시아"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "충격 흡수형 범퍼는 범퍼 페시아(커버), 에너지 업소버(폼), 범퍼 빔(레일), 스테이 등으로 구성됩니다. 범퍼 가드는 외관 보호용 부가 액세서리로 충격 흡수 핵심 구성품이 아닙니다."
+  },
+  {
+    "id": "20110417-32",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 32,
+    "question": "브레이크 장치에서 자동차의 하중에 따라 뒤 브레이크의 유압을 조정하는 밸브는?",
+    "options": [
+      "로드 센싱 밸브",
+      "릴레이 밸브",
+      "체크 밸브",
+      "리듀싱 밸브"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "로드 센싱 프로포셔닝 밸브(LSPV)는 차량 적재 하중(차고 변화)에 따라 뒷바퀴로 전달되는 브레이크 유압을 조절하여 뒷바퀴의 조기 고착을 방지합니다."
+  },
+  {
+    "id": "20110417-33",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 33,
+    "question": "조향 기어비를 작게 하면 어떻게 되는가?",
+    "options": [
+      "조향 핸들의 조작이 민감하게 된다.",
+      "조향 조작이 가볍게 된다.",
+      "비가역성의 경향이 크게 된다.",
+      "바퀴가 받는 충격이 핸들에 전달되지 않는다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "조향 기어비가 작으면 핸들을 적게 돌려도 바퀴가 많이 꺾이므로 조작이 민감해지지만, 조작력은 무거워지고 노면 충격이 핸들에 전달되기 쉬워집니다(가역성 증가)."
+  },
+  {
+    "id": "20110417-34",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 34,
+    "question": "ABS에서 시동을 껐다가 다시 켤 때 ABS 경고등이 계속 점등되는 경우 예상 원인으로 틀린 것은?",
+    "options": [
+      "ECU 내부 고장",
+      "솔레노이드 불량",
+      "하이드로릭 펌프 전원 불량",
+      "휠 실린더 리턴 불량"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "시동 초기(정차 상태) 자기진단에서 ABS 경고등이 계속 점등되는 것은 전기·전자 계통(ECU, 솔레노이드, 펌프 전원, 센서 단선 등)의 이상 때문이며, 휠 실린더 리턴 불량은 기계적 유압 계통 고장으로 초기 전기적 자기진단에 검출되지 않습니다."
+  },
+  {
+    "id": "20110417-35",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 35,
+    "question": "공기식 브레이크가 풀리지 않거나 브레이크가 끌리는 원인은?",
+    "options": [
+      "체크 밸브가 열려있다.",
+      "다이어프램이 파손되었다.",
+      "휠 실린더의 리턴이 불량하다.",
+      "릴레이 밸브 피스톤의 복귀가 불량하다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "공기식 브레이크에서 릴레이 밸브 피스톤의 복귀가 불량하면 브레이크 챔버의 압축공기가 배기되지 않아 브레이크가 풀리지 않고 끌림 현상이 발생합니다."
+  },
+  {
+    "id": "20110417-36",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 36,
+    "question": "타이어의 손상에 관한 용어에서 트레드 패턴(tread pattern)을 형성하는 고무가 떨어져 나가는 현상은?",
+    "options": [
+      "오픈 스플라이스(open splice)",
+      "청킹(chunking)",
+      "크랙(crack)",
+      "비드 버스트(bead burst)"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "청킹(chunking)은 악로 주행이나 과열 등으로 트레드 블록(고무 덩어리)이 뜯겨 떨어져 나가는 손상 현상입니다."
+  },
+  {
+    "id": "20110417-37",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 37,
+    "question": "진공식 분리형 제동 배력장치에서 브레이크 페달 작동과 관련된 설명 중 틀린 것은?",
+    "options": [
+      "브레이크 페달을 밟지 않을 경우에는 배력 장치가 작동하지 않고 있는 상태에서 릴레이 밸브는 진공밸브가 열리고 에어 밸브는 닫혀있다.",
+      "브레이크 페달을 밟았을 경우에는 마스터 실린더에서 보내오는 유압은 하이드로릭 피스톤의 체크밸브를 지나서 휠 실린더로 전달되어 브레이크를 작동시킨다.",
+      "브레이크 페달을 놓았을 경우에는 밸브 피스톤에 걸리는 유압이 내려가서 릴레이밸브 피스톤 및 다이어프램은 리턴스프링에 의해 에어 밸브가 닫힌다.",
+      "브레이크 페달을 놓았을 경우에는 밸브 피스톤에 걸리는 유압이 올라가서 릴레이밸브 피스톤 및 다이어프램은 리턴스프링에 의해 에어 밸브가 닫힌다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "브레이크 페달을 놓으면 마스터 실린더로부터의 유압이 해제되어 밸브 피스톤에 걸리는 유압이 '내려가면서' 리턴스프링에 의해 에어 밸브가 닫히고 진공 밸브가 열립니다."
+  },
+  {
+    "id": "20110417-38",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 38,
+    "question": "수동변속기의 종류 중 동기 물림식(synchro mesh type)의 장점에 대한 설명으로 틀린 것은?",
+    "options": [
+      "변속 시 소음이 적고 변속이 용이하다.",
+      "각 단 기어의 동기화가 쉽게 이루어질 수 있다.",
+      "변속하기 위해 특별히 가속 페달을 밟거나 더블 클러치를 조작할 필요가 없다.",
+      "클러치 조작 없이 변속하여도 변속이 된다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "동기 물림식 수동변속기도 변속 시에는 반드시 클러치 페달을 밟아 동력을 차단한 상태에서 변속해야 합니다."
+  },
+  {
+    "id": "20110417-39",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 39,
+    "question": "암소음이 $80\\text{ dB}$인 장소에서 자동차 배기 소음이 $85\\text{ dB}$이었을 때 배기 소음의 최종 측정값은?",
+    "options": [
+      "$80\\text{ dB}$",
+      "$82\\text{ dB}$",
+      "$83\\text{ dB}$",
+      "$85\\text{ dB}$"
+    ],
+    "answer": 2,
+    "formula": "$\\Delta L = 85 - 80 = 5\\text{ dB} \\Rightarrow \\text{보정치} = -2\\text{ dB}$",
+    "explanation": "측정 소음과 암소음의 차이가 $4\\sim 5\\text{ dB}$일 때 암소음 보정치는 $-2\\text{ dB}$입니다. 따라서 최종 측정값은 $85 - 2 = 83\\text{ dB}$입니다. (차이 3dB: -3dB, 4~5dB: -2dB, 6~9dB: -1dB, 10dB 이상: 보정 없음)"
+  },
+  {
+    "id": "20110417-40",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 40,
+    "question": "전자제어 현가장치에 입력되는 센서와 거리가 먼 것은?",
+    "options": [
+      "조향각 센서",
+      "펄스 제네레이터 센서",
+      "G 센서",
+      "차속 센서"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "펄스 제네레이터(입·출력 속도 센서)는 전자제어 자동변속기(TCU)의 입력 센서입니다."
+  },
+  {
+    "id": "20110417-41",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 41,
+    "question": "현가장치의 특성에 대한 설명으로 옳은 것은?",
+    "options": [
+      "스프링 아래 질량이 커야 요철 노면 주행에 유리하다.",
+      "스프링 상수는 작용력과 스프링 변형량의 비율로 나타낸다.",
+      "자동차가 무겁고 스프링이 약하면 주파수는 많고 진폭은 작다.",
+      "토션바 스프링의 길이를 길게 하면 비틀림 각이 작으므로 스프링 작용은 크다."
+    ],
+    "answer": 1,
+    "formula": "$k = \\frac{F}{\\delta}$",
+    "explanation": "스프링 상수($k$)는 작용 하중($F$)을 변형량($\\delta$)으로 나눈 값입니다. 스프링 아래 질량은 작을수록 유리하며, 차가 무겁고 스프링이 약하면 고유진동수(주파수)는 작아지고 진폭은 커집니다."
+  },
+  {
+    "id": "20110417-42",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 42,
+    "question": "자동변속기 오일을 점검하였더니 흑갈색이라면 고장사항으로 가장 적합한 설명은?",
+    "options": [
+      "클러치판이 마찰에 의해 마모되었다.",
+      "냉각수가 유입되었다.",
+      "엔진 윤활유가 함유되었다.",
+      "유량이 부족한 상태이다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "ATF가 흑갈색이고 탄 냄새가 나면 내부 클러치나 브레이크 밴드의 과도한 마찰·마모 및 오일 열화를 의미합니다. (냉각수 유입 시 우윳빛/분홍빛 백탁)"
+  },
+  {
+    "id": "20110417-43",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차섀시",
+    "num": 43,
+    "question": "구동력 조절장치(traction control system)의 구성품 중 가속 페달의 조작 상태를 검출하는 센서는?",
+    "options": [
+      "스로틀 포지션 센서",
+      "조향 휠 각속도 센서",
+      "요 레이트 센서",
+      "횡 방향 G센서"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "스로틀 포지션 센서(TPS)는 가속 페달에 연동된 스로틀 밸브의 개도량을 감지하여 운전자의 가속 의지를 검출합니다."
+  },
+  {
+    "id": "20110417-44",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 44,
+    "question": "레인 센서 방식의 와이퍼 제어 시스템에서 앞 유리의 빗물 양을 감지하기 위한 반도체 소자는?",
+    "options": [
+      "정전압다이오드, 포토다이오드",
+      "정전류다이오드, 발광다이오드",
+      "발광다이오드, 포토다이오드",
+      "포토다이오드, 정류다이오드"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "광학식 레인 센서는 적외선 발광다이오드(LED)에서 빛을 쏘고, 유리면의 빗물 유무에 따라 반사되어 돌아오는 광량을 포토다이오드(수광소자)로 검출합니다."
+  },
+  {
+    "id": "20110417-45",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 45,
+    "question": "자동차용 도난 방지장치에서 도난 경계 모드에 진입하는 경우가 아닌 것은?",
+    "options": [
+      "엔진후드 스위치가 닫혀 있을 것",
+      "트렁크 스위치가 닫혀 있을 것",
+      "각 도어 스위치가 모두 닫혀 있을 것",
+      "각 윈도 모터의 스위치가 모두 닫혀 있을 것"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "도난 경계 모드 진입 조건은 키 탈거 상태에서 모든 도어, 엔진 후드, 트렁크 스위치가 닫히고 도어가 잠길 때입니다. 윈도 모터 스위치는 진입 조건에 포함되지 않습니다."
+  },
+  {
+    "id": "20110417-46",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 46,
+    "question": "자동차의 냉방장치에 관한 내용으로 틀린 것은?",
+    "options": [
+      "고압의 액상 냉매는 팽창 밸브 통과 후 저압의 안개 상태의 냉매로 변화한다.",
+      "증발기는 파이프 내에서 냉매를 액화하고 이때 주위의 외기에 열을 방출한다.",
+      "고온, 고압 가스상의 냉매는 콘덴서를 통과하면서 액화되어 진다.",
+      "리시버 드라이어에는 흡습제와 필터가 봉입되어 있다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "증발기(에바포레이터)는 저온·저압의 액상(안개 상태) 냉매가 기화(증발)하면서 주위 실내 공기의 열을 '흡수'하여 공기를 냉각시키는 장치입니다."
+  },
+  {
+    "id": "20110417-47",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 47,
+    "question": "전기회로의 배선방법에 대한 설명 중 틀린 것은?",
+    "options": [
+      "단선식은 부하의 한 끝을 차체에 접지하는 방식이다.",
+      "큰 전류가 흐르면 전압강하가 발생하므로 단선식을 사용한다.",
+      "복선식은 접지 쪽에도 전선을 사용하는 방식이다.",
+      "전조등과 같이 큰 전류가 흐르는 회로에 복선식을 사용한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "큰 전류가 흐르는 회로는 차체 접지 저항에 의한 전압강하를 줄이기 위해 단선식이 아닌 '복선식'을 사용합니다."
+  },
+  {
+    "id": "20110417-48",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 48,
+    "question": "링기어 잇수 $150$, 피니언 잇수 $15$일 때 총 배기량은 $1,600\\text{ cc}$이고, 기관의 회전 저항이 $8\\text{ kgf}\\cdot\\text{m}$이라면 시동모터에 필요로 하는 최소 회전력은 몇 $\\text{kgf}\\cdot\\text{m}$인가?",
+    "options": [
+      "$0.95$",
+      "$0.80$",
+      "$0.75$",
+      "$0.60$"
+    ],
+    "answer": 1,
+    "formula": "$T_m = \\frac{T_e}{i} = T_e \\times \\frac{Z_1}{Z_2}$",
+    "explanation": "기어 감속비 $i = \\frac{150}{15} = 10$이므로, 시동모터에 필요한 최소 회전력은:\n$$T_m = \\frac{8}{10} = 0.80\\text{ kgf}\\cdot\\text{m}$$"
+  },
+  {
+    "id": "20110417-49",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 49,
+    "question": "자동차용 MF배터리(납산) 특징에 대한 설명으로 적합하지 않은 것은?",
+    "options": [
+      "충전 상태 점검창이 녹색이면 충전이 필요한 상태, 백색이면 방전 상태, 적색이면 완전 충전 상태를 나타낸다.",
+      "극판의 재질로 납과 저 안티몬 합금 또는 납과 칼슘합금을 사용함으로써 국부전지를 형성하지 않아 정비가 불필요하다.",
+      "증류수를 보충할 필요가 없고 자기방전이 적기 때문에 장기간 보관할 수 있다.",
+      "화학 반응 시 생긴 수소 및 산소가스를 물로 환원하여 다시 보충되며 벤트 플러그는 밀봉 촉매 마개를 사용한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "MF 배터리 인디케이터(점검창)는 일반적으로 녹색이 '정상(완전 충전)', 흑색이 '충전 필요(방전)', 백색(투명)이 '전해액 부족(교환 필요)' 상태를 나타냅니다."
+  },
+  {
+    "id": "20110417-50",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 50,
+    "question": "납산축전지의 자기 방전량에 대한 설명으로 틀린 것은?",
+    "options": [
+      "1일 자기 방전량은 실제 용량의 $0.3\\sim 1.5\\%$ 정도이다.",
+      "자기 방전량은 전해액의 온도가 높을수록, 비중이 낮을수록 크게 된다.",
+      "자기 방전량은 날이 갈수록 많아지나 그 비율은 충전 후의 시간 경과에 따라 줄어든다.",
+      "충전된 축전지라도 방치해 두면 조금씩 자연 방전되어 용량이 감소한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "자기 방전량은 전해액의 온도가 높을수록, 그리고 전해액의 비중이 '높을수록' 커집니다."
+  },
+  {
+    "id": "20110417-51",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 51,
+    "question": "발전기에서 발생하는 기전력의 결정 요소로 틀린 것은?",
+    "options": [
+      "로터 코일이 빠른 속도로 회전하면 많은 기전력을 얻을 수 있다.",
+      "로터 코일을 통해 흐르는 전류(여자 전류)가 큰 경우 기전력은 크다.",
+      "자극의 수가 많은 경우 자력은 크다.",
+      "도선(코일)의 길이가 짧은 경우 자력이 크다."
+    ],
+    "answer": 3,
+    "formula": "$E = B \\cdot l \\cdot v \\cdot \\sin\\theta$",
+    "explanation": "유도 기전력 $E = Blv$에서 도선(코일)의 길이($l$)가 길수록(권수가 많을수록) 발생하는 기전력이 커집니다."
+  },
+  {
+    "id": "20110417-52",
+    "exam": "2011년 04월 17일",
+    "subject": "자동차전기",
+    "num": 52,
+    "question": "1차 코일에 발생된 자기유도 전압이 $150\\text{ V}$이고, 1차 코일의 권수는 $150$회, 2차 코일의 권수는 $20,000$회이면 2차 코일에 유기되는 전압은?",
+    "options": [
+      "$10,000\\text{ V}$",
+      "$15,000\\text{ V}$",
+      "$20,000\\text{ V}$",
+      "$25,000\\text{ V}$"
+    ],
+    "answer": 2,
+    "formula": "$\\frac{V_2}{V_1} = \\frac{N_2}{N_1} \\Rightarrow V_2 = V_1 \\times \\frac{N_2}{N_1}$",
+    "explanation": "권수비에 비례하여 2차 전압이 유기되므로:\n$$V_2 = 150 \\times \\frac{20000}{150} = 20,000\\text{ V}$$"
+  },
+  {
+    "id": "20110417-53",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 53,
+    "question": "전기저항 용접에 해당되는 것은?",
+    "options": [
+      "심 용접",
+      "플라즈마 용접",
+      "피복 아크 용접",
+      "탄산 가스 아크 용접"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "전기저항 용접에는 스폿(점) 용접, 심(선) 용접, 프로젝션 용접, 맞대기 저항 용접 등이 있습니다. 나머지는 모두 아크 용접(융접)입니다."
+  },
+  {
+    "id": "20110417-54",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 54,
+    "question": "판금용 해머, 돌리, 스푼에 대한 설명으로 틀린 것은?",
+    "options": [
+      "해머는 가볍게 잡고 패널 면과 경사지게 때린다.",
+      "돌리는 패널 모양에 맞추어 꼭 맞는 것을 사용한다.",
+      "판금용 해머는 패널수정 이외의 용도로 사용해서는 안 된다.",
+      "스푼은 좁은 틈 사이로 집어넣어 패널을 밀어내는 역할을 한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "판금용 해머는 패널 면과 '수직(직각)'이 되도록 정확히 때려야 패널에 해머 자국이나 불필요한 늘어나기가 생기지 않습니다."
+  },
+  {
+    "id": "20110417-55",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 55,
+    "question": "퍼티 작업 시 주로 곡선이나 둥근 면을 바를 때 가장 적합한 주걱은?",
+    "options": [
+      "나무 주걱",
+      "대나무 주걱",
+      "고무 주걱",
+      "쇠주걱"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "고무 주걱은 유연성이 뛰어나 곡면이나 둥근 부위에 퍼티를 균일하게 바를 때 가장 적합합니다."
+  },
+  {
+    "id": "20110417-56",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 56,
+    "question": "트렁크 리드의 구성 요소가 아닌 것은?",
+    "options": [
+      "트렁크 리드 힌지",
+      "토션 바",
+      "트렁크 리드 로크",
+      "패키지 트레이"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "패키지 트레이(리어 선반)는 뒷좌석 등받이와 뒷유리 사이의 차체 내부 패널로, 트렁크 리드의 구성 요소가 아닙니다."
+  },
+  {
+    "id": "20110417-57",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 57,
+    "question": "조색 작업 시 주의사항이 아닌 것은?",
+    "options": [
+      "조색용 원색의 수를 최소화하여 선명한 색상을 만든다.",
+      "조색 작업 시 많이 소요되는 색과 밝은 색부터 혼합한다.",
+      "계통이 다른 도료와의 혼용을 한다.",
+      "필요 양의 약 7할 정도 만든다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "계통이 다른 도료를 혼용하면 화학 반응이나 분리, 도막 결함(주름, 리프팅 등)이 발생하므로 반드시 같은 계통의 도료만 혼합해야 합니다."
+  },
+  {
+    "id": "20110417-58",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 58,
+    "question": "도장 결함 중 핀홀(pin hole) 발생의 원인으로 틀린 것은?",
+    "options": [
+      "용제의 증발이 빠르다.",
+      "세팅타임이 너무 길다.",
+      "너무 두껍게 도장되었다.",
+      "하도의 건조가 불량하다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "핀홀은 세팅타임(플래시 타임)이 너무 '짧을' 때 내부 용제가 충분히 증발하지 못한 상태에서 표면이 먼저 건조되며 기포가 터져 생기는 결함입니다."
+  },
+  {
+    "id": "20110417-59",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 59,
+    "question": "프레임 파손이나 변형의 원인이라고 볼 수 없는 것은?",
+    "options": [
+      "추돌",
+      "굴러 떨어진 사고",
+      "극단적인 굽힘 모멘트 발생",
+      "장기간의 하중"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "프레임의 파손이나 소성 변형은 추돌, 전복(추락), 과도한 충격·굽힘 모멘트 등에 의해 발생하며, 정상 범위 내의 장기간 하중 자체는 직접적인 파손·변형 원인으로 보지 않습니다."
+  },
+  {
+    "id": "20110417-60",
+    "exam": "2011년 04월 17일",
+    "subject": "차체수리 및 도장",
+    "num": 60,
+    "question": "도료를 구성하는 4가지 요소가 아닌 것은?",
+    "options": [
+      "수지",
+      "광택",
+      "안료",
+      "용제"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "도료의 4대 구성 요소는 수지(전색제), 안료, 용제, 첨가제입니다. 광택은 도막의 외관 특성입니다."
+  }
+]

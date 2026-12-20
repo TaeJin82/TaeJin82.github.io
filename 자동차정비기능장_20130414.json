@@ -1,0 +1,966 @@
+[
+  {
+    "id": "20130414-01",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 1,
+    "question": "자동차용 부동액의 성분으로 거리가 먼 것은?",
+    "options": [
+      "물과 에틸 알콜의 혼합액",
+      "염화나트륨과 물의 혼합액",
+      "클리세린과 물의 혼합액",
+      "물과 에틸렌 글리콜의 혼합액"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-02",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 2,
+    "question": "과급기를 사용하는 기관의 설명으로 틀린 것은?",
+    "options": [
+      "고온 고압의 배기가스에 의해 터빈을 고속회전 시킨다.",
+      "고속 주행 후 자동차를 정지 시킬 여우는 엔진을 정지시 키지 않고 1-2분간 공회전을 지속한 후 엔진을 정지 한 다.",
+      "공기를 압축하여 흡기온도가 상승하고 산소 밀도가 증가 하여 노킹을 일으키키 쉽다.",
+      "흡기온도를 낮추기 위하여 인터 쿨러를 사용한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-03",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 3,
+    "question": "실자동차의 공해저감 장치를 열거한 것 중 틀린 것은?",
+    "options": [
+      "촉매 변환장치",
+      "배기가스 재 순환장치",
+      "2차 공기 공급장치",
+      "감압장치"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-04",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 4,
+    "question": "가솔린 엔진의 노크 발생 원인이 아닌 것은?",
+    "options": [
+      "압축비가 높을 때",
+      "실린더의 온도가 높을 때",
+      "엔진에 과부하가 걸릴 때",
+      "점화시기가 늦을 때"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-05",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 5,
+    "question": "전자제어 디젤기관에서 출구제어방식 연료압력 조절밸브의 설명으로 맞는 것은?",
+    "options": [
+      "듀티값이 높을수록 연료압은 낮아 진다.",
+      "시동시에는 레일압력을 낮게 한다.",
+      "듀티값이 낮을수록 연료압은 낮아진다.",
+      "저압펌프를 거친 후의 연료압력을 제어한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-06",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 6,
+    "question": "GDI기관에서 고압 분사 인젝터의 특징이 아닌 것은?",
+    "options": [
+      "고압의 연료를 차단하거나 분사하는 밸브 볼이 부착되어 있다.",
+      "엔진 회전수에 따라 분사압력이 다르다.",
+      "주로 피크 홀드 분사방식을 사용한다.",
+      "촉매 히팅이 필요할 땐 배기행정 때 분사한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-07",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 7,
+    "question": "내연기관에서 NOx의 발생 농도에 대한 설명으로 틀린 것은?",
+    "options": [
+      "이론 공연비로 연료를 공급하면 NOx는 감소한다.",
+      "배기가스의 일부를 재순환 시키면 NOx는 감소한다.",
+      "연소온도가 낮으면 NOx는 감소한다.",
+      "냉각수온도가 낮은 편이 NOx가 감소한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-08",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 8,
+    "question": "점화장치의 저화 2차 파형에서 화살표 부분의 스파크라인 감 쇄진동부가 없는 경우 고장분석을 맞게 표현한 것은?",
+    "options": [
+      "스파크라인의 케이블 불량이다.",
+      "점화플러그의 손상으로 누전된다.",
+      "점화코일의 불량이다.",
+      "점화플러그 간극이 크다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "",
+    "image": "data:image/webp;base64,UklGRo4EAABXRUJQVlA4IIIEAABQJQCdASp5AZ4APm02mkikIyKhI/LIkIANiWlu4XHhG/NXa8/lOX3mR3CdSfg3tX7yPD/UQEmvtLO+US/9tzMqe8+0s75RPf5Z22F58GzlBRPf5Z3yie/yujAnXhk9/lnfKJ7/LO+UIGXMTu4TeS+vaWd8onv8gWhjkvtFcBvdAUh3aTkLC1pONEpom0nucvalzBpkBDgVd0JwCCulXw0NN/vy42woy3wdlPr/Ko6QKMuKNpybjW2aGjpaWiTKRJh7dAOnboiUHgrmMVTQ1Y+GEyZCmOXngK8SbG3xIDNV9sG5LsQgJuCTBw5HYmq6VfHMAa0Y5Wm4f9AsWblKc/VzDkttj5Z3yKWceb3pFQk1/MUAuCOvfbMBwKJ7+ZxsMO0s75RPf5Z3yie/yzvlE9/lnbAAAP7/QqMX5X7HLdLubotye3gFlHw6xa3yuoyr+xKycBbzvJywxCP6/Oby+GYvEkea8kN+afyhDkjgQIRxri6a86T4QG7Y+uBA6cOuAiTnIbPM+jhrjdPrfWZ+elRsv4zZ1di+bU2YDuZ/Lh02xW/r44zo1XukYwaxOHw4htM0hfSeUGESqUzvIzIasROZzJ7dibns3iQdcEWv6DTS38vhzkH3KiWRSIsRW4hmRgNCyiNrkDByspHJDzRN/xiHyv7uz4I9QNhj9SH/pfavEpaqcp+35/w8BqN6tTdmpffYOUeEDis+Scxd5ervAj2/kTGZrNRoMctb3HgYj2yKyEzWW3Hwtknu47z1nyUfnIMNx0WT44HrDOl4v/V/D/4KfXLGs6xUDgvNoj4WAcqbMSN4FWKvvI4Bi/JxB9TOUw5MqvEtS34P4T79C9pmQrEX4fqI+pZXmoylUsBkZs/4wQU5O+aG+O/tp3QRqAgrS4hzX8TuL3bJv0rxxMdpvIGvCESuJtkKUA9hjsdg3PI1Y2n+EjnZFwgMuFkr9Dp/EE1c/zaDiRa0EJne8rHY2RrBOZ7xj1jgfRj0YLJhjPwXwKDYhZBm2XwVlE6RXHAxYHhgI45M8awUuCDdcLTlgqNQzCVsHYSS4Ta7iIVPvehQ5iakYFEmSHJWvFcvl1mtXC3PPKNB4NhnHXkBpoQ73CQl0epbNGVO+tVfzdNQ43y33cJRmWwbSZ4Htis5blU8ihZ4GOQSgpLk2Vz6yE4NDWy4GAzavtQPnMe5I3zx45c3koWXoyutBaB0+W86oz+RgronOvgCE/Q/HD1Le5W3HPT1ssvLwQYX6+uHtMS775E+2ceN667ieLFmh5VsZr6b+nFPArGl1PrI3WYGBeEH01bLFH7K8PblRhC8pjIRmaDy7I6X35J6a6FQUSJbQuaM3V4ORE67rGAnKzNlHFaJUE9vvbaJnVZayzaTkNbPG3lTD44XgNfC27CIQFaNQw3ZJ9yqtxgMXjgUyb6M9EMWh1S3i9HSsDrHGKaH2iGuplQ9JREkWpSZ2VvEaEcmXxXV7zIrk+/kIArLLS/LtNmHhZUxRQfwvsojen56kyFXqLM1DHW826QAAYPDQNu4Hri0AAAAAA=="
+  },
+  {
+    "id": "20130414-09",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 9,
+    "question": "전자제어식 LPG엔진의 믹서 점검방법으로 틀린 것은?",
+    "options": [
+      "메인튜디 솔레노이드밸브, 슬로우 듀티 솔레노이드밸브, 시동솔레노이드밸브의 각 단자저항을 측정하여 저항이 규 정값 내에 들어 있으면 양호하다고 판정할 수 있다.",
+      "스로우 튜티 솔레노이드 밸브는 단자에 배터리 전원을 인 가했을 때 통로가 연결되고 전원을 OFF했을 때 차단되면 정상이라고 할 수 있다.",
+      "시동솔레노이드 밸브는 단자에 배터리 전원을 OFF하면 플런저는 작동을 멈추고 슬로우 듀티 솔레노이드의 통로 는 연결되면 정상이다.",
+      "시동솔레노이드 밸브는 단자에 배터리 전원을 인가했을때 플런저가 작동되면 정상이다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-10",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 10,
+    "question": "LPG 연료의 특성으로 틀린 것은?",
+    "options": [
+      "발열량은 약 12000Kcal/Kg이다.",
+      "기화도니 상태에서는 공기보다 비중이 작다.",
+      "옥탄가가 높아 노킹을 잘 일으키지 않는다.",
+      "노말 부탄과 프로판을 주성분으로 한 탄화수소의 혼합물 이다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-11",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 11,
+    "question": "기관 성능 곡선도에서 표시되는 것이 아닌 것은?",
+    "options": [
+      "축 출력",
+      "연료 소비율",
+      "추행 속도",
+      "기관회전속도"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-12",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 12,
+    "question": "기계식 디젤 기관에서 무부하시에 2100RPM 이고 전부하시에 1900RPM일 때 속도 변동률은?",
+    "options": [
+      "약 10.5%",
+      "약 11.5%",
+      "약 12.5%",
+      "약 13.5%"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-13",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 13,
+    "question": "2행정 사이클 기관의 효율을 향상시키기 위한 방법으로 틀 린 것은?",
+    "options": [
+      "잔류가스를 몰아내고 실린더 내부를 신기로충만한다",
+      "소기의 단락손실(Blow by loss)을 최소로 한다.",
+      "소기공급량을 최대로 하고 효과적인 소기를 행한다.",
+      "고속회전을 위해 소기와 배기유동을 신속히 한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-14",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 14,
+    "question": "실린더의 내경 기준 값이 78mm인 기관에서 실린더가 마모 되어 최대 값이 78.40mm로 측정 되었다면 실린더의 수정 값은?",
+    "options": [
+      "78.00mm",
+      "78.25mm",
+      "78.50mm",
+      "78.75mm"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-15",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 15,
+    "question": "피스톤의 평균속도가 20m/s이고 기관 회전수가 3000rpm인 기간의 피스톤 행정은 얼마인가?",
+    "options": [
+      "0.1cm",
+      "0.2cm",
+      "10cm",
+      "20cm"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-16",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 16,
+    "question": "자동차용 기관오일의 기본 역할을 설명한 것 중 거리가 먼 것은?",
+    "options": [
+      "마찰을 감소시켜 동력손실을 줄인다.",
+      "연소가스의 blow-down 현상을 방지한다.",
+      "마찰 운동부의 냉각작용을 한다.",
+      "접촉부의 녹이나 부식을 방지한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-17",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 17,
+    "question": "디젤 노크(knock)에 대한 설명으로 틀린 것은?",
+    "options": [
+      "착화지연기간이 길어 실린더에 분사된 연료가 일시에 연 소하는 현상이다.",
+      "디젤 노크는 연소초기에 발생하나 가솔린 노크는 연소 후기에 발생한다.",
+      "실린더내의 압력이 급상승하여 이상한 진동을 내며 원활 한 회전이 어렵다.",
+      "노크가 발생되면 피스톤과 실린더에 과부하가 걸리며 출 력이 상승된다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-18",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차엔진",
+    "num": 18,
+    "question": "디젤 기관에서 압축비를 높일 경우에 나타날 수 있는 것은?",
+    "options": [
+      "착화지연 기간이 길어진다.",
+      "최고 연소압력이 낮아진다.",
+      "열효율이 높아진다.",
+      "출력이 떨어질 수 있다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-19",
+    "exam": "2013년 04월 14일",
+    "subject": "공업경영",
+    "num": 19,
+    "question": "공정 중에 발생하는 모든 작업, 검사, 운반, 저장, 정체 등이 도식화 도니 것이며 또한 분석에 필요하다고 생각되는 소요시간, 운반거리 등의 정보가 기재 된 것은?",
+    "options": [
+      "작업분석(Operation Analysis)",
+      "다중활동분석표(Multiple Activity Chart)",
+      "사무공정분석(Form Process Chart)",
+      "유통공정도( Flow Process Chart)"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-20",
+    "exam": "2013년 04월 14일",
+    "subject": "공업경영",
+    "num": 20,
+    "question": "검사의 분류 방법 중 검사가 행해지는 공정에 의한 분류에 속하는 것은?",
+    "options": [
+      "관리 샘플링검사",
+      "로트별 샘플링 검사",
+      "전수검사",
+      "출하 검사"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-21",
+    "exam": "2013년 04월 14일",
+    "subject": "공업경영",
+    "num": 21,
+    "question": "단계여유(slack)의 표시로 옳은 것은? (단, TE는 가장 이른 예정일, TL은 가장 늦은 예정일, TF는 총 여유시간, FF는 자유여유시간 이다.)",
+    "options": [
+      "TE-TL",
+      "TL – TE",
+      "FF – TF",
+      "TE - TF"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-22",
+    "exam": "2013년 04월 14일",
+    "subject": "공업경영",
+    "num": 22,
+    "question": "다음 중 브레인 스토밍(Brainstorming)과 가장 관계가 깊은 것은?",
+    "options": [
+      "파레토도",
+      "히스토그램",
+      "휘귀분석",
+      "특성요인도"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-23",
+    "exam": "2013년 04월 14일",
+    "subject": "공업경영",
+    "num": 23,
+    "question": "테일러(F.W Taylor)에 의해 처음 도입된 방법으로 작업 시 간을 직접 관측하여 표준시간을 설정하는 표준시간 설정기 법은?",
+    "options": [
+      "PTS번",
+      "실적자료법",
+      "표준자료법",
+      "스톱워치법"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-24",
+    "exam": "2013년 04월 14일",
+    "subject": "공업경영",
+    "num": 24,
+    "question": "C관리도에서 K=20인 군의 총 부적합수 합계는 58이었다. 이 관리도의 UCL, LCL을 계산하면 약 얼마인가?",
+    "options": [
+      "UCL = 2.90, LCL = 고려하지 않음",
+      "UCL = 5.90, LCL = 고려하지 않음",
+      "UCL = 6.92, LCL = 고려하지 않음",
+      "UCL = 8.01, LCL = 고려하지 않음"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-25",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 25,
+    "question": "전자제어 현가장치에서 앤티 다이브(anti dive)제어에 필요 한 입력 센서로 적당한 것은?",
+    "options": [
+      "브레이크 스위치와 차속 센서",
+      "차속센서와 조향각 센서",
+      "차고센서와 뒤압력 센서",
+      "앞, 뒤 차고 센서와 TPS"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-26",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 26,
+    "question": "바퀴정렬에서 캠버에 대한 설명으로 틀린 것은?",
+    "options": [
+      "정면에서 보았을 때 차륜 중심선이 수직선에 대해 경사 되어 있는 상태를 말한다.",
+      "정(+)의 캠버란 차륜 중심선의 위쪽이 안으로 기울져 있 는 상태를 말한다.",
+      "정(+) 의 캠버는 직진성을 좋게 한다.",
+      "부(-)의 캠버는 커브 주행시 선회력을 증가시킨다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-27",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 27,
+    "question": "자동차의 중량 및 하중 분포를 측정하는 조건으로 틀린 것 은?",
+    "options": [
+      "자동차는 공차 또는 적차 상태를 각각 측정한다.",
+      "연결 자동차는 연결한 상태로 측정한다.",
+      "공차상태의 중량 분포로서 적차 상태의 중량분로를 산출 하기가 어려울 때에는 공차 상태만 측정한다.",
+      "측정단위는 kgf로 한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-28",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 28,
+    "question": "자동차 뒤 액슬 축의 회전수가 1200rpm일 때 바퀴의 반경이 350mm이면 차의 속도는?",
+    "options": [
+      "약 128km/h",
+      "약 138km/h",
+      "약 148km/h",
+      "약 158km/h"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-29",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 29,
+    "question": "전자제어 브레이크(ABS) 시스템에 대한 설명으로 틀린 것 은?",
+    "options": [
+      "미끄러운 노면에서 급 제동시 페달의 진동이 느껴지면 ABS시스템을 반드시 점검토록 한다.",
+      "점화키를 켠 상태에서 ABS ECM은 항상 각부를 점검하고 있으며 고장 발생시 경고등을 점등시킨다.",
+      "고장 발생시 진단기기를 이용하여 고장 내용을 알 수 있 다.",
+      "경고등 점등 시 ABS 시스템은 정상 작동하지 않지만 통 상적인 브레이크 작동은 유지된다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-30",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 30,
+    "question": "파워 스티어링 장치의 공기빼기 작업 초기에 시동을 하지 않고 스타트 모터를 구동하여 공기빼기 작업을 실시하는 이 유는?",
+    "options": [
+      "펌프가 작동하여야만 유압 라인의 공기가 빠지기 때문",
+      "시동 상태에서는 공기가 분해되어 오일에 흡수되므로",
+      "시동 상태에서는 오일의 순환에 의해 소음이 심하므로",
+      "시동 상태에서는 오일 수준의 변동이 심하기 때문에"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-31",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 31,
+    "question": "하이드로 마스터의 진공 계통을 이루는 주요 부품은?",
+    "options": [
+      "체크 밸브, 마스터 실린더",
+      "체크 밸브, 파워 실린더, 릴레이 밸브, 파워 피스톤",
+      "릴레이 밸브, 진공 펌프, 하이드로릭 피스톤",
+      "진공 펌프, 오일 파이프, 파워 실린더"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-32",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 32,
+    "question": "고속 주행시 타이어의 스탠딩 웨이브(Standing Wave) 현상을 줄이는 방법으로 옳은 것은?",
+    "options": [
+      "편평률이 큰 단면형상을 채택한다.",
+      "타이어 공기압을 적게 한다.",
+      "접지부의 타이어의 두께를 크게 한다.",
+      "노화된 타이어나 재생 타이어를 사용하지 않는다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-33",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 33,
+    "question": "동력 전달장치에서 안전을 위한 점검 하상으로 볼 수 없는 것은?",
+    "options": [
+      "변속기의 오일 누유",
+      "추진축 및 자재이음의 진동 여부",
+      "변속 링키지의 이탈 여부",
+      "변속기의 각인"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-34",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 34,
+    "question": "타이어에 발생되는 힘의 성분 그림에서 항력에 해당하는 것은?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "20130414-35",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 35,
+    "question": "마찰클러치 점검 사항에 해당하지 않는 것은?",
+    "options": [
+      "클러치 페달 레버의 길이",
+      "디스크 페이싱의 리벳 깊이",
+      "클러치 디스크의 비틀림",
+      "클러치 스프링의 장력"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-36",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 36,
+    "question": "4륜 조향에 대한 장점으로 틀린 것은?",
+    "options": [
+      "최대 조향각의 감소",
+      "최소 회전 반경의 감소",
+      "선회 안정성의 증대",
+      "고속주행 안정성의 증대"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-37",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 37,
+    "question": "독립 현가장치 중 맥퍼슨 형식의 특징이 아닌 것은?",
+    "options": [
+      "스프링 윗부분 중량이 크기 때문에 접지성이 불량",
+      "위본 형에 비해 구조가 간단하다.",
+      "부품수가 적으므로 마모나 손상이 작다.",
+      "엔진룸의 유효 면적을 크게 할 수 있다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-38",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 38,
+    "question": "변속기의 기어 물림을 톱(top)으로 하였을 때는?",
+    "options": [
+      "구동바퀴의 회전력이 가장 크게 한다.",
+      "구동바퀴의 회전력은 변함 없다.",
+      "구동바퀴의 회전력이 가장 적게 된다.",
+      "총 감속비가 크게 된다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-39",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 39,
+    "question": "자동변속기 전자제어 모듈에서의 출력 요소가 아닌 것은?",
+    "options": [
+      "자동변속기 컨트롤 릴레이",
+      "변속 솔레노이드 밸브",
+      "록 업 클러치 솔레노이드",
+      "인히비터 스위치"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-40",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 40,
+    "question": "공기식 제동장치 차량에서 총 제동력 4900N 자동차 질량 1800kg 브레이크 공기압력 7.0bar 블록킹 한계압력 4.5bar, 초기 압력 0.4bar인 상태의 제동률은?",
+    "options": [
+      "약 23.6%",
+      "약 36.7%",
+      "약 44.7%",
+      "약 57.1%"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-41",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 41,
+    "question": "자동변속기 토크 컨버터에서 펌프가 400rpm으로 회전하고 속도비가 0.4이고 토크비가 3.0일 때 토크 컨버터의 효율 은?",
+    "options": [
+      "1.2",
+      "1.4",
+      "1.6",
+      "1.8"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-42",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 42,
+    "question": "자동 차동 제한장치(Limited slip differential LSD)의 특성에 대해 잘못 설명한 것은?",
+    "options": [
+      "미끄러지기 쉬운 모래 길이나 습지 등과 같은 노면에서 발진 및 주행이 용이하다.",
+      "악로 주행시 좌우 바퀴의 회전수가 균일 하므로 안전하 게 주행할 수 있다.",
+      "미끄러운 노면에서 바퀴가 공회전 하지 않므로 타이어의 수명이 길어진다.",
+      "좌우 바퀴의 구동력 차이에 의해서 안정된 주행 성능을 얻을 수 없다"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-43",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차섀시",
+    "num": 43,
+    "question": "제동장치에서 디스크 브레이크의 설명으로 맞는 것은?",
+    "options": [
+      "서보 브레이크 형식이다.",
+      "자기작동 브레이크 형식이다.",
+      "배력식 브레이크 형식이다.",
+      "자동 조정 브레이크 형식이다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-44",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 44,
+    "question": "차량 편의장치의 정보 전달 체계에서 복합, 또는 다수의 뜻을 가지며 압력 신호 몇 개를 시간에 따라 한 개의 출력 신 호로 잡는 장치는?",
+    "options": [
+      "드라이버(Driver)",
+      "멀티플렉서(Multiplexer)",
+      "버퍼 회로 (Buffer circuit)",
+      "캐릭터 제너레이터(Characer Generator)"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-45",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 45,
+    "question": "그림과 같이 전원 전압은 12(v)이고 10mA의 전류가 흐르는 회로에 정격 전압이 2(v)인 발광 다이오드를 설치하고자 할때 직렬로 전류 제한용 저항은 얼마이어야 하는가?",
+    "options": [
+      "1MΩ",
+      "1mΩ",
+      "1KΩ",
+      "1Ω"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "20130414-46",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 46,
+    "question": "전자제어 기관에서 냉방장치가 작동시 아이들 업(Idle up)기 능에 대한 설명으로 틀린 것은?",
+    "options": [
+      "엔진의 공회전시 또는 급가속시 작동한다.",
+      "냉방장치 가동에 따른 과부하로 엔진이 정지하거나 부조 하는 것을 방지한다.",
+      "ecu가 아이들업 액추에이터를 작동시켜 엔진 회전수를 상승시킨다.",
+      "컴프레서의 마그네틱 클러치가 작동하는 것과 상호보완 책으로 작용한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-47",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 47,
+    "question": "배터리의 급속 충전시 주의할 점이 아닌 것은?",
+    "options": [
+      "차에 설치한 상태로 충전할 때에는 접지축의 케이블 단 자에서 떼어놓은 다음 충전기의 클립을 설치한다.",
+      "충전 전류는 축전지 용량의 절반정도가 좋다.",
+      "충전 중 전해액의 온도가 45도를 넘지 않도록 한다.",
+      "충전 시간은 될 수 있는 한 길게 유지해야 한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-48",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 48,
+    "question": "직류 모터 중 전기자 코일과 계자 코일을 직·병렬로 접속해서 회전력이 크고 회전속도가 일정한 것은?",
+    "options": [
+      "직권식 모터",
+      "분권식 모터",
+      "복권식 모터",
+      "페라이트 자석식 모터"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-49",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 49,
+    "question": "4기통 디젤 기관에 저항이 0.5Ω인 예열 플러그를 각 기통에 병렬로 연결하였다. 이 기관에 설치된 예열 플러그의 합성 저항은 몇 Ω 인가? (단, 기관의 전원이 24v)",
+    "options": [
+      "약 0.13",
+      "약 0.5",
+      "약 2",
+      "약 12"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-50",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 50,
+    "question": "충전장치 출력전류 측정 방법 중 틀린 것은?",
+    "options": [
+      "배터리의 (-) 단자를 분리시켰다가 전류계를 연결한 후 다시 (-) 단자를 접속시킨다.",
+      "알터네이터의 B단자와 연결된 배선을 분리한 후 전류계의 한쪽끝은 B단자에 연결하고 다른 한쪽 끝은 B단자에 연결했던 배선에 접속 시킨다.",
+      "측정전류가 100A이상이면 정상이다.",
+      "최대 출력값을 측정하기 위해 변속레버를 중립상태로 하고 브레이크 페달을 밟은 상태에서 엔진 시동을 걸고 엔 진 rpm을 2500~3000으로 유지시킨다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-51",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 51,
+    "question": "에탁스에서 감광식 룸 램프 제어의 타임 차트에 대한 설명 으로 옳은 것은?",
+    "options": [
+      "도어 열림 시 룸 램프는 소동 된다.",
+      "도어 닫힘 시 즉시 소동 된다.",
+      "감광 룸 램프는 이그니션 키와 상관없이 동작한다.",
+      "감광동작 중 이그니션 키를 on하면 즉시 감광 동작은 정 지된다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "20130414-52",
+    "exam": "2013년 04월 14일",
+    "subject": "자동차전기",
+    "num": 52,
+    "question": "점화 플러그 전극의 소염(quenching)작용을 저감하는 방법 으로 틀린 것은?",
+    "options": [
+      "스파크 갭을 크게한다.",
+      "중심전극의 지름을 작게 세경화 한다.",
+      "전극부에 홈(groove) 등을 마련하여 화염핵과의 접촉면 적을 줄인다.",
+      "냉형 플러그를 사용한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-53",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 53,
+    "question": "서스펜션의 종류와 구동방식의 차이에따라서 구성요소나 형 태가 달라지는 부위는?",
+    "options": [
+      "프로어 패널",
+      "쿼터 아웃 패널",
+      "프런트 필러패널",
+      "사이드 실 아웃 패널"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-54",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 54,
+    "question": "용해력이 약하고 증발이 빠른 시너를 사용했을 때나, 점도가 높아 도막의 표면에 미세한 요철이 발생한 현상을 무엇 이라 하는가?",
+    "options": [
+      "오렌지 필(orange-peel)",
+      "크레이터링(cratering)",
+      "핀 홀(pin hole)",
+      "블리딩(bleeding)"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-55",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 55,
+    "question": "재료의 응력 변형 선도에서 다음의 응력값 중 가장 작은 것 은?",
+    "options": [
+      "극한강도 응력",
+      "비례한도 내의 응력",
+      "상항복점 응력",
+      "하항복점 응력"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-56",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 56,
+    "question": "색의 3속성을 표기하는 방법은?",
+    "options": [
+      "L V/A",
+      "H V/C",
+      "V C/V",
+      "KH/C"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-57",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 57,
+    "question": "강판의 우그러짐을 수정하는데 사용하는 공구가 아닌 것은?",
+    "options": [
+      "슬라이드 해머",
+      "핸드 훅",
+      "스푼",
+      "디스크 샌더"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-58",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 58,
+    "question": "가스 용접 시 표준 불꽃으로 용접할 때 적당하지 않은 금속 은?",
+    "options": [
+      "마그네슘 합금강",
+      "연강",
+      "주강",
+      "황동"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-59",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 59,
+    "question": "안료는 물이나 기름, 기타 용제에 대해 어떠한 반응을 일으 키게 되는 가?",
+    "options": [
+      "물, 기름, 용제에 녹는다.",
+      "물, 기름, 용제에 녹지 않는다.",
+      "물에는 녹지 않고 기름과 용제에는 녹는다.",
+      "용제에 녹고, 물과 기름에는 녹지 않는다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20130414-60",
+    "exam": "2013년 04월 14일",
+    "subject": "차체수리 및 도장",
+    "num": 60,
+    "question": "원적외선 건조로 내에 도막이 건조되는 과정으로 맞는 것 은?",
+    "options": [
+      "외부로부터 건조된다.",
+      "내부로부터 건조된다.",
+      "중간부터 건조된다.",
+      "모두 동시에 건조된다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  }
+]

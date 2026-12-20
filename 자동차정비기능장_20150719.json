@@ -1,0 +1,963 @@
+[
+  {
+    "id": "20150719-01",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 1,
+    "question": "고체표면에서 상대운동을 할 때 충분한 유막이 형성되는 이 상적인 마찰은?",
+    "options": [
+      "혼성마찰",
+      "경계마찰",
+      "유체마찰",
+      "고체마찰"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-02",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 2,
+    "question": "다음 그림은 아이들(idle)상태에서 급가속 후 나타난 MAP센서 출력파형이다. 각 구간별 설명으로 틀린 것은?",
+    "options": [
+      "a:아이들 상태의 출력을 보여준다.",
+      "b:급가속시 스로틀밸브가 빠르게 열리고 있다.",
+      "c:스로틀 밸브가 전개(WOT)부근에 있다.",
+      "d:급가속에 의한 흡입공기량 변화로 진공도가 높아지기 때문에 전압이 낮아짐을 보여준다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "20150719-03",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 3,
+    "question": "가솔린 기관의 이론열효율에 대한 압축비와 비열비의 관계로 옳은 것은?",
+    "options": [
+      "압축비가 낮아지면 효율은 좋아진다.",
+      "비열비가 낮아지면 효율은 좋아진다.",
+      "압축비와 비열비를 작게하면 열효율이 좋아진다.",
+      "압축비와 비열비를 크게하면 열효율이 좋아진다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-04",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 4,
+    "question": "공연비 피드백제어에 대한 내용으로 틀린 것은?",
+    "options": [
+      "삼원촉매장치의 정화율을 높여준다.",
+      "입력센서의 정보가 연료분사에 영향을 주지 못한다.",
+      "인젝터의 분사시간을 제어한다.",
+      "산소센서 고장시에는 피드백제어를 하지 않는다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-05",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 5,
+    "question": "라디에이터 압력식 캡의 진공밸브가 열리는 시점으로 맞는 것은?",
+    "options": [
+      "라디에이터 내의 압력이 대기압보다 높을 때",
+      "라디에이터 내의 압력이 대기압보다 낮을 때",
+      "라디에이터 내의 압력이 규정치보다 높을 때",
+      "보조탱크 내의 압력이 규정치보다 낮을 때"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-06",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 6,
+    "question": "자동차용 LPG연료가 갖추어야 할 조건으로 틀린 것은?",
+    "options": [
+      "적당한 증기압을 가져야 한다.",
+      "불포화(올레핀계)탄화수소를 함유하지 말아야 한다.",
+      "가급적 불순물이 함유되지 말아야 한다.",
+      "프로필렌, 부틸렌 등의 함유가 충분히 많아야 한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-07",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 7,
+    "question": "직렬형 6실린더 기관의 점화순서가 1-5-3-6-2-4에서 1번 실린더가 폭발행정 ATDC30ㆍ에 위치할 때 2번 실린더의 행 정과 피스톤위치는?",
+    "options": [
+      "배기행정, BTDC30ㆍ",
+      "배기행정, BTDC60ㆍ",
+      "배기행정, BTDC90ㆍ",
+      "배기행정, BTDC180ㆍ"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-08",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 8,
+    "question": "자동차에 사용되는 각종 전기, 전자, 소자 구품에 대한 내용 으로 틀린 것은?",
+    "options": [
+      "인젝터는 솔레노이드밸브가 사용되며 통전되는 시간에 따 라 분사량이 결정된다.",
+      "릴레이는 기본 전원을 연결했을 경우 주회로에 연결되기 때문에 스위치기능이 있는 에어컨등에 주로 사용된다.",
+      "트랜지스터는 NPN형과 PNP형이 있으며 베이스에 전압이 인가된 경우에만 전류가 흐른다.",
+      "다이오드에는 여러종류가 있는데 어느 것이나 순방향으로 전원을 연결했을 경우에만 전류가 흐른다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-09",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 9,
+    "question": "흡배기 밸브의 헤드 형상 중 고출력 엔진이나 경주용차에 사 용되는 것으로 열을 받는 면적이 넓은 결점을 가지고 있는 것은?",
+    "options": [
+      "플랫형",
+      "튤립형",
+      "서브형",
+      "버섯형"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-10",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 10,
+    "question": "밸브의 지름이 100mm인 경우 밸브간극은 얼마로 하는 것이 좋은가?",
+    "options": [
+      "2.5mm",
+      "25mm",
+      "1.5mm",
+      "15mm"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-11",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 11,
+    "question": "배기밸브가 열리는 순간 실린더내의 고온고압상태의 연소가 스가 순간적으로 외부로 방출되어 연소실내의 압력과 대기 압이 거의 같아지는 현상을 무엇이라 하는가?",
+    "options": [
+      "링 플러터현상",
+      "밸브오버랩현상",
+      "블로바이현상",
+      "블로다운 현상"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-12",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 12,
+    "question": "디젤기관의 연소기간 중에서 디젤노크에 직접적인 영향을 미치는 것은?",
+    "options": [
+      "착화지연기간",
+      "폭발연소기간",
+      "제어연소기간",
+      "후기연소기간"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-13",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 13,
+    "question": "저압EGR(LP-EGR)시스템의 특징으로 거리가 먼 것은?",
+    "options": [
+      "비교적 깨끗한 배기가스를 이용하는 것이다.",
+      "emergency filter는 터보차저를 보호하는 역할을 한다.",
+      "DPF전단의 배기가스일부를 분리하여 터보차저 전단에 공급한다.",
+      "터보차저효율이 개선된다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-14",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 14,
+    "question": "코일을 기계적인 브러쉬 대신에 트랜지스터를 이용한 것으로 스파크가 발생하지 않아 가스폭발위험이 적은 형식으로 LPG차량의 연료펌프에 모터형식은?",
+    "options": [
+      "코어리스(Coreless)모터",
+      "BLDC모터",
+      "초음파모터",
+      "인덕션모터"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-15",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 15,
+    "question": "유압식밸브 리프터의 특징이 아닌 것은?",
+    "options": [
+      "밸브간극의 조정이 필요하지 않다.",
+      "충격을 흡수하지 못하기 때문에 밸브기구의 내구성이 저 하된다.",
+      "기계식에 비해 작동소음이 작다.",
+      "오일펌프나 오일회로에 고장이 생기면 작동이 불량하다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-16",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 16,
+    "question": "3kW의 발전기를 가동하려면 최소한 몇 PS의 출력을 내는 기관이 필요한가? (단, 기관의 효율은 100%로 한다.)",
+    "options": [
+      "3.20PS",
+      "4.08PS",
+      "5.22PS",
+      "6.22PS"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-17",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 17,
+    "question": "가솔린 기관의 제원이 실린더내경 d=55mm. 행정 s=70mm, 연소실체적 V =21$\\text{cm}^3$인 기관이 이론 공기표준사이클인 오 c 토사이클로서 운전될 경우의 열효율은 약 몇 %인가? (단, 비열비 k=1.2이다.)",
+    "options": [
+      "35.4",
+      "31.2",
+      "42.7",
+      "43.2"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-18",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차엔진",
+    "num": 18,
+    "question": "다음 연료 중에서 착화온도가 가장 높은 것은?",
+    "options": [
+      "가솔린",
+      "경유",
+      "중유",
+      "등유"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-19",
+    "exam": "2015년 07월 19일",
+    "subject": "공업경영",
+    "num": 19,
+    "question": "도수분포표에서 알 수 있는 정보로 가장 거리가 먼 것은?",
+    "options": [
+      "로트 분포의 모양",
+      "100단위당 부적합 수",
+      "로트의 평균 및 표준편차",
+      "규격과의 비교를 통한 부적합품률의 추정"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-20",
+    "exam": "2015년 07월 19일",
+    "subject": "공업경영",
+    "num": 20,
+    "question": "TPM활동 체제 구축을 위한 5가지 기둥과 가장 거리가 먼 것은?",
+    "options": [
+      "설비초기관리체제 구축 활동",
+      "설비효율화의 개별개선 활동",
+      "운전과 보전의 스킬 업 훈련 활동",
+      "설비경제성검토를 위한 설비투자분석 활동"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-21",
+    "exam": "2015년 07월 19일",
+    "subject": "공업경영",
+    "num": 21,
+    "question": "자전거를 셀방식으로 생산하는 공장에서 자전거 1대당 소요 공수가 14.5H이며 1일 8H, 월 25일 작업을 한다면 작업자 1명 당 월 생산 가능 대수는 몇 대인가? (단, 작업자의 생 산종합효율은 80%이다.)",
+    "options": [
+      "10대",
+      "11대",
+      "13대",
+      "14대"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-22",
+    "exam": "2015년 07월 19일",
+    "subject": "공업경영",
+    "num": 22,
+    "question": "ASME에서 정의하고 있는 제품공정 분석표에서 사용되는 기 호 중 저장(Storage)을 표현한 것은?",
+    "options": [
+      "○",
+      "□",
+      "∇",
+      "⇒"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-23",
+    "exam": "2015년 07월 19일",
+    "subject": "공업경영",
+    "num": 23,
+    "question": "로트에서 랜덤하게 시료를 추출하여 검사한 후 그 결과에 따라 로트의 합격, 불합격을 판정하는 검사방법을 무엇이라 하는가?",
+    "options": [
+      "자주검사",
+      "간접검사",
+      "전수검사",
+      "샘플링검사"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-24",
+    "exam": "2015년 07월 19일",
+    "subject": "공업경영",
+    "num": 24,
+    "question": "미리 정해진 일정 단위 중에 포함된 부적합수에 의거하여 공정을 관리할 때 사용되는 관리도는?",
+    "options": [
+      "c관리도",
+      "P 관리도",
+      "X관리도",
+      "nP관리도"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-25",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 25,
+    "question": "FR방식의 차량에서 추진축의 설명으로 틀린 것은?",
+    "options": [
+      "비틀림을 받으면서 고속회전하므로 크롬 니켈, 크롬몰리 브덴강을 사용하고 있다.",
+      "뒤차축의 중심이 변화하여 추진축의 각도가 변화하면 축의 길이도 이에 대응하여 변화된다.",
+      "두 개의 축이 어느 각도를 이룰 때 자재이음으로 십자 형, 트러니언, 플렉시블, 등속조인트 등이 있다.",
+      "대형차에서는 축의 비틀림에 의한 진동이나 소음을 방지 하기 위하여 토션댐퍼를 같이둔다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-26",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 26,
+    "question": "전자제어 현가장치에서 뒤 압력센서의 설명 중 틀린 것은?",
+    "options": [
+      "뒤 쇽업소버내의 공기압력을 감지하는 센서이다.",
+      "압력센서의 신호는 쇽업소버내의 압력변화에 따라 전압 값으로 나타난다.",
+      "화물 적재량이 많을 경우 공기압력이 규정값 이상이 되 어 작동하지 않는다.",
+      "뒤 압력센서에는 급기밸브와 솔레노이드밸브 어셈블리가 같이 설치되어 있다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-27",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 27,
+    "question": "튜브리스 타이어의 특징으로 가장 거리가 먼 것은?",
+    "options": [
+      "고속주행하여도 발열이 적다.",
+      "펑크수리가 간단하다.",
+      "림이 변형되어도 공기가 새지 않는다.",
+      "못 등에 찔러도 공기가 급격히 새지 않는다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-28",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 28,
+    "question": "마찰계수가 0.5인 포장도로에서 주행속도가 80km/h로 달리 는 자동차에 브레이크를 작용했을 때 제동거리는 약 얼마인가?",
+    "options": [
+      "25m",
+      "50m",
+      "75m",
+      "100m"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-29",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 29,
+    "question": "자동차의 안전규칙에 대한 설명으로 틀린 것은?",
+    "options": [
+      "자동차의 높이는 3m를 초과할 수 없다.",
+      "최저지상고는 공차상태에서 접지부분외의 부분은 지면과의 사이에 10cm 이상의 간격이 있어야 한다.",
+      "자동변속기의 중립위치는 전진위치와 후진위치 사이에 있어야 한다.",
+      "앞 방향으로 개폐되는 후드 걸쇠장치는 2차 장금 또는 2 개소 잠금이 가능한 구조이어야 한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-30",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 30,
+    "question": "자동변속기의 유성기어장치에서 선기어 잇수가 30, 링기어 잇수가 60일 때 링기어의 회전수는? (단, 선기어 고정, 캐리 어 구동 50회전)",
+    "options": [
+      "18rpm증속",
+      "33rpm감속",
+      "50rpm감속",
+      "75rpm 증속"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-31",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 31,
+    "question": "차속감응형 동력조향장치(EPS)에서 고속 주행시 조향력 제 어 방법으로 맞는 것은?",
+    "options": [
+      "조향력을 가볍게 한다.",
+      "조향력을 무겁게 한다.",
+      "고속제어는 하지 않는다.",
+      "조향력 제어를 순간적으로 정지한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-32",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 32,
+    "question": "앞바퀴 정렬 중 캐스터에 대한 설명으로 틀린 것은?",
+    "options": [
+      "킹핀 중심선의 연장이 노면과 교차하는 지점을 캐스터 점이라 한다.",
+      "캐스터 점과 타이어 접지면 중심과의 거리를 트레일이라 한다.",
+      "캐스터는 주행 중 바퀴에 복원성을 준다.",
+      "캐스터 점은 일반적으로 차륜 후방에 있다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-33",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 33,
+    "question": "동력조향장치에서 세이프티 체크밸브의 설명으로 틀린 것 은?",
+    "options": [
+      "세이프티 체크밸브는 컨트롤 밸브에 설치되어 있다.",
+      "엔진의 정지, 오일펌프의 고장 등 유압이 발생할 수 없 는 경우 조향휠의 조작을 기계적으로 작동이 가능하게 해 준다.",
+      "세이프티 체크밸브는 압력차에 의해 자동으로 열린다.",
+      "세이프티 테크밸브는 유압계통이 정상일 경우 밸브시트 에서 열려 오일이 잘 통과하도록 되어 있다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-34",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 34,
+    "question": "쇽업소버의 감쇠력 제어 작동 설명이 틀린 것은?",
+    "options": [
+      "노면의 충격을 스프링이 흡수하고 쇽업소버는 스프링진 동을 감쇠시킨다.",
+      "쇽업소버에는 작동유를 봉입한 실린더 피스톤 및 오리피 스로 구성되어 있다.",
+      "쇽업소버 내부의 오리피스를 통과하는 오일이 에너지를 흡수함으로 감쇠력이 생긴다.",
+      "쇽업소버 내부의 오리피스의 지름을 작게하면 감쇠력이 작게 된다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-35",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 35,
+    "question": "유체 클러치에서 와류에 의한 유체충돌을 감소시키는 장치 는?",
+    "options": [
+      "클러치",
+      "베인",
+      "가이드링",
+      "터빈 러너"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-36",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 36,
+    "question": "공차상태의 승용차(차량총중량이 차량중량의 1.2배 이상)는 최대안전경사각도가 좌우 각각 몇 도 이상 기울인 상태에서 전복되지 않아야 하는가?",
+    "options": [
+      "좌25도, 우35도",
+      "좌우 각각 35도",
+      "좌우 각각 25도",
+      "좌35도, 우 25도"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-37",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 37,
+    "question": "압축공기식 브레이크에서 공기탱크의 압력을 일정하게 유지 하고 공기탱크내의 압력에 의해 압축기를 다시 가동시키는 역할을 하는 밸브는?",
+    "options": [
+      "드레인 밸브",
+      "언로더 밸브",
+      "체크밸브",
+      "로드센싱 밸브"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-38",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 38,
+    "question": "차량의 여유 구동력을 크게하기 위한 방법이 아닌 것은?",
+    "options": [
+      "주행저항 적게 한다.",
+      "총감속비를 작게 한다.",
+      "엔진회전력을 크게 한다.",
+      "구동바퀴의 유효반지름을 작게 한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-39",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 39,
+    "question": "유압식 브레이크 회로에 잔압을 유지하는 목적이 아닌 것 은?",
+    "options": [
+      "브레이크 작동지연방지",
+      "회로내에 공기침입방지",
+      "베이퍼록 발생방지",
+      "제동압력 과다방지"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-40",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 40,
+    "question": "ABS에서 슬립상태를 판단하여 각 종 솔레노이드 밸브에 대 한 증압 및 감압형태를 결정하는 부품은?",
+    "options": [
+      "모터 및 펌프",
+      "ABS ECU",
+      "하이드로릭 밸브",
+      "EBD"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-41",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 41,
+    "question": "자동차의 전면 투영면적이 20%증가할 때 공기저항의 증가 비율은? (단, 투영면적을 제외한 모든 조건은 동일하다)",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-42",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 42,
+    "question": "자동변속기 차량을 밀거나 끌어서 시동을 할 수 없는 이유로 가장 거리가 먼 것은?",
+    "options": [
+      "토크컨버터가 마찰열에 의해 파손을 가져오기 때문이다.",
+      "구동바퀴로부터의 동력이 회전부분의 마찰을 가져오기 때문이다.",
+      "충분한 윤활이 안되어 구동부품의 소결을 가져오기 때문 이다.",
+      "중량이 무겁고 또한 밀어서 시동을 걸 경우 배터리의 손 상을 가져오기 때문이다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-43",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차섀시",
+    "num": 43,
+    "question": "자동변속기의 스톨테스트 결과 엔진회전수가 규정보다 낮을 때의 결함원인으로 가장 적절한 것은?",
+    "options": [
+      "변속기내의 유압라인 압력이 너무 낮다.",
+      "엔진 출력이 부족하다.",
+      "클러치 및 브레이크가 미끌어진다.",
+      "댐퍼클러치가 미끄러진다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-44",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 44,
+    "question": "스파크 플러그의 절연저항에 대한 설명으로 옳은 것은?",
+    "options": [
+      "절연 저항 측정은 절연저항계를 사용한다.",
+      "절연저항이 10MΩ이상이면 불량으로 판단한다.",
+      "절연저항 측정은 중심전극과 고전압 커넥터(단자너트)에서 측정한다.",
+      "절연체 균열이 발생되어도 엔진부조와 무관하다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-45",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 45,
+    "question": "자동차 네트워크 통신에서 게이트웨이 모듈의 설치목적으로 틀린 것은?",
+    "options": [
+      "네트워크간 서로 다른 통신속도 해결",
+      "서로 다른 프로토콜 중계",
+      "시스템 요구에 맞는 네트워크 구성 후 필요한 정보 공유",
+      "아날로그 신호를 디지털신호로 변환"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-46",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 46,
+    "question": "할로겐 전조등에 대한 설명 중 틀린 것은?",
+    "options": [
+      "색온도가 높아 밝은 적색광을 얻을 수 있다.",
+      "전구의 효율이 높아 밝기가 크다.",
+      "교행용의 필라멘트 아래에 차광판이 있어서 눈부심이 적 다.",
+      "할로겐 사이클로 흑화현상이 없어 수명을 다할 때 까지 밝기가 변하지 않는다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-47",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 47,
+    "question": "배터리의 외형표기에서 55D26R의 의미로 옳은 것은?",
+    "options": [
+      "55=성능랭크, D=배터리의 길이, 26=높이 폭, R=배터리의 극성위치",
+      "55=성능랭크, D=배터리의 길이, 26=높이 폭, R=배터리의 저항크기",
+      "55=성능랭크, D=높이 폭, 26=배터리의 길이, R=배터리의 극성위치",
+      "55=성능랭크, D=높이 폭, 26=배터리의 길이, R=배터리의 저항크기"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-48",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 48,
+    "question": "절연저항이 2MΩ인 고압케이블에 12kV의 고전압이 인가 될때 누설전류는?",
+    "options": [
+      "0.6mA",
+      "6mA",
+      "12mA",
+      "24mA"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-49",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 49,
+    "question": "발전기의 기전력에 대한 설명으로 틀린 것은?",
+    "options": [
+      "로터 코일에 흐르는 전류가 클수록 기전력은 커진다.",
+      "로터 코일의 회전속도가 빠를수록 기전력은 작아진다.",
+      "자극수가 적을수록 기전력은 작아진다.",
+      "코일의 권수가 많을수록 기전력은 커진다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-50",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 50,
+    "question": "에어백 장치의 기능을 설명한 것으로 틀린 것은?",
+    "options": [
+      "프리텐셔너는 에어백 전개시 안전벨트를 잡아 당겨서 운 전자를 시트에 단단히 고정시킨다.",
+      "로드 리미트는 안전벨트에 일정 하중 이상 가해질 경우 승객의 가슴부위 상해를 최소로 해 주는 장치이다.",
+      "클럭 스프링은 조향 휠의 에어백과 조향 컬럼 사이에 설 치되어 있다.",
+      "안전센서는 승객의 안전벨트 착용여부를 감지하는 센서 이다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-51",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 51,
+    "question": "자동차 에어컨 냉동사이클 방식 중 TXV(thermal expansion valve)방식에서는 팽창밸브에서 교축작용이 이루어진다. CCOT(clutch cycling orifice tube)방식의 구성품은?",
+    "options": [
+      "어큐물레이터",
+      "에버포레이터",
+      "컨덴서",
+      "오리피스 튜브"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-52",
+    "exam": "2015년 07월 19일",
+    "subject": "자동차전기",
+    "num": 52,
+    "question": "그로울러 시험기로 시험할 수 없는 것은?",
+    "options": [
+      "전기자의 저항시험",
+      "전기자의 단선시험",
+      "전기자의 단락시험",
+      "전기자의 접지시험"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-53",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 53,
+    "question": "차체 패널 조립시의 설명으로 틀린 것은?",
+    "options": [
+      "외장 패널을 부착할 때 간격과 단 차이를 맞춘다.",
+      "부착 조정을 위해 패널을 임의로 가공한다.",
+      "패널을 부착할 때 흠집이 나지 않도록 한다.",
+      "패널을 부착할 때 기준선을 중심으로 설치한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-54",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 54,
+    "question": "용접 패널에서 전단 가공의 종류가 아닌 것은?",
+    "options": [
+      "스프링 백",
+      "블랭킹",
+      "펀칭",
+      "트리밍"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-55",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 55,
+    "question": "다음 중 차체에 작용하는 응력의 종류에서 거리가 가장 먼 것은?",
+    "options": [
+      "전단응력",
+      "중력응력",
+      "비틀림 응력",
+      "압축응력"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-56",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 56,
+    "question": "도어나 트렁크 리드가 닫혔을 때 본체와 닿는 면을 부드럽 게 하기 위한 고무로서 개스킷 식으로 된 부품의 명칭은?",
+    "options": [
+      "웨더 스트립",
+      "그릴",
+      "몰딩",
+      "트림"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-57",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 57,
+    "question": "상도 도료 도장 시 보수용 도료의 칼라와 실차 칼라가 잘 맞지 않는 이유가 아닌 것은?",
+    "options": [
+      "신차 라인과 보수 도장 작업장의 작업환경 및 도장 작업 시스템이 다르기 때문이다.",
+      "신차 라인에서 사용하는 도료 타입과 보수용 도료에서 사용하는 도료타입이 다르기 때문이다.",
+      "신차라인에서 사용하는 도료도 생산 로트별로 칼라가 약 간 다르게 나온다.",
+      "신차라인에서 나오는 자동차의 칼라는 동일한 칼라의 경 우 자동차를 생산하는 공장에 관계없이 일정하다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-58",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 58,
+    "question": "건조 유형과 그에 맞는 도료를 연결한 것으로 옳지 않는 것 은?",
+    "options": [
+      "공기 건조형 - 에나멀 락카",
+      "소부 건조형 - 신차용 도료(아크릭 멜라민)",
+      "용제 증발형 - NC 락카",
+      "습기 경화형 - 칼라 코크"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-59",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 59,
+    "question": "스프레이 부스에 대한 설명으로 가장 거리가 먼 것은?",
+    "options": [
+      "부스의 급기장치는 필요한 바람을 소정의 온ㆍ습도를 조 절하고 먼지를 제거하는데 있다.",
+      "부스의 배기장치는 도료의 미스트를 배출하여 환경을 해 치는 일이 없도록 한다.",
+      "부스의 출입문은 바람이 약간 빨려들어 오는 것이 좋다.",
+      "부스의 조도는 가능하면 1000lux이상이 되어야 한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": ""
+  },
+  {
+    "id": "20150719-60",
+    "exam": "2015년 07월 19일",
+    "subject": "차체수리 및 도장",
+    "num": 60,
+    "question": "도장 후 건조 도막을 얻기 위하여 급격히 가열시키면 어떤 현상이 발생하는가?",
+    "options": [
+      "균열(cracking)",
+      "핀횰(pinhoile)",
+      "오렌지 필(orange peel)",
+      "흐름(sagging)"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": ""
+  }
+]
