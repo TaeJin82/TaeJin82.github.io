@@ -206,6 +206,26 @@
     }
     .mode-title { font-size: 16px; font-weight: 800; color: var(--text); }
     .mode-desc { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .resume-banner {
+      background: linear-gradient(135deg, #eff6ff, #dbeafe);
+      border: 1.5px solid #93c5fd;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .resume-info { min-width: 0; flex: 1; }
+    .resume-title { font-size: 14.5px; font-weight: 800; color: var(--primary); }
+    .resume-sub { font-size: 12.5px; color: #334155; margin-top: 2px; }
+    .resume-actions { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+    .mode-badge.resume {
+      background: var(--primary-bg);
+      color: var(--primary);
+      border: 1px solid #93c5fd;
+    }
     .mode-badge {
       font-size: 12px; font-weight: 700;
       padding: 4px 10px; border-radius: 999px;
@@ -737,16 +757,27 @@
       </div>
     </div>
 
+    <div class="card resume-banner hidden" id="resumeBanner">
+      <div class="resume-info">
+        <div class="resume-title" id="resumeTitle">▶ 최근 연습 이어풀기</div>
+        <div class="resume-sub" id="resumeSub"></div>
+      </div>
+      <div class="resume-actions">
+        <button class="mini-btn primary" onclick="resumeLatestPractice()">이어풀기</button>
+        <button class="mini-btn" onclick="clearLatestPractice()">초기화</button>
+      </div>
+    </div>
+
     <div class="mode-grid">
       <button class="mode-btn" onclick="startSession('practice')">
         <div class="mode-left">
           <div class="mode-icon" style="background:#dbeafe;color:#1e40af;">✏️</div>
           <div>
             <div class="mode-title">연습모드</div>
-            <div class="mode-desc">문제를 풀면 즉시 정답·공식·Gemini AI 해설 확인</div>
+            <div class="mode-desc" id="practiceDesc">문제를 풀면 즉시 정답·공식·Gemini AI 해설 확인</div>
           </div>
         </div>
-        <span class="mode-badge">즉시 채점</span>
+        <span class="mode-badge" id="practiceBadge">즉시 채점</span>
       </button>
 
       <button class="mode-btn" onclick="startSession('exam')">
@@ -805,6 +836,7 @@
       </div>
       <div class="flex-row">
         <span class="pill timer hidden" id="timerPill">60:00</span>
+        <button class="mini-btn hidden" id="resetPracticeBtn" onclick="resetCurrentPractice()">↺ 처음부터</button>
         <button class="mini-btn hidden" id="reviewSubModeBtn" onclick="toggleReviewSubMode()">해설 보기 전환</button>
         <button class="mini-btn primary hidden" id="omrBtn" onclick="openOmrModal()">OMR 답안지</button>
       </div>
@@ -1068,17 +1100,21 @@ const KEYS = {
   AI_KEY: "auto_cbt_gemini_key",
   AI_MODEL: "auto_cbt_gemini_model",
   AI_AUTO: "auto_cbt_gemini_auto",
-  AI_CACHE: "auto_cbt_gemini_cache_v2"
+  AI_CACHE: "auto_cbt_gemini_cache_v2",
+  PRACTICE_PROGRESS: "auto_cbt_practice_progress_v1"
 };
 
 let allQuestions = [];
 let wrongIds = new Set();
 let bookmarkIds = new Set();
 let aiCache = {};
+let practiceProgress = {};
 
 let session = {
   mode: "practice", // practice | exam | study | wrong | bookmark | exam_review
   subMode: "quiz",  // for wrong/bookmark: quiz | study
+  practiceKey: null,
+  isShuffled: false,
   list: [],
   idx: 0,
   answers: {},      // { qId: chosenIndex }
@@ -1100,6 +1136,7 @@ function loadState() {
   try { wrongIds = new Set(JSON.parse(localStorage.getItem(KEYS.WRONG) || "[]")); } catch { wrongIds = new Set(); }
   try { bookmarkIds = new Set(JSON.parse(localStorage.getItem(KEYS.BOOKMARK) || "[]")); } catch { bookmarkIds = new Set(); }
   try { aiCache = JSON.parse(localStorage.getItem(KEYS.AI_CACHE) || "{}"); } catch { aiCache = {}; }
+  try { practiceProgress = JSON.parse(localStorage.getItem(KEYS.PRACTICE_PROGRESS) || "{}"); } catch { practiceProgress = {}; }
 
   updateAiStatusUI();
   renderHome();
@@ -1332,10 +1369,129 @@ function getFilteredQuestions() {
 function updateFilteredCount() {
   const cnt = getFilteredQuestions().length;
   document.getElementById("filteredCountText").textContent = `선택됨: ${cnt}문항`;
+  updatePracticeResumeUI();
+}
+
+// ==================== PRACTICE PROGRESS (AUTO RESUME) ====================
+function getPracticeKey(examVal, subjVal) {
+  return `${examVal}__${subjVal}`;
+}
+
+function savePracticeProgressMap() {
+  try { localStorage.setItem(KEYS.PRACTICE_PROGRESS, JSON.stringify(practiceProgress)); } catch {}
+}
+
+function saveCurrentPracticeProgress() {
+  if (session.mode !== "practice" || !session.practiceKey || !session.list.length) return;
+  const curQ = session.list[session.idx];
+  const [examVal, subjVal] = session.practiceKey.split("__");
+  practiceProgress[session.practiceKey] = {
+    examVal,
+    subjVal,
+    idx: session.idx,
+    qId: curQ ? curQ.id : null,
+    total: session.list.length,
+    answers: { ...session.answers },
+    shuffledIds: session.isShuffled ? session.list.map(q => q.id) : null,
+    updatedAt: Date.now()
+  };
+  savePracticeProgressMap();
+}
+
+function clearPracticeProgress(key) {
+  if (key && practiceProgress[key]) {
+    delete practiceProgress[key];
+    savePracticeProgressMap();
+  }
+}
+
+function getLatestPracticeEntry() {
+  const entries = Object.entries(practiceProgress || {})
+    .filter(([_, v]) => v && typeof v.idx === "number" && v.total > 0)
+    .filter(([_, v]) => {
+      // Only show if matching questions exist
+      return allQuestions.some(q =>
+        (v.examVal === "ALL" || (q.exam || "기타") === v.examVal) &&
+        (v.subjVal === "ALL" || (q.subject || "일반") === v.subjVal)
+      );
+    })
+    .sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
+  return entries.length ? { key: entries[0][0], data: entries[0][1] } : null;
+}
+
+function updatePracticeResumeUI() {
+  const examVal = document.getElementById("examFilter")?.value || "ALL";
+  const subjVal = document.getElementById("subjectFilter")?.value || "ALL";
+  const key = getPracticeKey(examVal, subjVal);
+  const saved = practiceProgress[key];
+  const badge = document.getElementById("practiceBadge");
+  const desc = document.getElementById("practiceDesc");
+
+  if (badge && desc) {
+    if (saved && saved.total > 0 && (saved.idx > 0 || Object.keys(saved.answers || {}).length > 0)) {
+      const pos = Math.min(saved.idx + 1, saved.total);
+      badge.textContent = `${pos}/${saved.total} 이어풀기`;
+      badge.classList.add("resume");
+      desc.textContent = `마지막 위치(${pos}번)부터 바로 이어서 풀 수 있습니다`;
+    } else {
+      badge.textContent = "즉시 채점";
+      badge.classList.remove("resume");
+      desc.textContent = "문제를 풀면 즉시 정답·공식·Gemini AI 해설 확인";
+    }
+  }
+
+  const banner = document.getElementById("resumeBanner");
+  const latest = getLatestPracticeEntry();
+  if (banner) {
+    if (latest && (latest.data.idx > 0 || Object.keys(latest.data.answers || {}).length > 0)) {
+      const d = latest.data;
+      const eLabel = d.examVal === "ALL" ? "전체 회차" : d.examVal;
+      const sLabel = d.subjVal === "ALL" ? "전체 과목" : d.subjVal;
+      const pos = Math.min(d.idx + 1, d.total);
+      const solvedCnt = Object.keys(d.answers || {}).length;
+      document.getElementById("resumeSub").textContent =
+        `${eLabel} · ${sLabel} · ${pos} / ${d.total}번 (풀이 ${solvedCnt}문항)`;
+      banner.classList.remove("hidden");
+    } else {
+      banner.classList.add("hidden");
+    }
+  }
+}
+
+function resumeLatestPractice() {
+  const latest = getLatestPracticeEntry();
+  if (!latest) return showToast("이어풀기 기록이 없습니다.");
+  const examSel = document.getElementById("examFilter");
+  const subjSel = document.getElementById("subjectFilter");
+  if ([...examSel.options].some(o => o.value === latest.data.examVal)) {
+    examSel.value = latest.data.examVal;
+  }
+  if ([...subjSel.options].some(o => o.value === latest.data.subjVal)) {
+    subjSel.value = latest.data.subjVal;
+  }
+  updateFilteredCount();
+  startSession("practice", false);
+}
+
+function clearLatestPractice() {
+  const latest = getLatestPracticeEntry();
+  if (!latest) return;
+  if (!confirm("저장된 연습모드 진행 위치를 초기화할까요?")) return;
+  clearPracticeProgress(latest.key);
+  updatePracticeResumeUI();
+  showToast("연습모드 진행 위치가 초기화되었습니다.");
+}
+
+function resetCurrentPractice() {
+  if (session.mode !== "practice") return;
+  if (!confirm("현재 연습모드를 1번 문제부터 처음부터 다시 풀까요?")) return;
+  clearPracticeProgress(session.practiceKey);
+  startSession("practice", true);
+  showToast("1번 문제부터 새로 시작합니다.");
 }
 
 // ==================== SESSION START ====================
-function startSession(mode) {
+function startSession(mode, forceFresh = false) {
   stopTimer();
   let list = [];
   if (mode === "wrong") {
@@ -1349,17 +1505,56 @@ function startSession(mode) {
     if (list.length === 0) return showToast("선택한 조건에 해당하는 문제가 없습니다.");
   }
 
-  if (document.getElementById("shuffleCheck").checked) {
-    list = [...list].sort(() => Math.random() - 0.5);
+  const examVal = document.getElementById("examFilter").value;
+  const subjVal = document.getElementById("subjectFilter").value;
+  const pKey = mode === "practice" ? getPracticeKey(examVal, subjVal) : null;
+  const saved = (mode === "practice" && !forceFresh && pKey) ? practiceProgress[pKey] : null;
+
+  let startIdx = 0;
+  let restoredAnswers = {};
+  let isShuffled = document.getElementById("shuffleCheck").checked;
+  let resumed = false;
+
+  if (saved && saved.total > 0 && (saved.idx > 0 || Object.keys(saved.answers || {}).length > 0)) {
+    if (Array.isArray(saved.shuffledIds) && saved.shuffledIds.length > 0) {
+      const byId = new Map(list.map(q => [q.id, q]));
+      const ordered = saved.shuffledIds.map(id => byId.get(id)).filter(Boolean);
+      const seen = new Set(ordered.map(q => q.id));
+      list.forEach(q => { if (!seen.has(q.id)) ordered.push(q); });
+      list = ordered;
+      isShuffled = true;
+    } else {
+      list = [...list];
+      isShuffled = false;
+    }
+
+    if (saved.qId) {
+      const foundIdx = list.findIndex(q => q.id === saved.qId);
+      startIdx = foundIdx >= 0 ? foundIdx : Math.min(saved.idx || 0, list.length - 1);
+    } else {
+      startIdx = Math.min(saved.idx || 0, list.length - 1);
+    }
+
+    const validIds = new Set(list.map(q => q.id));
+    Object.entries(saved.answers || {}).forEach(([qid, ans]) => {
+      if (validIds.has(qid)) restoredAnswers[qid] = ans;
+    });
+    resumed = true;
   } else {
-    list = [...list];
+    if (isShuffled) {
+      list = [...list].sort(() => Math.random() - 0.5);
+    } else {
+      list = [...list];
+    }
   }
 
   session.mode = mode;
   session.subMode = "quiz";
+  session.practiceKey = pKey;
+  session.isShuffled = isShuffled;
   session.list = list;
-  session.idx = 0;
-  session.answers = {};
+  session.idx = startIdx;
+  session.answers = restoredAnswers;
 
   document.getElementById("homeView").classList.add("hidden");
   document.getElementById("resultView").classList.add("hidden");
@@ -1379,6 +1574,7 @@ function startSession(mode) {
   document.getElementById("timerPill").classList.toggle("hidden", !isExam);
   document.getElementById("omrBtn").classList.toggle("hidden", !isExam);
   document.getElementById("submitExamBtn").classList.toggle("hidden", !isExam);
+  document.getElementById("resetPracticeBtn").classList.toggle("hidden", mode !== "practice");
 
   const isReviewList = mode === "wrong" || mode === "bookmark";
   const subBtn = document.getElementById("reviewSubModeBtn");
@@ -1397,6 +1593,13 @@ function startSession(mode) {
         submitExam(true);
       }
     }, 1000);
+  }
+
+  if (mode === "practice") {
+    saveCurrentPracticeProgress();
+    if (resumed) {
+      showToast(`이전 위치(${startIdx + 1}번)부터 이어서 풉니다.`);
+    }
   }
 
   renderQuestion();
@@ -1554,6 +1757,9 @@ function selectOption(optIdx) {
       saveWrong();
     }
   }
+  if (session.mode === "practice") {
+    saveCurrentPracticeProgress();
+  }
   renderQuestion();
 }
 
@@ -1564,12 +1770,20 @@ function moveQuestion(delta) {
     if (session.mode === "exam") {
       openOmrModal();
     } else {
-      showToast("모든 문항을 확인했습니다!");
+      if (session.mode === "practice") {
+        clearPracticeProgress(session.practiceKey);
+        showToast("모든 문항을 완료했습니다! 다음 연습은 1번부터 시작합니다.");
+      } else {
+        showToast("모든 문항을 확인했습니다!");
+      }
       goHome();
     }
     return;
   }
   session.idx = next;
+  if (session.mode === "practice") {
+    saveCurrentPracticeProgress();
+  }
   renderQuestion();
 }
 
@@ -1713,6 +1927,7 @@ function reviewExamResult(onlyWrong, startIndex = 0) {
   document.getElementById("omrBtn").classList.add("hidden");
   document.getElementById("submitExamBtn").classList.add("hidden");
   document.getElementById("reviewSubModeBtn").classList.add("hidden");
+  document.getElementById("resetPracticeBtn").classList.add("hidden");
   renderQuestion();
 }
 
