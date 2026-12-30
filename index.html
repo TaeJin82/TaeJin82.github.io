@@ -1138,6 +1138,7 @@ function loadState() {
   try { aiCache = JSON.parse(localStorage.getItem(KEYS.AI_CACHE) || "{}"); } catch { aiCache = {}; }
   try { practiceProgress = JSON.parse(localStorage.getItem(KEYS.PRACTICE_PROGRESS) || "{}"); } catch { practiceProgress = {}; }
 
+  sortAllQuestions();
   updateAiStatusUI();
   renderHome();
   syncFromGitHub(false);
@@ -1207,6 +1208,7 @@ async function syncFromGitHub(manual = false) {
     const map = new Map(existingReal.map(q => [q.id, q]));
     loadedQuestions.forEach(q => map.set(q.id, q));
     allQuestions = [...map.values()];
+    sortAllQuestions();
     saveQuestions();
     renderHome();
     if (statusEl) statusEl.textContent = `✅ GitHub 자동 로드 완료 (${loadedFiles}개 파일 · ${loadedQuestions.length}문항)`;
@@ -1321,6 +1323,18 @@ function renderSafeMarkdownWithMath(rawText) {
 }
 
 // ==================== HOME & FILTERS ====================
+function compareTextAsc(a, b) {
+  return String(a || "").localeCompare(String(b || ""), "ko", { numeric: true, sensitivity: "base" });
+}
+
+function sortAllQuestions() {
+  allQuestions.sort((a, b) => {
+    const examCmp = compareTextAsc(a.exam || "기타", b.exam || "기타");
+    if (examCmp !== 0) return examCmp;
+    return (Number(a.num) || 0) - (Number(b.num) || 0);
+  });
+}
+
 function renderHome() {
   document.getElementById("statTotal").textContent = allQuestions.length;
   const validWrong = allQuestions.filter(q => wrongIds.has(q.id)).length;
@@ -1335,7 +1349,7 @@ function renderHome() {
   const prevExam = examSel.value || "ALL";
   const prevSubj = subjSel.value || "ALL";
 
-  const exams = [...new Set(allQuestions.map(q => q.exam || "기타"))];
+  const exams = [...new Set(allQuestions.map(q => q.exam || "기타"))].sort(compareTextAsc);
   const subjects = [...new Set(allQuestions.map(q => q.subject || "일반"))];
 
   examSel.innerHTML = `<option value="ALL">전체 회차 (${allQuestions.length}문항)</option>` +
@@ -2166,6 +2180,7 @@ function mergeQuestions(newItems, replaceAll = false) {
     newItems.forEach(q => map.set(q.id, q));
     allQuestions = [...map.values()];
   }
+  sortAllQuestions();
   saveQuestions();
   renderHome();
 }
@@ -2210,7 +2225,7 @@ function renderExamManageList() {
     const k = q.exam || "기타";
     groups[k] = (groups[k] || 0) + 1;
   });
-  wrap.innerHTML = Object.entries(groups).map(([exam, cnt]) => `
+  wrap.innerHTML = Object.entries(groups).sort(([a], [b]) => compareTextAsc(a, b)).map(([exam, cnt]) => `
     <div class="exam-list-item">
       <span><strong>${escapeHtml(exam)}</strong> (${cnt}문항)</span>
       <button class="mini-btn danger" onclick="deleteExamGroup('${escapeHtml(exam).replace(/'/g, "\\'")}')">삭제</button>
