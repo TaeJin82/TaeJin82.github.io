@@ -1,0 +1,964 @@
+[
+  {
+    "id": "cbt02-01",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 1,
+    "question": "자동차의 중량 및 하중분포를 측정하는 조건으로 틀린 것은?",
+    "options": [
+      "자동차는 공차 또는 적차 상태를 각각 측정한다.",
+      "연결자동차는 연결한 상태로 측정한다.",
+      "공차상태의 중량 분포로서 적차 상태의 중량 분포를 산출하기가 어려울 때에는 공차 상태만 측정한다.",
+      "측정단위는 kgf으로 한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "공차상태로부터 적차상태를 산출하기 어려울 때는 적차상태도 직접 측정해야 합니다."
+  },
+  {
+    "id": "cbt02-02",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 2,
+    "question": "기관이 고속에서 회전력의 저하를 가져오는 이유는?",
+    "options": [
+      "관성에 의해서 점화시기가 너무 진각되기 때문이다.",
+      "충전 효율이 너무 높기 때문이다.",
+      "체적효율이 낮아지기 때문이다.",
+      "혼합비가 너무 농후하기 때문이다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "고속 회전 시 흡입 시간이 짧아지고 흡기 유동 저항이 커져 체적효율이 떨어지므로 토크(회전력)가 저하됩니다."
+  },
+  {
+    "id": "cbt02-03",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 3,
+    "question": "오버스퀘어 엔진의 장점이 아닌 것은?",
+    "options": [
+      "피스톤 평균속도를 올리지 않고 회전속도를 높일 수 있다.",
+      "흡·배기밸브의 지름을 크게 할 수 있어 단위 실린더 체적당 흡입 효율을 높일 수 있다.",
+      "직렬형인 경우 엔진의 높이를 낮게 할 수 있다.",
+      "엔진의 길이가 짧고 진동이 작다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "오버스퀘어(단행정) 엔진은 내경이 커서 직렬형 기준 엔진 길이가 길어집니다."
+  },
+  {
+    "id": "cbt02-04",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 4,
+    "question": "연소실 체적이 $45\\text{ cm}^3$, 압축비가 $7.3$일 때 이 기관의 행정체적은 몇 $\\text{cm}^3$인가?",
+    "options": [
+      "$283.5$",
+      "$293.5$",
+      "$328.5$",
+      "$338.5$"
+    ],
+    "answer": 0,
+    "formula": "$\\varepsilon = \\frac{V_s + V_c}{V_c} \\Rightarrow V_s = V_c(\\varepsilon - 1)$",
+    "explanation": "$$V_s = 45 \\times (7.3 - 1) = 45 \\times 6.3 = 283.5\\text{ cm}^3$$"
+  },
+  {
+    "id": "cbt02-05",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 5,
+    "question": "헤드개스킷이 파손될 때 일어나는 현상 중 해당되지 않는 것은?",
+    "options": [
+      "냉각수에 기포가 생긴다.",
+      "방열기의 상부에 기름이 뜬다.",
+      "압축압력이 저하되어 시동이 잘 안 된다.",
+      "연소실에 카본이 잘 부착되지 않는다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "실린더 헤드 개스킷 파손 시 냉각수 기포, 오일 혼입, 압축압력 저하가 발생하며, 오일이 연소실로 유입되어 오히려 카본 부착이 증가합니다."
+  },
+  {
+    "id": "cbt02-06",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 6,
+    "question": "실린더 지름이 $50\\text{ mm}$, 피스톤의 평균속도가 $20\\text{ m/s}$인 기관에서 흡입가스의 평균속도가 $50\\text{ m/s}$일 때, 흡입밸브의 유로 면적($\\text{cm}^2$)은?",
+    "options": [
+      "약 $7.9$",
+      "약 $8.6$",
+      "약 $15.3$",
+      "약 $21.6$"
+    ],
+    "answer": 0,
+    "formula": "$A_2 = \\frac{\\frac{\\pi}{4}D^2 v_1}{v_2}$",
+    "explanation": "$$A_2 = \\frac{0.7854 \\times 5^2 \\times 20}{50} \\approx 7.85\\text{ cm}^2 \\approx 7.9\\text{ cm}^2$$"
+  },
+  {
+    "id": "cbt02-07",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 7,
+    "question": "직렬형 6실린더 기관의 점화순서가 1-5-3-6-2-4에서 1번 실린더가 폭발행정 $\\text{ATDC } 30^\\circ$에 위치할 때 2번 실린더의 행정과 피스톤 위치는?",
+    "options": [
+      "배기행정, $\\text{BTDC } 30^\\circ$",
+      "배기행정, $\\text{BTDC } 60^\\circ$",
+      "배기행정, $\\text{BTDC } 90^\\circ$",
+      "배기행정, $\\text{BTDC } 180^\\circ$"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "6기통은 $120^\\circ$ 간격으로 폭발하며 2번은 1번보다 $480^\\circ$ 뒤(또는 $240^\\circ$ 앞)입니다. 1번이 $30^\\circ$일 때 2번은 $30 + 240 = 270^\\circ$(배기행정 $\\text{BTDC } 90^\\circ$)입니다."
+  },
+  {
+    "id": "cbt02-08",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 8,
+    "question": "기관의 과열원인으로 틀린 것은?",
+    "options": [
+      "라디에이터 압력 캡의 스프링 장력 부족",
+      "라디에이터 코어 막힘",
+      "팬벨트 장력 부족이나 끊어짐",
+      "수온조절기가 열린 상태로 고장"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "수온조절기가 열린 상태로 고장 나면 엔진이 과냉 상태가 됩니다."
+  },
+  {
+    "id": "cbt02-09",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 9,
+    "question": "자동차용 윤활유에 물리적 또는 화학적 성질을 강화하여 윤활성을 향상시키기 위해 사용하는 첨가제가 갖추어야 할 조건이 아닌 것은?",
+    "options": [
+      "휘발성이 낮을 것",
+      "물에 대한 안정성이 우수할 것",
+      "첨가제 상호간 빠른 반응으로 침전될 것",
+      "윤활유에 대한 첨가제의 용해도가 충분할 것"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "첨가제는 상호 반응하거나 침전되지 않고 윤활유에 안정적으로 용해되어 있어야 합니다."
+  },
+  {
+    "id": "cbt02-10",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 10,
+    "question": "핫 필름 타입(Hot Film Type)의 에어플로센서에 대한 특징을 설명한 것으로 옳은 것은?",
+    "options": [
+      "세라믹 기판을 층 저항으로 집적시켰다.",
+      "자기 청정기능의 열선이 있다.",
+      "백금 선을 사용한다.",
+      "와류에 의한 주파수를 검출하여 공기량을 측정한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "핫 필름식은 세라믹 기판에 백금 박막 저항을 집적시켜 내구성과 응답성이 우수합니다."
+  },
+  {
+    "id": "cbt02-11",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 11,
+    "question": "디젤기관의 연소과정 중에서 디젤노크에 직접적인 영향을 미치는 기간은?",
+    "options": [
+      "착화 지연기간",
+      "폭발적 연소기간",
+      "제어 연소기간",
+      "후기 연소기간"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "디젤 노크는 착화 지연기간이 길어져 미연소 연료가 과다 축적된 후 일시에 연소할 때 발생합니다."
+  },
+  {
+    "id": "cbt02-12",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 12,
+    "question": "비중 $0.85$인 가솔린 $0.5\\text{ kg}$을 완전 연소시키는데 필요한 공기량은? (단, 공연비는 $14.5:1$이다.)",
+    "options": [
+      "$4.15\\text{ kg}$",
+      "$5.17\\text{ kg}$",
+      "$6.16\\text{ kg}$",
+      "$7.25\\text{ kg}$"
+    ],
+    "answer": 3,
+    "formula": "$W_a = W_f \\times (A/F)$",
+    "explanation": "연료가 이미 질량($0.5\\text{ kg}$)으로 주어졌으므로:\n$$W_a = 0.5 \\times 14.5 = 7.25\\text{ kg}$$"
+  },
+  {
+    "id": "cbt02-13",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 13,
+    "question": "다음 중 행정체적이나 회전속도에 변화를 주지 않고 기관의 흡기 효율을 높이기 위한 방법은?",
+    "options": [
+      "여과기 설치",
+      "과급기 설치",
+      "흡기관의 진공도 이용",
+      "EGR 밸브 설치"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "과급기(터보차저/슈퍼차저)를 설치하면 흡입공기를 압축 공급해 체적효율과 출력을 크게 높일 수 있습니다."
+  },
+  {
+    "id": "cbt02-14",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 14,
+    "question": "자동차 배출 가스는 그 배출원에 따라 3가지로 구분하는데 여기에 해당되지 않는 것은?",
+    "options": [
+      "불활성 가스",
+      "배기 가스",
+      "블로바이 가스",
+      "연료증발 가스"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "자동차 배출가스 3대 배출원은 배기가스, 블로바이 가스, 연료증발 가스입니다."
+  },
+  {
+    "id": "cbt02-15",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 15,
+    "question": "전자제어 가솔린 연료분사 엔진의 특성으로 틀린 것은?",
+    "options": [
+      "유해 배기가스가 감소한다.",
+      "압축압력이 상승하여 토크가 증가한다.",
+      "기화기식 엔진에 비해 연비를 향상시킬 수 있다.",
+      "급격한 부하 변동에도 연료공급이 신속히 이루어진다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "전자제어 연료분사 장치가 실린더의 기계적 압축압력을 직접 상승시키지는 않습니다."
+  },
+  {
+    "id": "cbt02-16",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 16,
+    "question": "전자제어 연료 분사방식의 엔진에 사용되는 센서 중 부특성 서미스터(NTC) 소자를 이용한 센서는?",
+    "options": [
+      "냉각수온센서, 산소센서",
+      "흡기온센서, 대기압센서",
+      "대기압센서, 스로틀포지션센서",
+      "냉각수온센서, 흡기온센서"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "온도 감지용 냉각수온센서와 흡기온센서는 NTC 서미스터를 사용합니다."
+  },
+  {
+    "id": "cbt02-17",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차엔진",
+    "num": 17,
+    "question": "커먼레일 기관의 크랭킹 시 레일압력조절밸브의 공급 전원이 $0\\text{ V}$일 때 나타나는 현상은?",
+    "options": [
+      "시동 안 됨",
+      "가속 불량",
+      "매연과다 발생",
+      "아이들(idle) 부조"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "레일압력조절밸브에 전원이 공급되지 않으면 레일압력이 시동 기준치까지 형성되지 않아 시동이 걸리지 않습니다."
+  },
+  {
+    "id": "cbt02-18",
+    "exam": "CBT 기출복원 2회",
+    "subject": "공업경영",
+    "num": 18,
+    "question": "도수분포표에서 도수가 최대인 곳의 대표치를 말하는 것은?",
+    "options": [
+      "중위수",
+      "비대칭도",
+      "모드(mode)",
+      "첨도"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "도수분포표에서 도수가 가장 큰 계급의 대표값을 최빈값(모드, mode)이라고 합니다."
+  },
+  {
+    "id": "cbt02-19",
+    "exam": "CBT 기출복원 2회",
+    "subject": "공업경영",
+    "num": 19,
+    "question": "그림과 같은 계획공정도(Network)에서 주공정은? (단, 화살표 아래의 숫자는 활동시간을 나타낸 것이다.)",
+    "options": [
+      "① - ③ - ⑥",
+      "① - ② - ⑤ - ⑥",
+      "① - ② - ④ - ⑤ - ⑥",
+      "① - ③ - ④ - ⑤ - ⑥"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "경로별 소요시간: ①-③-⑥(45), ①-②-④-⑤-⑥(44), ①-②-⑤-⑥(42), ①-③-④-⑤-⑥(41)이므로 최장 경로인 ①-③-⑥이 주공정입니다.",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "cbt02-20",
+    "exam": "CBT 기출복원 2회",
+    "subject": "공업경영",
+    "num": 20,
+    "question": "미리 정해진 일정단위 중에 포함된 부적합수에 의거하여 공정을 관리할 때 사용되는 관리도는?",
+    "options": [
+      "$c$ 관리도",
+      "$p$ 관리도",
+      "$\\bar{X}$ 관리도",
+      "$np$ 관리도"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "일정 단위당 부적합수(결점수)를 관리하는 관리도는 $c$ 관리도입니다."
+  },
+  {
+    "id": "cbt02-21",
+    "exam": "CBT 기출복원 2회",
+    "subject": "공업경영",
+    "num": 21,
+    "question": "표준시간을 내경법으로 구하는 수식으로 맞는 것은?",
+    "options": [
+      "$\\text{표준시간} = \\text{정미시간} + \\text{여유시간}$",
+      "$\\text{표준시간} = \\text{정미시간} \\times (1 + \\text{여유율})$",
+      "$\\text{표준시간} = \\text{정미시간} \\times \\frac{1}{1 - \\text{여유율}}$",
+      "$\\text{표준시간} = \\text{정미시간} \\times \\frac{1}{1 + \\text{여유율}}$"
+    ],
+    "answer": 2,
+    "formula": "$\\text{표준시간} = \\frac{\\text{정미시간}}{1 - \\text{여유율}}$",
+    "explanation": "내경법 표준시간은 $\\text{정미시간} \\times \\frac{1}{1 - \\text{여유율}}$입니다."
+  },
+  {
+    "id": "cbt02-22",
+    "exam": "CBT 기출복원 2회",
+    "subject": "공업경영",
+    "num": 22,
+    "question": "다음 내용은 설비보전조직에 대한 설명이다. 어떤 조직의 형태에 대한 설명인가?\n[보기]\n- 보전 작업자는 조직상 각 제조부문의 감독자 밑에 둔다.\n- 단점: 생산우선에 의한 보전작업 경시, 보전기술 향상의 곤란성\n- 장점: 운전자와 일체감 및 현장감독의 용이성",
+    "options": [
+      "집중보전",
+      "지역보전",
+      "부문보전",
+      "절충보전"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "각 제조부문 감독자 소속으로 보전요원을 배치하는 조직은 부문보전입니다."
+  },
+  {
+    "id": "cbt02-23",
+    "exam": "CBT 기출복원 2회",
+    "subject": "공업경영",
+    "num": 23,
+    "question": "다음 데이터로부터 통계량을 계산한 것 중 틀린 것은?\n[데이터] $21.5,\\; 23.7,\\; 24.3,\\; 27.2,\\; 29.1$",
+    "options": [
+      "범위($R$) $= 7.6$",
+      "제곱합($S$) $= 7.59$",
+      "중앙값($Me$) $= 24.3$",
+      "시료분산($s^2$) $= 8.988$"
+    ],
+    "answer": 1,
+    "formula": "$S = s^2(n - 1)$",
+    "explanation": "편차 제곱합 $S = 8.988 \\times 4 = 35.952$입니다."
+  },
+  {
+    "id": "cbt02-24",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 24,
+    "question": "하이브리드 자동차 용어(KS R 0121)에서 충전시켜 다시 쓸 수 있는 전지를 의미하는 것은?",
+    "options": [
+      "1차 전지",
+      "2차 전지",
+      "3차 전지",
+      "4차 전지"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "충전과 방전을 반복해 재사용할 수 있는 전지를 2차 전지(축전지)라고 합니다."
+  },
+  {
+    "id": "cbt02-25",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 25,
+    "question": "하이브리드자동차용 슈퍼 커패시터의 용도에 대한 설명으로 옳은 것은?",
+    "options": [
+      "정속 주행 시 안정된 전기에너지를 공급할 수 있다.",
+      "배터리를 대신하여 항상 탑재되는 중요 장치이다.",
+      "축적된 에너지는 발진이나 가속 시 이용하기 좋다.",
+      "주로 등화장치에 전기에너지를 공급하는 장치이다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "슈퍼 커패시터는 출력밀도가 매우 높아 급가속·발진 시 대전류 보조 및 회생제동 에너지 급속 회수에 유리합니다."
+  },
+  {
+    "id": "cbt02-26",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 26,
+    "question": "주행 중인 하이브리드 자동차에서 제동 및 감속 시 충전불량 현상이 발생하였을 때 점검이 필요한 곳은?",
+    "options": [
+      "회생제동 장치",
+      "LDC 제어 장치",
+      "발진 제어 장치",
+      "12V용 충전 장치"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "감속·제동 시 운동에너지를 전기에너지로 회수해 고전압 배터리를 충전하는 기능은 회생제동 장치입니다."
+  },
+  {
+    "id": "cbt02-27",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 27,
+    "question": "차체 전장품이 증가하면서 도입된 LAN(local area network) 시스템의 장점으로 틀린 것은?",
+    "options": [
+      "설계 변경에 대한 대응이 용이하다.",
+      "스위치, 액추에이터 근처에 ECU를 설치할 수 있다.",
+      "전기기기의 사용 커넥터 수와 접속 부위의 감소로 신뢰성이 향상되었다.",
+      "자동차 전체 ECU를 통합시켜 크기는 증대되었으나 비용은 감소되었다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "차량 LAN 통신은 분산된 ECU 간 배선과 커넥터를 줄여 경량화·소형화·신뢰성 향상을 도모합니다."
+  },
+  {
+    "id": "cbt02-28",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 28,
+    "question": "전기자동차의 EPCU(Electric Power Control Unit)는 전력을 제어하는 통합형 모듈로, 고전압 배터리 전원을 받아 구동모터를 제어한다. 다음 중 EPCU에 속하지 않는 것은?",
+    "options": [
+      "VCU(Vehicle Control Unit)",
+      "MCU(Motor Control Unit)",
+      "TCU(Transmission Control Unit)",
+      "LDC(Low DC-DC Converter)"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "전기자동차 EPCU는 인버터(MCU), LDC, VCU 3가지가 통합된 모듈입니다. TCU는 자동변속기 제어장치입니다."
+  },
+  {
+    "id": "cbt02-29",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 29,
+    "question": "연료전지의 효율($\\eta$)을 구하는 식은?",
+    "options": [
+      "$\\eta = \\frac{1\\text{ mol의 연료가 생성하는 전기에너지}}{\\text{생성 엔트로피}}$",
+      "$\\eta = \\frac{1\\text{ mol의 연료가 생성하는 전기에너지}}{\\text{생성 엔탈피}}$",
+      "$\\eta = \\frac{10\\text{ mol의 연료가 생성하는 전기에너지}}{\\text{생성 엔트로피}}$",
+      "$\\eta = \\frac{10\\text{ mol의 연료가 생성하는 전기에너지}}{\\text{생성 엔탈피}}$"
+    ],
+    "answer": 1,
+    "formula": "$\\eta = \\frac{\\Delta G}{\\Delta H}$",
+    "explanation": "연료전지 이론 효율은 1 mol의 연료가 생성하는 전기에너지(깁스 자유에너지 변화)를 생성 엔탈피로 나눈 값입니다."
+  },
+  {
+    "id": "cbt02-30",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 30,
+    "question": "다음 그림과 같은 유성기어 장치에서 $A = 5\\text{ rpm}$이며, 댐퍼 클러치 작동일 때 $D$와 $B$는 일체로 결합된다. 이때 $C$의 회전속도는?",
+    "options": [
+      "회전하지 않는다.",
+      "$5\\text{ rpm}$",
+      "$10\\text{ rpm}$",
+      "$20\\text{ rpm}$"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "유성기어 3요소 중 2개 요소가 일체로 결합(직결)되면 전체가 한 덩어리로 회전하므로 출력 $C$의 회전속도는 입력과 같은 $5\\text{ rpm}$입니다.",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "cbt02-31",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 31,
+    "question": "자동변속기와 비교 시 무단변속기(CVT)의 장점으로 옳은 것은?",
+    "options": [
+      "변속 충격이 전혀 없어 승차감이 향상된다.",
+      "변속 시 엔진 토크를 감소시켜 연비가 향상된다.",
+      "자동차 주행속도와 상관없이 엔진을 최저연비 상태로 제어할 수 있다.",
+      "엔진을 최대 출력 상태로 지속적으로 제어할 수 있어 가속성이 우수하다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "CVT는 연속적인 변속비 변화로 변속 충격이 없어 승차감이 우수합니다."
+  },
+  {
+    "id": "cbt02-32",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 32,
+    "question": "변속기의 기어물림을 톱(top)으로 하였을 때는?",
+    "options": [
+      "구동바퀴의 회전력이 가장 크게 된다.",
+      "구동바퀴의 회전력은 변함없다.",
+      "구동바퀴의 회전력이 가장 작게 된다.",
+      "총 감속비가 크게 된다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "톱 기어(최고단)는 변속비가 가장 작으므로 차속은 빠르지만 구동바퀴의 회전력(토크)은 가장 작습니다."
+  },
+  {
+    "id": "cbt02-33",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 33,
+    "question": "장력 $300\\text{ N}$인 코일 스프링이 $6$개 설치된 클러치가 있다. 이 클러치의 정지 마찰계수가 $0.3$이면, 페이싱 한 면에 작용하는 마찰력은?",
+    "options": [
+      "$90\\text{ N}$",
+      "$540\\text{ N}$",
+      "$600\\text{ N}$",
+      "$1,080\\text{ N}$"
+    ],
+    "answer": 1,
+    "formula": "$P = \\mu \\cdot F \\cdot n$",
+    "explanation": "$$P = 0.3 \\times 300 \\times 6 = 540\\text{ N}$$"
+  },
+  {
+    "id": "cbt02-34",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 34,
+    "question": "드가르봉식 쇽업쇼버의 특징이 아닌 것은?",
+    "options": [
+      "구조가 복잡하고 피스톤이 1개이다.",
+      "실린더 내부의 압력이 약 $30\\text{ kgf/cm}^2$ 걸려있기 때문에 분해하는 것은 위험하다.",
+      "실린더가 하나로 되어 있기 때문에 방열효과가 좋다.",
+      "오랫동안 작동을 반복해도 감쇠효과가 저하되지 않는다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "드가르봉(모노튜브 가스식) 쇽업쇼버는 단통식으로 구조가 간단하고 프리 피스톤을 포함해 피스톤이 2개이며 방열성과 감쇠력 안정성이 우수합니다."
+  },
+  {
+    "id": "cbt02-35",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 35,
+    "question": "전자제어 현가장치(ECS) 장착 자동차에서 차고센서가 감지하는 곳은?",
+    "options": [
+      "지면과 액슬",
+      "프레임과 지면",
+      "차체와 지면",
+      "로워암과 차체"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "차고센서는 차체(프레임)와 현가장치 로워암 사이의 상대적 높이 변화를 링크로 감지합니다."
+  },
+  {
+    "id": "cbt02-36",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 36,
+    "question": "자동차의 축간거리가 $2.4\\text{ m}$, 바깥쪽 바퀴의 조향각이 $30^\\circ$, 안쪽 바퀴의 조향각이 $33^\\circ$일 때 최소 회전반경은? (단, 바퀴의 접지면 중심과 킹핀 중심과의 거리는 $15\\text{ cm}$)",
+    "options": [
+      "$4.95\\text{ m}$",
+      "$6.30\\text{ m}$",
+      "$6.80\\text{ m}$",
+      "$7.30\\text{ m}$"
+    ],
+    "answer": 0,
+    "formula": "$R = \\frac{L}{\\sin\\alpha} + r$",
+    "explanation": "$$R = \\frac{2.4}{\\sin 30^\\circ} + 0.15 = 4.8 + 0.15 = 4.95\\text{ m}$$"
+  },
+  {
+    "id": "cbt02-37",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 37,
+    "question": "동력조향장치의 세이프티 체크 밸브(safety check valve)에 대한 역할이다. 잘못된 것은?",
+    "options": [
+      "세이프티 체크 밸브는 컨트롤 밸브에 설치되어 있다.",
+      "세이프티 체크 밸브는 엔진의 정지, 오일펌프의 고장 등 유압이 발생할 수 없는 경우 기계적으로 작동이 가능하게 해 준다.",
+      "세이프티 체크 밸브는 압력차에 의해 자동으로 열린다.",
+      "세이프티 체크 밸브는 유압계통이 정상일 경우 밸브 시트에서 열려 오일이 잘 통과하도록 되어 있다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "세이프티 체크 밸브는 유압계통이 정상일 때는 '닫혀' 있으며, 유압 고장 시 수동 조향이 가능하도록 압력차로 열립니다."
+  },
+  {
+    "id": "cbt02-38",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 38,
+    "question": "자동차 마스터 실린더의 푸시로드에 작용하는 힘이 $150\\text{ kgf}$, 피스톤 면적이 $3\\text{ cm}^2$이면 마스터 실린더 내에 발생하는 유압은?",
+    "options": [
+      "$40\\text{ kgf/cm}^2$",
+      "$50\\text{ kgf/cm}^2$",
+      "$60\\text{ kgf/cm}^2$",
+      "$70\\text{ kgf/cm}^2$"
+    ],
+    "answer": 1,
+    "formula": "$P = \\frac{F}{A}$",
+    "explanation": "$$P = \\frac{150}{3} = 50\\text{ kgf/cm}^2$$"
+  },
+  {
+    "id": "cbt02-39",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 39,
+    "question": "제동장치에 사용되는 배력장치의 크기를 결정하는 요소는?",
+    "options": [
+      "진공탱크의 크기와 진공탱크의 재질",
+      "진공탱크의 크기와 진공의 크기",
+      "진공의 크기와 진공탱크의 재질",
+      "진공탱크의 형상과 압력의 크기"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "진공 배력장치의 배력 크기는 파워 피스톤(진공탱크)의 면적(크기)과 진공도(압력차)에 의해 결정됩니다."
+  },
+  {
+    "id": "cbt02-40",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 40,
+    "question": "EBD(electronic brake-force distribution) 제어의 장점을 설명한 것 중 가장 거리가 먼 것은?",
+    "options": [
+      "기계식 장치보다 빠른 응답성 제공",
+      "P밸브(프로포셔닝 밸브) 삭제 가능",
+      "차량 제동 조건 변화에 따른 이상적인 제동력 제공",
+      "휠 스피드 센서의 전 차종 공용화"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "EBD는 전자적으로 전·후륜 제동력을 배분해 기계식 P밸브를 대체하지만 휠 스피드 센서의 전 차종 공용화와는 무관합니다."
+  },
+  {
+    "id": "cbt02-41",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 41,
+    "question": "차량이 주행 중 ABS 작동조건에 해당되지 않음에도 불구하고 ABS 작동 진동(맥동)음이 발생되었을 때 예상할 수 있는 고장 원인으로 적합한 것은?",
+    "options": [
+      "제동등 스위치 커넥터 접촉 불량",
+      "하이드로릭 유니트 내부 밸브 릴레이 불량",
+      "휠 스피드센서 에어갭 불량(과다)",
+      "차속센서(Vehicle Speed Sensor) 불량"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "휠 스피드 센서 에어갭 과다나 톤 휠 손상 시 저속에서 신호 누락이 발생해 ABS ECU가 바퀴 잠김으로 오판하여 오작동(페달 맥동)이 일어날 수 있습니다."
+  },
+  {
+    "id": "cbt02-42",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차섀시",
+    "num": 42,
+    "question": "타이어 트레드 패턴(tread pattern)의 필요성에 대한 설명으로 틀린 것은?",
+    "options": [
+      "공기 누설을 방지한다.",
+      "타이어 내부에서 발생한 열을 발산한다.",
+      "트레드에 발생한 파손이나 손상 등의 확산을 방지한다.",
+      "사이드 슬립(side slip)이나 전진 방향의 미끄럼을 방지한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "공기 누설 방지는 이너 라이너나 튜브의 역할입니다."
+  },
+  {
+    "id": "cbt02-43",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 43,
+    "question": "반도체의 특징이 아닌 것은?",
+    "options": [
+      "내부 전력손실이 적다.",
+      "고유저항이 도체에 비하여 적다.",
+      "온도가 상승하면 특성이 몹시 나빠진다.",
+      "정격값을 넘으면 파괴되기 쉽다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "반도체의 고유저항은 도체보다 '크고' 부도체보다 작습니다."
+  },
+  {
+    "id": "cbt02-44",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 44,
+    "question": "OBD-II 진단에서 DTC가 보기와 같이 나타날 때 P가 의미하는 것은?\n[보기] P0437",
+    "options": [
+      "PWM",
+      "PROM",
+      "Protocol",
+      "Power train"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "P는 파워트레인(Powertrain) 계통 고장코드를 의미합니다."
+  },
+  {
+    "id": "cbt02-45",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 45,
+    "question": "총 배기량은 $1,500\\text{ cc}$이고 회전 저항이 $6\\text{ kgf}\\cdot\\text{m}$인 기관의 플라이 휠 링기어 잇수가 $120$이다. 기동전동기 피니언 잇수가 $12$이면 필요로 하는 최소 회전력은 몇 $\\text{kgf}\\cdot\\text{m}$인가?",
+    "options": [
+      "$0.6$",
+      "$1.0$",
+      "$3.47$",
+      "$25$"
+    ],
+    "answer": 0,
+    "formula": "$T_m = \\frac{T_e}{Z_2 / Z_1}$",
+    "explanation": "감속비 $i = 120 / 12 = 10$이므로:\n$$T_m = \\frac{6}{10} = 0.6\\text{ kgf}\\cdot\\text{m}$$"
+  },
+  {
+    "id": "cbt02-46",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 46,
+    "question": "가솔린 기관의 점화장치 중 DLI 시스템에 대한 특징으로 거리가 먼 것은?",
+    "options": [
+      "전파 잡음에 유리하다.",
+      "고속이 되어도 발생 전압이 거의 일정하다.",
+      "점화시기의 위치 결정을 위한 센서가 필요하다.",
+      "점화코일이 성능은 떨어지나 간단한 구조이다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "DLI는 배전기가 없어 고전압 손실이 적고 고성능 점화코일을 사용합니다."
+  },
+  {
+    "id": "cbt02-47",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 47,
+    "question": "트랜지스터 전압 조정기는 기존의 접점식에 비해 여러 가지 장점이 있다. 이 중에서 틀린 것은?",
+    "options": [
+      "스위칭 타임이 짧아 제어 공차가 적다.",
+      "전자식 온도 보상이 가능하므로 제어 공차가 적다.",
+      "스위칭 전류가 크기 때문에 레귤레이터의 이용 범위가 넓다.",
+      "충격과 진동에 약하다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "트랜지스터식(무접점식)은 기계적 가동 접점이 없어 충격과 진동에 매우 '강합니다'."
+  },
+  {
+    "id": "cbt02-48",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 48,
+    "question": "전자 열선식 방향지시등(플래셔 유닛)의 작동 설명으로 틀린 것은?",
+    "options": [
+      "램프에 흐르는 전류를 일정한 주기로 단속하여 램프를 점멸시킨다.",
+      "열선이 가열되어 늘어나면 유닛 접점이 열린다.",
+      "열에 의한 열선의 신축작용을 이용한 것이다.",
+      "램프에 흐르는 전류를 매분당 60회 이상 120회 이하의 주기로 단속한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "열선이 가열되어 늘어나면 접점이 '닫히고', 식어서 수축하면 접점이 열립니다."
+  },
+  {
+    "id": "cbt02-49",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 49,
+    "question": "$20,000\\text{ cd}$의 전조등(광원)으로부터 $10\\text{ m}$ 떨어진 위치에서의 밝기는 몇 룩스(lux)인가?",
+    "options": [
+      "$2,000$",
+      "$200$",
+      "$20$",
+      "$20,000$"
+    ],
+    "answer": 1,
+    "formula": "$E = \\frac{I}{r^2}$",
+    "explanation": "$$E = \\frac{20000}{10^2} = 200\\text{ Lux}$$"
+  },
+  {
+    "id": "cbt02-50",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 50,
+    "question": "에어백 시스템의 클럭스프링에 관한 설명으로 틀린 것은?",
+    "options": [
+      "정면 충돌을 감지하는 센서이다.",
+      "운전석 에어백 모듈과 에어백 컨트롤 유닛 회로를 연결시켜 주는 일종의 배선이다.",
+      "클럭 스프링을 취급함에 있어 감김이 멈출 때 과도한 힘을 가하지 않도록 한다.",
+      "스티어링 휠과 스티어링 컬럼 사이에 장착된다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "클럭스프링은 핸들 회전 중에도 에어백·혼 등의 전기적 연결을 유지하는 회전 커넥터 배선이며 충돌 센서가 아닙니다."
+  },
+  {
+    "id": "cbt02-51",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 51,
+    "question": "자동차 에어컨 냉방 사이클에 냉매가 흐르는 순서가 맞는 것은? (단, 어큐뮬레이터 오리피스 튜브 방식이다.)",
+    "options": [
+      "압축기 - 응축기 - 증발기 - 어큐뮬레이터 - 오리피스 튜브",
+      "압축기 - 응축기 - 오리피스 튜브 - 증발기 - 어큐뮬레이터",
+      "압축기 - 오리피스 튜브 - 응축기 - 어큐뮬레이터 - 증발기",
+      "압축기 - 오리피스 튜브 - 어큐뮬레이터 - 증발기 - 응축기"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "CCOT 방식 냉매 순환: 압축기 → 응축기 → 오리피스 튜브 → 증발기 → 어큐뮬레이터"
+  },
+  {
+    "id": "cbt02-52",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 52,
+    "question": "차량용 냉방장치에서 냉매 교환 및 충전 시의 진공 작업에 대한 설명 중 옳지 않은 것은?",
+    "options": [
+      "시스템 내부의 공기와 수분을 제거하기 위한 작업이다.",
+      "시스템 내부의 압력을 낮게 함으로써 수분이 쉽게 기화되도록 한다.",
+      "실리카겔 등의 흡수제로 수분을 제거한다.",
+      "진공펌프나 컴프레서를 이용한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "진공 작업은 진공펌프로 내부 압력을 낮춰 수분을 기화·배출하는 작업이며, 실리카겔은 리시버 드라이어 내부의 건조제입니다."
+  },
+  {
+    "id": "cbt02-53",
+    "exam": "CBT 기출복원 2회",
+    "subject": "자동차전기",
+    "num": 53,
+    "question": "4기통 디젤기관에 저항이 $0.5\\,\\Omega$인 예열 플러그를 각 기통에 병렬로 연결하였다. 이 기관에 설치된 예열 플러그의 합성저항은 몇 $\\Omega$인가? (단, 기관의 전원은 $24\\text{ V}$임)",
+    "options": [
+      "$0.13$",
+      "$0.5$",
+      "$2$",
+      "$12$"
+    ],
+    "answer": 0,
+    "formula": "$R = \\frac{r}{n}$",
+    "explanation": "$$R = \\frac{0.5}{4} = 0.125\\,\\Omega \\approx 0.13\\,\\Omega$$"
+  },
+  {
+    "id": "cbt02-54",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 54,
+    "question": "프레임 센터링 게이지란?",
+    "options": [
+      "프레임의 마운팅 포트 측정",
+      "프레임의 중심선 측정",
+      "프레임 센터의 개구부 측정",
+      "프레임 행거 측정"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "프레임 센터링 게이지는 차체·프레임의 중심선 및 좌우 변형(스웨이 등)을 측정하는 게이지입니다."
+  },
+  {
+    "id": "cbt02-55",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 55,
+    "question": "바디 고정 작업에 대한 설명으로 맞는 것은?",
+    "options": [
+      "바디 고정에는 기본 고정만 있다.",
+      "고정용 클램프는 열십(+)자 형태로 연결한다.",
+      "기본 고정은 라커 패널 아래의 플랜지 네 곳에서 한다.",
+      "라커 패널 아래의 플랜지가 없는 자동차는 고정할 수 없다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "모노코크 바디의 기본 고정은 라커 패널(사이드 실) 하부 플랜지 4곳을 클램프로 고정합니다."
+  },
+  {
+    "id": "cbt02-56",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 56,
+    "question": "재료의 인장강도와 허용응력과의 비율은 무엇이라 하는가?",
+    "options": [
+      "변형률",
+      "반력",
+      "안전율",
+      "전단력"
+    ],
+    "answer": 2,
+    "formula": "$S = \\frac{\\sigma_u}{\\sigma_a}$",
+    "explanation": "재료의 극한강도(인장강도)를 허용응력으로 나눈 값을 안전율(안전계수)이라고 합니다."
+  },
+  {
+    "id": "cbt02-57",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 57,
+    "question": "재료의 응력 변형 선도에서 다음의 응력값 중 가장 작은 것은?",
+    "options": [
+      "극한강도 응력",
+      "비례한도 내의 응력",
+      "상항복점 응력",
+      "하항복점 응력"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "응력-변형률 선도에서 응력 크기 순서는 비례한도 내의 응력 < 하항복점 < 상항복점 < 극한강도 응력입니다. (※ 교재 정답표 오기 교정)"
+  },
+  {
+    "id": "cbt02-58",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 58,
+    "question": "색의 3요소가 아닌 것은?",
+    "options": [
+      "보색",
+      "색상",
+      "명도",
+      "채도"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "색의 3속성(3요소)은 색상(H), 명도(V), 채도(C)이며 보색은 반대색 관계입니다. (※ 교재 정답표 오기 교정)"
+  },
+  {
+    "id": "cbt02-59",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 59,
+    "question": "원적외선 건조로 내에 도막이 건조되는 과정으로 맞는 것은?",
+    "options": [
+      "외부로부터 건조된다.",
+      "내부로부터 건조된다.",
+      "중간으로부터 건조된다.",
+      "모두 동시에 건조된다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "원적외선(열선)은 도막을 투과해 강판 표면을 먼저 가열하므로 도막이 '내부로부터' 건조되어 핀홀 발생이 적습니다."
+  },
+  {
+    "id": "cbt02-60",
+    "exam": "CBT 기출복원 2회",
+    "subject": "차체수리 및 도장",
+    "num": 60,
+    "question": "메탈릭 색상의 조색에서 차체 색상보다 도료 색상이 어두워 원색도료를 투입하고자 한다. 적당한 조색제는?",
+    "options": [
+      "백색",
+      "투명 백색",
+      "회색",
+      "알루미늄(실버)"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "메탈릭 도료를 밝게 조색할 때는 알루미늄(실버) 입자 조색제를 투입합니다."
+  }
+]

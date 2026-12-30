@@ -1,0 +1,965 @@
+[
+  {
+    "id": "cbt05-01",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 1,
+    "question": "S/B 비율(Stroke/Bore ratio)에 관한 내용으로 옳지 않은 것은?",
+    "options": [
+      "스퀘어엔진은 S/B의 비율이 1인 형식이다.",
+      "일반적으로 같은 배기량에서는 단행정 기관이 장행정 기관보다 더 큰 출력을 얻을 수 있다.",
+      "실용적 측면에서는 장행정기관이 단행정 기관보다 우수하다.",
+      "장행정기관을 오버스퀘어엔진이라고도 한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "오버스퀘어 엔진은 '단행정(S/B < 1)' 기관이며, 장행정 기관은 언더스퀘어 엔진이라고 합니다."
+  },
+  {
+    "id": "cbt05-02",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 2,
+    "question": "가솔린 연료의 옥탄가를 나타낸 것은?",
+    "options": [
+      "$\\text{이소옥탄} \\div (\\text{이소옥탄} + \\text{노멀헵탄})$",
+      "$\\text{노멀헵탄} \\div (\\text{이소옥탄} + \\text{노멀헵탄})$",
+      "$\\text{이소옥탄} \\div (\\text{세탄} + \\text{메틸나프탈린})$",
+      "$\\text{세탄} \\div (\\text{세탄} + \\text{메틸나프탈린})$"
+    ],
+    "answer": 0,
+    "formula": "$\\text{ON} = \\frac{\\text{이소옥탄}}{\\text{이소옥탄} + \\text{노멀헵탄}} \\times 100$",
+    "explanation": "옥탄가는 이소옥탄(100)과 노멀헵탄(0) 혼합액 중 이소옥탄의 체적 백분율입니다."
+  },
+  {
+    "id": "cbt05-03",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 3,
+    "question": "API 분류에서 고부하 및 가혹한 조건의 디젤 기관에서 쓰는 윤활유는?",
+    "options": [
+      "DL",
+      "DM",
+      "DC",
+      "DS"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "구 API 디젤 분류에서 DS가 과급기 장착 및 가장 가혹한 고부하 조건용입니다."
+  },
+  {
+    "id": "cbt05-04",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 4,
+    "question": "전자제어식 LPG 엔진의 믹서를 점검하는 방법을 설명한 것이다. 틀린 것은?",
+    "options": [
+      "메인 듀티 솔레노이드 밸브, 슬로우 듀티 솔레노이드 밸브, 시동 솔레노이드 밸브의 각 단자저항을 측정하여 저항이 규정값 내에 들어있으면 양호하다고 판정할 수 있다.",
+      "슬로우 듀티 솔레노이드 밸브는 단자에 배터리 전원을 인가했을 때 통로가 연결되고, 전원을 OFF했을 때 차단되면 정상이라고 할 수 있다.",
+      "시동 솔레노이드 밸브는 단자에 배터리 전원을 OFF하면 플런저는 작동을 멈추고, 슬로우 듀티 솔레노이드의 통로가 연결되면 정상이다.",
+      "시동 솔레노이드 밸브는 단자에 배터리 전원을 인가했을 때 플런저가 작동되면 정상이다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "시동 솔레노이드 밸브는 전원 OFF 시 플런저가 복귀해 연료 통로를 차단하며, 슬로우 듀티 솔레노이드 통로 연결과는 별개입니다."
+  },
+  {
+    "id": "cbt05-05",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 5,
+    "question": "전자제어 가솔린기관에서 OBD(On Board Diagnose) 감시기능 중 틀린 것은?",
+    "options": [
+      "촉매 고장 감시기능",
+      "실화 감시기능",
+      "증발가스 누설 감시기능",
+      "외기온도 감시기능"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "OBD-II는 배출가스 관련 부품의 고장을 감시하며 외기온도 감시는 해당하지 않습니다."
+  },
+  {
+    "id": "cbt05-06",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 6,
+    "question": "실린더 내경 기준 값이 $78\\text{ mm}$인 기관에서 실린더가 마모되어 최대 값이 $78.40\\text{ mm}$로 측정되었다면 실린더의 수정 값은?",
+    "options": [
+      "$78.00\\text{ mm}$",
+      "$78.25\\text{ mm}$",
+      "$78.50\\text{ mm}$",
+      "$78.75\\text{ mm}$"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "보링 시 최대 마모 치수($78.40\\text{ mm}$)보다 한 단계 이상 큰 오버사이즈($0.25\\text{ mm}$ 단위: $0.25, 0.50, 0.75$)와 가공 여유($0.15\\sim 0.2\\text{ mm}$)를 고려해 $78.75\\text{ mm}$로 수정합니다."
+  },
+  {
+    "id": "cbt05-07",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 7,
+    "question": "4행정 사이클 기관에서 실린더의 직경×행정이 $60\\text{ mm} \\times 80\\text{ mm}$인 6기통 기관의 총배기량은?",
+    "options": [
+      "약 $1,357\\text{ cc}$",
+      "약 $13,570\\text{ cc}$",
+      "약 $4,800\\text{ cc}$",
+      "약 $48,000\\text{ cc}$"
+    ],
+    "answer": 0,
+    "formula": "$V = \\frac{\\pi}{4} D^2 L Z$",
+    "explanation": "$$V = \\frac{\\pi}{4} \\times 6^2 \\times 8 \\times 6 \\approx 1,357\\text{ cc}$$"
+  },
+  {
+    "id": "cbt05-08",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 8,
+    "question": "플라이휠의 무게와 가장 관계가 깊은 것은?",
+    "options": [
+      "진동댐퍼",
+      "회전수와 실린더 수",
+      "압축비",
+      "기동모터의 출력"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "회전수가 낮고 실린더 수가 적을수록 회전 변동이 크므로 무거운 플라이휠이 필요합니다."
+  },
+  {
+    "id": "cbt05-09",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 9,
+    "question": "가솔린기관에서 가변 흡기장치의 설명으로 적합하지 않은 것은?",
+    "options": [
+      "흡기밸브의 열림과 닫힘 시기를 조절하여 밸브 오버랩을 증가시킨다.",
+      "엔진회전수와 엔진부하에 따라 흡기다기관의 길이를 변화시킨다.",
+      "엔진이 저속 회전 시 흡기다기관의 길이를 길게 하여 관성 과급효과를 본다.",
+      "엔진이 고속 회전 시 흡기다기관의 길이를 짧게 하여 흡입저항을 줄인다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "흡기밸브 개폐시기와 밸브 오버랩을 조절하는 장치는 가변밸브 타이밍(CVVT)입니다."
+  },
+  {
+    "id": "cbt05-10",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 10,
+    "question": "자동차의 배기장치에 대한 설명으로 틀린 것은?",
+    "options": [
+      "기통수가 1개인 기관에서는 실린더에 배기매니폴드 없이 직접 배기파이프를 부착한다.",
+      "배기파이프는 배기가스를 외부로 방출하는 강관이며 배기가스 열의 일부를 발산하는 역할도 한다.",
+      "소음기를 부착하면 기관의 배압이 감소하고, 출력이 높아진다.",
+      "배기관은 배기가스의 흐름에 저항을 주지 않아야 한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "소음기를 부착하면 배기 저항(배압)이 다소 증가하여 출력이 약간 저하됩니다."
+  },
+  {
+    "id": "cbt05-11",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 11,
+    "question": "전자제어 가솔린에서 속도-밀도 방식의 공기유량 센서가 직접 계측하는 것은?",
+    "options": [
+      "흡기관의 압력",
+      "흡기관의 유속",
+      "흡기공기의 질량유량",
+      "흡입공기의 체적유량"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "속도-밀도 방식(MAP 센서)은 흡기다기관의 절대압력을 직접 계측합니다."
+  },
+  {
+    "id": "cbt05-12",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 12,
+    "question": "MAP 센서 방식의 전자제어 연료분사장치 기관에서 분사밸브의 분사시간 $I_t\\text{ (ms)}$를 구하는 공식으로 맞는 것은? (단, 기본분사시간 $P_t$, 기본분사시간 수정계수 $c$, 분사밸브의 무효분사시간 $V_t$)",
+    "options": [
+      "$I_t = P_t \\times c + V_t$",
+      "$I_t = P_t + c + V_t$",
+      "$I_t = c \\times V_t + P_t$",
+      "$I_t = P_t \\times V_t + c$"
+    ],
+    "answer": 0,
+    "formula": "$I_t = P_t \\times c + V_t$",
+    "explanation": "총 분사시간은 기본분사시간에 보정계수를 곱한 뒤 전압 보정(무효분사시간)을 더해 산출합니다."
+  },
+  {
+    "id": "cbt05-13",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 13,
+    "question": "노즐에서 분사되는 연료의 입자 크기에 관한 설명 중 알맞은 것은?",
+    "options": [
+      "노즐 오리피스의 지름이 크면 연료의 입자 크기는 작다.",
+      "배압이 높으면 연료의 입자 크기는 커진다.",
+      "분사압력이 높으면 연료의 입자 크기는 커진다.",
+      "공기온도가 낮아지면 연료의 입자 크기는 커진다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "공기온도가 낮으면 연료 점도와 표면장력이 커지고 증발이 느려져 분무 입자 크기가 커집니다."
+  },
+  {
+    "id": "cbt05-14",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 14,
+    "question": "전자제어 가솔린 분사장치의 인젝터에 대한 설명으로 틀린 것은?",
+    "options": [
+      "인젝터 점검은 작동음, 인젝터 저항, 연료 분사량, 연료 분무형태 등을 점검한다.",
+      "인젝터는 ECU(ECM)에 의하여 제어되는 솔레노이드를 가진 연료분사 노즐이다.",
+      "흡입공기량 및 엔진 회전수로부터 기본 연료분사 시간을 계산한다.",
+      "크랭크각 센서, TDC 센서 등으로부터 보정 연료 분사 시간을 산출한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "크랭크각 센서와 TDC 센서는 기본 분사시기·회전수 신호이며 보정 분사시간 산출 센서가 아닙니다."
+  },
+  {
+    "id": "cbt05-15",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 15,
+    "question": "유압식 밸브 리프터의 특징이 아닌 것은?",
+    "options": [
+      "밸브 간극의 조정이 필요하지 않다.",
+      "충격을 흡수하지 못하기 때문에 밸브 기구의 내구성이 저하된다.",
+      "기계식에 비해 작동 소음이 적다.",
+      "오일펌프나 오일회로에 고장이 생기면 작동이 불량하다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "유압식 밸브 리프터(HLA)는 오일 유압으로 밸브 간극을 자동 0으로 유지해 충격을 흡수하고 소음을 줄이며 내구성을 높입니다."
+  },
+  {
+    "id": "cbt05-16",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 16,
+    "question": "어느 기관의 냉각수 규정량이 $16\\text{ L}$였다. 사용 중에 주입된 냉각수량이 $12\\text{ L}$였다면 라디에이터의 코어 막힘률은 몇 $\\%$인가?",
+    "options": [
+      "$40$",
+      "$12$",
+      "$16$",
+      "$25$"
+    ],
+    "answer": 3,
+    "formula": "$\\text{막힘률} = \\frac{V_0 - V}{V_0} \\times 100$",
+    "explanation": "$$\\frac{16 - 12}{16} \\times 100 = 25\\%$$"
+  },
+  {
+    "id": "cbt05-17",
+    "exam": "CBT 기출복원 5회",
+    "subject": "공업경영",
+    "num": 17,
+    "question": "“무결점 운동”으로 불리는 것으로 미국의 항공사인 마틴사에서 시작된 품질개선을 위한 동기부여 프로그램은 무엇인가?",
+    "options": [
+      "ZD",
+      "6시그마",
+      "TPM",
+      "ISO 9001"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "ZD(Zero Defects, 무결점 운동)입니다."
+  },
+  {
+    "id": "cbt05-18",
+    "exam": "CBT 기출복원 5회",
+    "subject": "공업경영",
+    "num": 18,
+    "question": "다음 중 검사를 판정의 대상에 의한 분류가 아닌 것은?",
+    "options": [
+      "관리 샘플링검사",
+      "로트별 샘플링검사",
+      "전수검사",
+      "출하검사"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "출하검사는 '검사 공정(단계)'에 의한 분류입니다."
+  },
+  {
+    "id": "cbt05-19",
+    "exam": "CBT 기출복원 5회",
+    "subject": "공업경영",
+    "num": 19,
+    "question": "과거의 자료를 수리적으로 분석하여 일정한 경향을 도출한 후 가까운 장래의 매출액, 생산량 등을 예측하는 방법을 무엇이라 하는가?",
+    "options": [
+      "델파이법",
+      "전문가 패널법",
+      "시장조사법",
+      "시계열 분석법"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "과거 시계열 데이터를 통계·수리적으로 분석해 미래 수요를 예측하는 방법은 시계열 분석법입니다."
+  },
+  {
+    "id": "cbt05-20",
+    "exam": "CBT 기출복원 5회",
+    "subject": "공업경영",
+    "num": 20,
+    "question": "표는 어느 회사의 월별 판매실적을 나타낸 것이다. 5개월 이동 평균법으로 6월의 수요를 예측하면?\n[표] 1월: 100 | 2월: 110 | 3월: 120 | 4월: 130 | 5월: 140",
+    "options": [
+      "$150$",
+      "$140$",
+      "$130$",
+      "$120$"
+    ],
+    "answer": 3,
+    "formula": "$F_6 = \\frac{100+110+120+130+140}{5}$",
+    "explanation": "$$F_6 = \\frac{600}{5} = 120$$"
+  },
+  {
+    "id": "cbt05-21",
+    "exam": "CBT 기출복원 5회",
+    "subject": "공업경영",
+    "num": 21,
+    "question": "자전거를 셀 방식으로 생산하는 공장에서, 자전거 1대당 소요공수가 $14.5\\text{ H}$이며, 1일 $8\\text{ H}$, 월 $25$일 작업을 한다면 작업자 1명당 월 생산 가능 대수는 몇 대인가? (단, 작업자의 생산 종합효율은 $80\\%$이다.)",
+    "options": [
+      "$10$대",
+      "$11$대",
+      "$13$대",
+      "$14$대"
+    ],
+    "answer": 1,
+    "formula": "$Q = \\frac{\\text{월 가동시간} \\times \\eta}{\\text{1대당 소요공수}}$",
+    "explanation": "월 유효 작업시간 $= 8 \\times 25 \\times 0.8 = 160\\text{ H}$이므로:\n$$Q = \\frac{160}{14.5} \\approx 11.03\\text{대} \\approx 11\\text{대}$$"
+  },
+  {
+    "id": "cbt05-22",
+    "exam": "CBT 기출복원 5회",
+    "subject": "공업경영",
+    "num": 22,
+    "question": "서블릭(therblig) 기호는 어떤 분석에 주로 이용되는가?",
+    "options": [
+      "연합작업 분석",
+      "공정 분석",
+      "동작 분석",
+      "작업 분석"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "길브레스(Gilbreth)가 고안한 서블릭 기호(18개 기본동작)는 미세 동작 분석에 사용됩니다."
+  },
+  {
+    "id": "cbt05-23",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 23,
+    "question": "수동변속기에서 동기물림식의 장점이 아닌 것은?",
+    "options": [
+      "변속 소음이 거의 없고 변속이 용이하다.",
+      "변속기 기어 수명이 길다.",
+      "기어 치형이 헬리컬형이므로 하중 부담능력이 크다.",
+      "변속 시 특별히 가속시키거나, 더블 클러치를 조작할 필요가 있다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "동기물림식은 싱크로나이저가 회전속도를 자동 일치시키므로 더블 클러치를 조작할 필요가 '없습니다'."
+  },
+  {
+    "id": "cbt05-24",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 24,
+    "question": "공기식 브레이크 장치에서 브레이크 드럼을 탈거할 때 에어 압력이 저하되어 주차 브레이크가 채워지지 않도록 하는 조치 방법은?",
+    "options": [
+      "스프링 브레이크 실린더의 릴리즈 실린더 볼트를 풀어 놓고 작업한다.",
+      "철사 또는 고정 와이어를 이용하여 슈가 벌어지지 않게 고정한 후 작업한다.",
+      "스프링 브레이크 실린더에 공급된 압축공기 파이프를 분리한다.",
+      "로드 센싱 밸브의 입구와 출구의 압력 차이가 발생하지 않도록 압력을 유지한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "스프링 브레이크 챔버의 릴리즈 볼트(해제 볼트)를 풀어 스프링을 기계적으로 고정 해제한 뒤 작업합니다."
+  },
+  {
+    "id": "cbt05-25",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 25,
+    "question": "ABS에서 시동을 껐다가 다시 켤 때 ABS 경고등이 계속 점등되는 경우 예상 원인으로 틀린 것은?",
+    "options": [
+      "ECU 내부 고장",
+      "솔레노이드 불량",
+      "하이드로릭 펌프 전원 불량",
+      "휠 실린더 리턴 불량"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "휠 실린더 리턴 불량은 기계적 유압 고장으로 시동 초기 전기적 자기진단에서 검출되지 않습니다."
+  },
+  {
+    "id": "cbt05-26",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 26,
+    "question": "자동차의 무게중심 높이가 $0.9\\text{ m}$, 오른쪽 안전폭이 $1.0\\text{ m}$, 왼쪽 안전폭이 $1.2\\text{ m}$의 자동차에서 좌우 최대 안전 경사각도는 각각 얼마인가?",
+    "options": [
+      "오른쪽: 약 $48^\\circ$, 왼쪽: 약 $53^\\circ$",
+      "오른쪽: 약 $53^\\circ$, 왼쪽: 약 $48^\\circ$",
+      "오른쪽: 약 $42^\\circ$, 왼쪽: 약 $37^\\circ$",
+      "오른쪽: 약 $37^\\circ$, 왼쪽: 약 $42^\\circ$"
+    ],
+    "answer": 0,
+    "formula": "$\\beta = \\tan^{-1}\\left(\\frac{B}{H}\\right)$",
+    "explanation": "오른쪽 $\\tan^{-1}(1.0/0.9) \\approx 48^\\circ$, 왼쪽 $\\tan^{-1}(1.2/0.9) \\approx 53^\\circ$입니다."
+  },
+  {
+    "id": "cbt05-27",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 27,
+    "question": "제동장치 베이퍼록 현상의 원인이 아닌 것은?",
+    "options": [
+      "공기 브레이크의 과도한 사용",
+      "드럼과 라이닝의 끌림에 의한 가열",
+      "긴 비탈길에서 브레이크의 사용 빈도가 많은 운전",
+      "오일의 변질에 의한 비등점 저하"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "공기 브레이크는 브레이크액(오일)을 사용하지 않으므로 베이퍼 록이 발생하지 않습니다."
+  },
+  {
+    "id": "cbt05-28",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 28,
+    "question": "자동차가 $54\\text{ km/h}$로 달리다가 급가속하여 $10$초 후에 $90\\text{ km/h}$가 되었을 때 가속도($\\text{m/s}^2$)는?",
+    "options": [
+      "$0.5$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": 1,
+    "formula": "$a = \\frac{v_2 - v_1}{t}$",
+    "explanation": "$$a = \\frac{25 - 15}{10} = 1\\text{ m/s}^2$$"
+  },
+  {
+    "id": "cbt05-29",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 29,
+    "question": "동력 전달장치에서 종감속 장치의 기능이 아닌 것은?",
+    "options": [
+      "회전 토크를 증가시켜 전달한다.",
+      "회전 속도를 감소시킨다.",
+      "좌·우 구동륜의 회전 속도를 차동 조절한다.",
+      "필요에 따라 동력 전달 방향을 변환시킨다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "좌·우 구동륜의 회전속도를 차동 조절하는 것은 '차동장치'의 기능입니다."
+  },
+  {
+    "id": "cbt05-30",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 30,
+    "question": "자동변속기에서 토크 컨버터의 토크 변환율이 최대가 될 때는?",
+    "options": [
+      "터빈이 펌프의 $1/3$ 회전할 때",
+      "터빈이 펌프의 $1/2$ 회전할 때",
+      "터빈이 정지 상태에서 회전하려고 할 때",
+      "펌프와 터빈의 회전속도가 거의 같아졌을 때"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "터빈이 정지 상태(속도비 0, 스톨 포인트)에서 회전하려고 할 때 토크 변환율이 최대입니다."
+  },
+  {
+    "id": "cbt05-31",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 31,
+    "question": "판스프링에서 아이(eye)의 중심거리를 무엇이라 하는가?",
+    "options": [
+      "섀클(shackle)",
+      "스팬(span)",
+      "캠버(camber)",
+      "닙(nip)"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "판스프링 양 끝단 아이(eye) 사이의 중심 직선거리를 스팬(span)이라고 합니다."
+  },
+  {
+    "id": "cbt05-32",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 32,
+    "question": "클러치 커버에서 릴리스 포크가 릴리스 베어링을 미는 힘이 $150\\text{ kgf}$일 때 포크를 밟는 힘은? (단, 포크 지지점에서 밟는 점과 지지점에서 릴리스 베어링까지 레버비가 $3:1$)",
+    "options": [
+      "$38\\text{ kgf}$",
+      "$50\\text{ kgf}$",
+      "$75\\text{ kgf}$",
+      "$200\\text{ kgf}$"
+    ],
+    "answer": 1,
+    "formula": "$F_1 \\times 3 = F_2 \\times 1$",
+    "explanation": "$$F_1 = \\frac{150}{3} = 50\\text{ kgf}$$"
+  },
+  {
+    "id": "cbt05-33",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 33,
+    "question": "전자제어 현가장치에서 조향각 센서의 설명으로 틀린 것은?",
+    "options": [
+      "조향각 센서는 광단속기 타입의 센서이다.",
+      "조향각 센서는 조향 휠과 컬럼 샤프트에 설치되어 있다.",
+      "조향각 센서 고장 시 핸들은 무거워진다.",
+      "조향각 센서는 광단속기와 디스크로 구성된다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "ECS의 조향각 센서는 안티롤(선회 시 감쇠력 제어)을 위한 입력 센서이며, 고장 나더라도 핸들 조작력이 무거워지지는 않습니다."
+  },
+  {
+    "id": "cbt05-34",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 34,
+    "question": "차속 감응형 동력조향 시스템(EPS)에서 고속 주행 시 조향력 제어 방법으로 맞는 것은?",
+    "options": [
+      "조향력을 가볍게 한다.",
+      "조향력을 무겁게 한다.",
+      "고속 제어는 하지 않는다.",
+      "조향력 제어를 순간적으로 정지한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "고속 주행 시에는 직진 안정성 확보를 위해 배력작용을 줄여 조향력을 적당히 무겁게 제어합니다."
+  },
+  {
+    "id": "cbt05-35",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차엔진",
+    "num": 35,
+    "question": "자동차 차륜 정렬에서 기하학적 중심선과 뒷바퀴가 정렬에서 벗어난 상태의 각도를 무엇이라고 하는가?",
+    "options": [
+      "협각",
+      "셋백",
+      "스러스트 각",
+      "스크러브 레디우스"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "기하학적 중심선과 뒤차축 진행방향의 각도를 스러스트 각이라고 합니다."
+  },
+  {
+    "id": "cbt05-36",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차섀시",
+    "num": 36,
+    "question": "내경이 $50\\text{ mm}$인 마스터 실린더에 $30\\text{ N}$의 힘이 작용하였을 때 내경이 $80\\text{ mm}$인 휠 실린더에 작용하는 제동력은?",
+    "options": [
+      "약 $1.52\\text{ N}$",
+      "약 $34.6\\text{ N}$",
+      "약 $76.8\\text{ N}$",
+      "약 $168.6\\text{ N}$"
+    ],
+    "answer": 2,
+    "formula": "$F_2 = F_1 \\left(\\frac{d_2}{d_1}\\right)^2$",
+    "explanation": "$$F_2 = 30 \\times \\frac{80^2}{50^2} = 76.8\\text{ N}$$"
+  },
+  {
+    "id": "cbt05-37",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 37,
+    "question": "플렉스레이(FlexRay) 데이터 버스의 특징으로 거리가 먼 것은?",
+    "options": [
+      "데이터 전송은 2개의 채널을 통해 이루어진다.",
+      "실시간 능력은 해당 구성에 따라 가능하다.",
+      "데이터를 2채널로 동시에 전송한다.",
+      "데이터 전송은 비동기방식이다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "FlexRay는 시간 트리거(TDMA) 기반의 고속 '동기식'(및 동적 세그먼트 혼합) 통신으로 실시간성과 신뢰성이 높습니다."
+  },
+  {
+    "id": "cbt05-38",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 38,
+    "question": "하이브리드 자동차의 특징이 아닌 것은?",
+    "options": [
+      "회생제동",
+      "2개의 동력원으로 주행",
+      "저전압 배터리와 고전압 배터리 사용",
+      "고전압 배터리 충전을 위해 LDC(저전압 직류변환장치)를 사용"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "LDC는 고전압 배터리의 전기를 12V 저전압으로 변환해 '저전압(보조) 배터리'를 충전하고 전장품에 전원을 공급합니다."
+  },
+  {
+    "id": "cbt05-39",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 39,
+    "question": "하드 타입 하이브리드 구동모터의 주요 기능으로 틀린 것은?",
+    "options": [
+      "출발 시 전기모드 주행",
+      "가속 시 구동력 증대",
+      "감속 시 배터리 충전",
+      "변속 시 동력 차단"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "변속 시 엔진과 구동계 동력을 단속하는 것은 엔진 클러치(또는 변속기 내부 클러치)입니다."
+  },
+  {
+    "id": "cbt05-40",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 40,
+    "question": "다음 중 연료전지에 대한 설명이 잘못된 것은?",
+    "options": [
+      "연료전지는 연료극, 공기극, 전해질로 구성된다.",
+      "전극은 일종의 촉매 역할을 한다.",
+      "전해질은 이온을 전달시켜 주는 매개체 역할을 한다.",
+      "연료극과 공기극 간 전압은 약 $3.75\\text{ V}$이다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "수소 연료전지 단위 셀 1개의 이론 기전력은 약 $1.23\\text{ V}$(실제 작동전압 약 $0.6\\sim 0.8\\text{ V}$)이며, $3.7\\text{ V}$는 리튬이온 배터리 셀 전압입니다."
+  },
+  {
+    "id": "cbt05-41",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 41,
+    "question": "하이브리드 차량 정비 시 고전압 차단을 위해 안전 플러그(세이프티 플러그)를 제거한 후 고전압 부품을 취급하기 전 일정시간 이상 대기시간을 갖는 이유로 가장 적절한 것은?",
+    "options": [
+      "고전압 배터리 내의 셀의 안정화",
+      "제어모듈 내부의 메모리 공간의 확보",
+      "저전압(12V) 배터리에 서지 전압 차단",
+      "인버터 내 콘덴서에 충전되어 있는 고전압 방전"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "세이프티 플러그 탈거 후 인버터 내부의 대용량 평활 콘덴서에 잔류한 고전압이 완전히 방전될 때까지 약 5~10분 대기해야 감전을 예방할 수 있습니다."
+  },
+  {
+    "id": "cbt05-42",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 42,
+    "question": "전기자동차의 전력변환에 OBC, MCU, LDC 등을 사용한다. 전력변환 방식이 맞는 것은?",
+    "options": [
+      "OBC: 교류→직류, MCU: 직류→교류, LDC: 직류→직류",
+      "OBC: 교류→직류, MCU: 직류→직류, LDC: 직류→교류",
+      "OBC: 직류→교류, MCU: 직류→교류, LDC: 직류→직류",
+      "OBC: 직류→교류, MCU: 직류→직류, LDC: 직류→교류"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "OBC(완속충전기: AC→DC), MCU/인버터(모터구동: DC→3상 AC), LDC(저전압변환: 고압 DC→12V DC)입니다."
+  },
+  {
+    "id": "cbt05-43",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 43,
+    "question": "AC 발전기의 발생전압을 조정하는 방식에 대한 설명으로 틀린 것은?",
+    "options": [
+      "컷아웃 릴레이는 발전기 정지 시 또는 충전전압이 낮을 때 역전류를 방지하는 조정방식이다.",
+      "접점식 조정기는 접점 방식에 의해 발생전압에 따라 충전 경고등 점등, 로터 코일의 여자전류 등을 조정하는 방식이다.",
+      "트랜지스터식 조정기는 접점 대신 트랜지스터의 스위칭 작용을 이용하여 로터 전류의 평균값을 변화시켜 전압을 제어하는 방식이다.",
+      "IC 조정기는 작동이 안정되고 신뢰성이 높으며 초소형이기 때문에 발전기 내부에 내장시켜 외부 배선이 없는 장점이 있다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "AC(교류) 발전기는 정류 다이오드가 역류를 자동 차단하므로 컷아웃 릴레이를 사용하지 않습니다."
+  },
+  {
+    "id": "cbt05-44",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 44,
+    "question": "저항식 레벨 센더(포텐쇼미터) 유닛 방식의 연료계에서 계기의 지침과 연료 유닛의 뜨개에 대해 바르게 설명한 것은?",
+    "options": [
+      "뜨개에 흐르는 전류가 많아지면 연료계기의 지침이 “E”에 위치한다.",
+      "연료가 줄어들면 센더 유닛의 저항은 작아진다.",
+      "연료가 증가하면 센더 유닛에 흐르는 전류는 감소한다.",
+      "센더 유닛의 저항이 낮아지면 연료계기의 지침이 “F”에 위치한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "연료가 가득 차면(F) 플로트가 올라가 센더 유닛의 저항이 낮아지고 전류가 많이 흘러 지침이 'F'를 가리킵니다.",
+    "image": "data:image/webp;base64,UklGRnoWAABXRUJQVlA4IG4WAABwaACdASrgAc4APm00lkikIqIhJBL56IANiWlu7vVlwxOwbQeT9ev852zf5jxH8VXr6VEcZ9H/4f+H9E/+h/bfHf5I/4PqC/j/8w/2vpRPteiP1XoBewH1L/i/4T1SPpfND69/9n+3/AB/Lv7N/0vWD/seCn97/3/sBfy3+x/8f/L/l99Nn9l/7v8V/qP3A9sv09/7f9d8A/81/s//Z/wvtp///26/u97GH7G//UgGsUtqgu2ydNGzwig2Y2QGgig/yFvkREREREREREREREQ9QZOJC+Ygpm621o5Phsd+wa2ROnAtjMFWFq582EG1mGNYBmEQ9LcEPCe5HTg1/pBRqqqqqqqqqqqsr4XpvsnQkQLOfZQj82S+Ns1/Oik3NDPUeIUMqAeg2dPOROzk0zMzMzMzMyvD2ZDIIrJ36PqWgswkzTX2RQMMaGKduZqncUCqYU+b3GSwwfIdArv2Zyu4jcA/Pu05XRqy31MNApyFvFcfZYid3942DYbe+eGNuGreQAbMzMzMq9Uwceg94/1z7h5SFAJrs8T/ajdiQI8cPcC4ennifcpAGXkcg36ztiW9KQRnsPcvx5mB2NJJ3p0tJInAP6vzTr3d3d3dv/EE5KIQKCvJAX7jPI4C8BOGGPg1MNt5tuEZ52mA+QHoeJW/1OvSQdgkzfE6IpE4AT7oAOx8bJf7Ij+U9WIjGUGI/bxJPjwpzPglEKxxu+iBKixzUJ3tkRERERqlhHdQVxRaeMvS0sTS9hojv4ihv8Zk8vbt5xbWVnGgWqrT0936qg0CSycAo7USxFsg2BJzaIFTP7xQw3URERERD4W972scBD0/iBdbueuaFMfAnednWCl2idhEjyoRxJBl+bl8jazOpaq7Vp6aJuE9hCyzyPCm6xEU6nP7u7u7u7ux+fhbpcrz+Q+GIJYkWfUgG+/00/oD4T8j0rJUWkWMsiIiIiIiIh0aKItz8hUMgtQml0yVk/ZD5ThybaHtJslEv4wbwBkwP3d3d3d3d3d3d3drg93isZfZXCK4Mje9lF1w5mZmZmZmZmZlVxdx1hirhqevr48VVaTBqt2YuwMfbwP2kIa8lGmlRnUBWzMrrhzMzMzMzMzMzMyw4zAzG1nVVQgAAP7/X8bNVUw8+eoanhlZLYfQlVNT93yoqTFDXVSstEo6lFL1cWdYyHJErkudM83tFtI3t9BdN+V5BF0FbCZlQaI8T9rnqg894Ofn/96b6NdeqdXqqAGUlMtXJNA+suOTb9xIRM/hKgx++7x9aeZp6xzQ5soCh3p1YfBf2fHuj8Y4QAmcN2FzEkcN4dLf0Z/kUfJlRZMyTbkTHPaSa+rVadXgPQQAcxalx5GaFc6dPYqksZu9KIqh4yn2B3t1rQStRFHb65Iz9OLlMJiR12CLnVJpZ7Q86/woeLV9i8zWeb5Ngjodq8+vPa2V8JDUV5fx7yFqOndno36VaLrqLmpf8N86zLLKWOjjwMYu/AgOOPn9AnbdEZ6MJ5PLWoLXb0V9G3MYRB7+Mqh4lY/BqmTuZB282vk3oOR0uJkLG3e21Iu3mBYM5+ojfMgsePbaD2NNZkQuGJK5ThrShLbMoEM2R6aPZTxp5s1t+8cOLDikY2DVd74ACQpZsetwsregr540Tz8Zb2Mg0DbORO4oahMwJ3t79vmrjeP9e4fBcrGecV9A5raQeh8rH0c+1w0npUYT82Ern2BHz9BPRXpoedJP/M4WfYDqt95MjDRYyrXTocU2yaUFpnyL1JtL1uPS+eNwXvpu0ZliqbDvpgC6wZ9VGijLOmkzfOdmHLsLGk3ulsnNYXtdwmEwpwrwKBuh2bvjNbxqHcOATdHFhpVsjp3uiWkmWz37UT5Mqvhaii2f1XW0LwoPaMhnp4HIUZuYsO5rQ2gewLnnV8J7Boo/qg/bcwCDVsM6u4CWFZz3J74k6mi7gN5nJ14xwAREJfFB/XuRNMfAnmrAhxJzZqY/ketlJhCrIQixXxqbzDogAWpc/Dr9TINdFo3NouQ3zD2es39poMgwV3JadO9OKE7yUg8gMSDdJMCwxzPF4mpgaqqXqOhOZi48Mip1asAyP00ogq9/Rk1dqoQAG+WW7oks8Dxpdkbv34mSY1SGY9tHkVsqP+KFSy6KzLVAgQdd9VrNUJOAOYm96/rKEYfq/v9K/B/pOlM3jT3zo40+4G55RkhBNL0L6Ygk0Wpy1yjeSPJLZTzGcyC61xWUxv3xVxpczGs81RnJX77cBBYzdNLfGoITiFU0CDxBCq4rA1byD3o7cGHxWwRJeXfzHhFISH/OvlpZ2kiXGpzj1WmcR+ZMxrWgrUIc2WRC4W1MdxZNFbrmJZxzba7+rCRh5PL6Gmh42G9s9h/nOIvf+FwgyyNXslWCuXpf6jAc+4+d0suELn1rXqR4MBxz2udkFGgvCzbQATdvcfQYinNyfDHVEal0/KxnhlHRixgHZLJsTQZL5tTU+j8go1a/vxtaRZSIpVhdTWtTBDMkrjsnq0oTn++zzuCs3jsC4BzZE6/d6QcVuOIflHgVLNW66yc2baH5wwf80b2+0Aw+ir/mObbruV2Aw2ritsWkKJAW/qWgrkgpGw9Gbx9YFgPVbavifh4MWNzVHYkTfdp4yXJxjfa6Dg2PjmXSQLIDchVAxTv9i9kHdbH+1Dlu4I4JFdjn/FXrzX1sqWBSzJn+4q4WovzWZ5JrFaZ3qhk/RPijvp/iFtPWrZ0ZaYGH2l+/UcozXRPbN+Zz2u6xXB1PYL9b3DgOIaQYDVs6Gav6JDUsfArMXoaKa1EFWjXYcEBjJj90HmhkxBRqIxNfbyyItgJE4Qwn7qT5xg24GYEaYQrbIkYDzEYT+uECgcyxn6mFhxugI09rN+HHG8QkntoxD+GAR3hP2YCUE/U2VhuAdkmgjtdNB0aLdrb+ggEXKMpNjC5fKi/Jp7/0T2fW5UnSsoOV2e8TsUAZB02iB1bRdrmndUXgNPuEisWYELq8gNYZ6OsPsszsp6IqqSqXwqYPwy2Lm7WtV7PCIaYd5WE1G51TzUy7OgPr49SXB3BvBtr6Nxd9rLCpI5yPXM6jkhJsBAe9yOH8w69FK7Ef1NTnjVssb3+7x0ZrMmBfhkq792NjmaQShV0sfxi6o5MkVt6dshr9sCFwvzOZYm65NwONAWEhxtZ4XGIlDHdNJbaAexW9O1VCeKYdFKqyMT+rZm0ofyvNQe4Zp/SCjjB7sCKbnRWf5Ce/Q6VgtbnWJEGcCtMtWFzDzrv/LuhtfV8sgJRKGvWklYsVeUPV/sEs6A0XOIUbSdHqXcCh4G/c2STECBCwI1j6HFBoQdiVIMBrY/bQJI/4LpQmd4TuQEf7wmxeKK3Nh8PkGum9gUk2x4RoGaCnHDZkZ638mRhwQHbVDgTkMOjteTr9KxSPeIVk53oKWnaRw1lnzXlQCowZq7oP1HTyosplArAM8NN0adALqsgrS+lcWko9I1RwS99Cn8WNkoui/dI+IzCbvTwuvupkr9r4q+Wp1MqaTY+/YhGyj5Cz+yxT4HEbPg9eSpUBaghCD0i3yPL9g4N2f5Be+QH7I9ClDGAYh5WE/o7+Sv3GO2U12gkAtFRxwIJEOdljmG4Wps2oQNcYgZHVngMM6SnjsK2W0iuudcskmNCHxM1s8KAS/odaj0golRaJ5cWOhtr8jLIpIFofs5Yv/peyEZBYJbugTK+Sx8OryCc8HChP/TOMi5rjJ3vtI/6z3fmtjMvWauSthMtaGaOA266yhY9Z8rS0EcyVnqP7I0XcAo/7l5hZLSmzcfmJRRrIdTFE/WITAdDaOf7xPHqU45+TQOvNyw+U7kyy0q+WCMpjVR5RY5kGSDiMc9d+23TFUXBNQF5e4deP1EBava6FBcBeqhKNEtgkKWfDD8z6qy6lx6p4YGcnd1pugm3q7TQiLOwQKUnOBP2MyVF3Yu0Qgld8uSmh8k4DyJMHr/u/knVpzO3k9r++Cj1KkvQDgJjKfKBgZK6srpa8gwN9V0UqQ74g42lgGxrU4cLK1Te9R/ZkvSF9MkEs9HpEDDpEGWuew3zcplPFz5x3YDXEtzADzEsRuqtIZJP6J5YzcaQTDv2PmpfKjsQNUu0NP8JvQkRvvDHyeABusQs13Ngu25Ts+ZpF9vq7bAiOsthTx7RoaL/wFUqA1kGHCH+7TlRynh2YUQAh4HgWiDmfsxQ1eaXrv0k8EVYp0Pu4sBZSXFMSY50mPMD+mHWg1XnVlvW7Pz28t23hCpoLBPhFayYUBDH1W0SQso3r4w8R29Ro5eQe5gqL4Anv/sHR7cWsQVn9Xh9yBEjvgUx/kXv61KDbhGz6KuIbdBEX4AleZKl6ph1q/Y9yWCifVRRYeLt/fvCxPynPc8fp3v39ZZ300x2uWFyFWAWiMD4zeM6zjouk5DDR79/J3pxmwZLJHBO2jyE+Pc7MVsIWpd0cpRbM/2BYfLJ+VNAyhLXTUOvq9ZOeEEp9myUz751lFKDL/2ocX4TaF9LGO91Wws/dNq++b+2dxEPoBWbHvoQv4q8gMV4bZqq7P18qFJb5mCYv1eAPC034MG6/k5vfQQEC69a0ry20xON4cWFhR1FwGaJrKppG3oSyqLd4/aN7vD5wT38spcNZzhaHwVThfMq+vpHU1pFJ79upVqK6yDkvazzEh3x9ZR9nlVjsplAvSkfiL1l7alGTPDeCuJYtX/klGsAPtZMoppt1uyvQrZCj3M6X81ROaFro4PGCLkLu9QbeZPgNBZwr87rDHmZLRTlwSfJGRaGUKV5CCMfyd+QmxqlI71WmZqQ+7YcpqpNJSEaBNVvslHSthAMHO7rWQQtA8zOjN/ccppOjH7AG9eNpedFqI9lV/mrJ4yH9XMb9k/sUlKj22sD1Fzpg/Tfbiu2tKCEQYie9tQfYJ0FlVGzie3pD0jDFaws+31mCs5qMVhZV6vOEk0hUPxPBTj+1S0BrmGNWFNTUa8NWqUyFg850BNCyGySEIVk2Wzzhao6z1qf+l1DQn8WtMgdD42SxsVhTcLIH/gxszv9NW5e4WiE7A6jFa8WvQ76caXIakcjTT7OQ61453Wd4ArhE+QUoHu98cQOLl9wCKmNhaOpu0zeyTkVBLvCSSDs7ArOa92YMwCpcT4nYu/WPhUVndX+VCoa+gM6LkLG4l148b3TZJen/swT6D+Ff6BO84J3sjWaG3dOcHTeaGJtmgNuxW6H6YWP6kbdvydpRuD0L1gfgz+Wif1J3DVfZXikUkdZClMIqdsrDfxl/XsEeKlIFBgl23A8hpFq9kDVWJXDeHp6JFkyiUVe5rdPL5UABlRYpLPfnjCvhzZ+FJr3QrYTmrjsvYRoHVd5e/GmqrecUKt/jXlS3aAyX+F96pMNv0BxpsUdY5kQrgIjk7jznCu3gnjf/gjG/JhmlEXG/ZB2wbp0BLZlK/hbB4PDbPmT64eNOyPtmnFfpCNbITNQ/7dbqYprjSX2GnyG4aBNrtz8T9TXxT8zuP0un1VNQgs2HoC5veW8qUz2+8joEfNCohYpSe8xjzLEuy4dmPunVFeeFfUOifw3o1QVbCzDIGj2z6F0TgBMY0boYELY44I3bdpZHQmjSw5j7I0kT6oMg4wXropg+58qyLYOTJIDcuTN4Vf5UG3vKghf8ufzr/1C1GXm0iTUO+ru7SbeihSOxNpCwFl2+Gei6OsI4ARJnZgKUM9nEqss2apiW0lRKRp9byok20rDgBg7MF3Jkzw3yEdOeRr3TwccKoa7W2xzjdOMsEaTxe7M6tSPbb32lOhAMIP9coclNV5WAXyH394g0d9Nc0CLNcVDf35Y9S7p3WUt6I9KB7zTxH+rEMz/tsBdIk7aKDNv5gSTplM1fmTX+Wq1gKEg2DkkyWlXJHNH5TXp/cVL2BLMZYkSRuSRQKVykTwOXo7D6481azy5LHb7C3dCyVbRnw546xpGUtQL4B0aXejJ9ghjbZeMFV94RMvjiHRtssSa2Mk6sheR856we2bf9mmrWWy1p0eB6v6bu8kVIuop9G2wk+a2PR4gjWdpDAT1biydw7nKLVSlU167WkAIrNOr1xLtbFhQGRIZ3HQhCaNrHUZNLSYBQyN23OMc860J+50XJhwkjJJrjyU4DNpVZjdfbtgJXPLfbtMTKmImHAAcaV5+JNhrk1Go26TWaVVLgyBWZfAzCVkZ30aBJjaaWXvUGpimyvGL+uxsISZ2XCSx2z2uyGfQMdaOiDN86Qfl1i9K/8iThMi1d19I0alyVZPrzlrMre7rOn2vvpQRjU8CqvFT/6Vd/fsZw8wuaJ7G6rZCSdTc+KEQXxHU+LnHRhcsNS37ece8nOCucuIFPYzdCPXYIuxzQJ8yCMjDMqdoeq82B77NveP9DnxqSeRI6m0PS84FIzgg9yHMRTWA4dmnBVVyKLhgBwAHLmMIiXIZoxlsFd5xTe4C7y6EI98DlsgatJBo54LU/9S2l7UdI6HjkKY2rU7F0orH0jFj0IL5n1ldOn1SsBMFGbeke2fwCKHgQZEYSBKAGyNix9l5g5YO3g4jcjHFAYUi8U27tcZJnA7xMLbtybQpILzpOjMNzrkNe45k1vH1w2opqUTHzFLBkKAMkHcXO+zLJjIQt7fUfwuIFIljziPJK/rt4D97iC2BQrt5hsD6JMwS+wZPw04z/GPVWkVkaJrcQsFzQorBCDJERPIOQBhxyDJbFWqzm3bArDP1opr5R8z+1KJOKs+rcoLf/ai1Ei91B6zU/dFq+7nsMVMM/ggTjqzkN94DoKRPsYcEm/gzx2kiAgQsrRmgodDk3W8WM1UjkX6ewRy4GnJGW886GAVXsL16v4+2Y7MQ5DoG2vJG7MxotmHf62EbRpIUcJoUNgEk5/udzSn8tyAJYFkTwP84jvXDhsNX9/RNtNJb59L3hxSYGLt3wDufKzmMXhlF7Uouc2u6oVHHp41Ve2LR3xAsbbPUAOOWccJyCuxwoELwMBmZK3dEoHRBzmp4HwsQk9ZueF46NybqI2Aonb2hSAs25HuK4fU/Sf+W28/ZDb/SdqpihXf/4BHzliUq45hGVKzgqSAVIASixwoLOMUPRyDErfYeYQnixou2CWrzNMyWnGqLbbbOHM3SfkqTpoABfKkPbIbMMMuPLaqpi6pKGvthQObfl6h4FZBbNm6ti1ZzFMb/YAGM0A5MDu3VSnZqdy9X+f0fq1gybKFlw9bYu70PF1NJB4z+sYJss+q0aWI6xK2ZSUrXCPntczjtEyP+z5OD/n2QNfUyXjBL3DcHZctqGYTu+YCAUyMLLqUE8VU/AUIjvKhHLLPXvazYiDLAP47ZNloT652tXfW0Iq2mAdpJYJcUvAqOn5i4e2q9EQBy74VM7HP6ejcfyp6oE0Uz5buvp3lPwuiz1i94TtrkMmrDT8WUwHSqISdyU+u2KVqt0IZMJYy7BZ7NpfC0L/iIpzzNFmZ/PFP2AguJOTsQK8IEv2Oh8/za6wGy0YHqg0CKjFjs+PJrW3yAelQJmgaC2WoQqAR/oh1yGt5pLhYfj21NgjDGcQ/lY0kV/c5aUx2ThTjV75ie+6fhY0YUsuI9ZQjq2ba/PLAL6fu88NoN9oNcFr6eKoiYzAufOCPw5IlkpZpskL20qLP9a9NRPE+jfzs5WRTqf3PxFUVVa0XFmpieUKV4IbhwfhYAAAAAAAAA="
+  },
+  {
+    "id": "cbt05-45",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 45,
+    "question": "점화코일의 1차코일 저항값이 $20^\\circ\\text{C}$일 때 $5\\,\\Omega$이었다. 작동 시($80^\\circ\\text{C}$)의 저항은? (단, 구리선의 저항온도계수는 $0.004$이다.)",
+    "options": [
+      "$6.20\\,\\Omega$",
+      "$5.32\\,\\Omega$",
+      "$5.24\\,\\Omega$",
+      "$3.80\\,\\Omega$"
+    ],
+    "answer": 0,
+    "formula": "$R_2 = R_1\\{1 + \\alpha(t_2 - t_1)\\}$",
+    "explanation": "$$R_2 = 5 \\times \\{1 + 0.004 \\times 60\\} = 6.20\\,\\Omega$$"
+  },
+  {
+    "id": "cbt05-46",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 46,
+    "question": "점화 지연시간이 $1/800$초인 연료를 사용하여 최고 폭발압력을 $\\text{ATDC } 5^\\circ$에서 발생시키기 위해 TDC 몇 도 전방에서 점화를 해야 하는가? (단, 기관은 $2,500\\text{ rpm}$이다.)",
+    "options": [
+      "$13.7^\\circ$",
+      "$17.9^\\circ$",
+      "$18.7^\\circ$",
+      "$21.7^\\circ$"
+    ],
+    "answer": 0,
+    "formula": "$\\theta_{\\text{지연}} = 6 \\cdot N \\cdot t,\\quad \\theta_{\\text{진각}} = \\theta_{\\text{지연}} - 5^\\circ$",
+    "explanation": "점화 지연 동안 회전각 $= 6 \\times 2500 \\times \\frac{1}{800} = 18.75^\\circ$.\n$\\text{ATDC } 5^\\circ$에 최고압력이 오려면:\n$$18.75^\\circ - 5^\\circ = 13.75^\\circ \\approx 13.7^\\circ\\text{ BTDC}$$"
+  },
+  {
+    "id": "cbt05-47",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 47,
+    "question": "배터리가 탈거된 상태에서 그림과 같이 CAN 통신라인을 점검할 때 화살표 부분이 차체와 접지되었다면 측정되는 저항값은?",
+    "options": [
+      "약 $0\\,\\Omega$",
+      "약 $60\\,\\Omega$",
+      "약 $120\\,\\Omega$",
+      "약 $240\\,\\Omega$"
+    ],
+    "answer": 1,
+    "formula": "$R = \\frac{120 \\times 120}{120 + 120} = 60\\,\\Omega$",
+    "explanation": "배터리가 탈거된 상태에서 CAN-L 한 선만 차체에 접지되어도 CAN-H와 CAN-L 사이의 저항은 $120\\,\\Omega$ 종단저항 2개의 병렬 합성저항인 약 $60\\,\\Omega$으로 측정됩니다.",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "cbt05-48",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 48,
+    "question": "4극 발전기를 $1,800\\text{ rpm}$으로 운전할 경우 이 발전기의 주파수($f$)는 몇 $\\text{Hz}$인가?",
+    "options": [
+      "$120$",
+      "$450$",
+      "$60$",
+      "$50$"
+    ],
+    "answer": 2,
+    "formula": "$f = \\frac{P \\cdot N}{120}$",
+    "explanation": "$$f = \\frac{4 \\times 1800}{120} = 60\\text{ Hz}$$"
+  },
+  {
+    "id": "cbt05-49",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 49,
+    "question": "광도가 $200\\text{ cd}$일 때 거리가 $5\\text{ m}$인 곳의 조도는 몇 $\\text{Lux}$인가?",
+    "options": [
+      "$200$",
+      "$40$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": 2,
+    "formula": "$E = \\frac{I}{r^2}$",
+    "explanation": "$$E = \\frac{200}{5^2} = 8\\text{ Lux}$$"
+  },
+  {
+    "id": "cbt05-50",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 50,
+    "question": "아래 자동차 냉방 사이클에서 ( )의 부품에 대한 설명으로 옳은 것은?\n압축기 → 콘덴서 → ( ) → 팽창밸브 → 증발기 → 압축기",
+    "options": [
+      "냉매 속에 들어 있는 수분을 흡수하고 냉매를 원활하게 공급할 수 있도록 냉매를 저장한다.",
+      "라디에이터 앞에 설치되어 고온고압의 기체상태의 냉매를 응축하여 고온고압의 액체상태의 냉매로 만든다.",
+      "냉매를 증발기에 갑자기 팽창시켜 저온저압의 액체로 만든다.",
+      "차내의 공기를 에바포레이터에 전달하며 냉각된 공기를 차내로 공급한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "괄호 안의 부품은 리시버 드라이어로, 냉매의 수분과 이물질을 제거하고 액체 냉매를 일시 저장합니다."
+  },
+  {
+    "id": "cbt05-51",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 51,
+    "question": "냉방장치에서 자동차 실내의 냉방효과는 어떤 경우에 나타나는가?",
+    "options": [
+      "증발기에서 흡입 열량이 있을 때",
+      "응축기에서 방출 열량이 있을 때",
+      "공급 에너지에 열량의 비가 발생될 때",
+      "압축기에서 공급되는 에너지가 있을 때"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "증발기(에바포레이터)에서 냉매가 기화하며 실내 공기의 열을 흡수할 때 냉방효과가 나타납니다."
+  },
+  {
+    "id": "cbt05-52",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 52,
+    "question": "다음 그림에서 기동 전동기의 구성품 설명으로 틀린 것은?",
+    "options": [
+      "“C”는 풀인(pull in) 코일이다.",
+      "“D”는 홀드인(hold in) 코일이다.",
+      "“E”는 리턴 스프링이다.",
+      "“F”는 전기자(armature)이다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "그림에서 E는 계자 코일(field coil)이며, F가 전기자(A)입니다.",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "cbt05-53",
+    "exam": "CBT 기출복원 5회",
+    "subject": "자동차전기",
+    "num": 53,
+    "question": "레인 센서 방식의 와이퍼 제어 시스템에서 앞 유리의 빗물 양을 감지하기 위한 반도체 소자는?",
+    "options": [
+      "정전압다이오드, 포토다이오드",
+      "정전류다이오드, 발광다이오드",
+      "발광다이오드, 포토다이오드",
+      "포토다이오드, 정류다이오드"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "적외선 발광다이오드(LED)와 수광용 포토다이오드를 사용합니다."
+  },
+  {
+    "id": "cbt05-54",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 54,
+    "question": "$\\text{CO}_2$ 가스 아크 용접 조건의 설명으로 잘못된 것은?",
+    "options": [
+      "용접 전류는 용입량을 결정하는 요인이다.",
+      "아크 전압은 비드 형상을 결정하는 요인이다.",
+      "와이어의 용융 속도는 아크전류에 정비례하여 증가한다.",
+      "와이어의 돌출 길이가 길수록 가스의 보호 효과가 크고 노즐에 스패터(spatter)가 부착되기 쉽다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "와이어 돌출 길이가 너무 길면 보호가스 효과가 떨어지고 아크가 불안정해집니다."
+  },
+  {
+    "id": "cbt05-55",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 55,
+    "question": "색의 3속성을 표기하는 방법은?",
+    "options": [
+      "$L\\; V/A$",
+      "$H\\; V/C$",
+      "$V\\; C/C$",
+      "$K\\; H/C$"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "먼셀 표색계에서 색의 3속성은 색상(Hue), 명도(Value), 채도(Chroma) 순으로 $H\\; V/C$로 표기합니다."
+  },
+  {
+    "id": "cbt05-56",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 56,
+    "question": "도어나 트렁크 리드가 닫혔을 때 본체와 닿는 면을 부드럽게 하기 위한 고무로서 개스킷 식으로 된 부품의 명칭은?",
+    "options": [
+      "웨더 스트립(weather strip)",
+      "그릴(grille)",
+      "몰딩(molding)",
+      "트림(trim)"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "웨더 스트립은 충격 완화, 기밀·방수·방음 역할을 하는 고무 패킹입니다."
+  },
+  {
+    "id": "cbt05-57",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 57,
+    "question": "보수 도장의 상도 도료에 대한 설명으로 가장 거리가 먼 것은?",
+    "options": [
+      "모든 메탈릭 칼라는 투명 작업을 필요로 한다.",
+      "펄 칼라인 경우도 투명 작업이 필요하다.",
+      "최근 펄 칼라의 경우는 2코트뿐만 아니라 3코트 도장 시스템으로도 적용되고 있다.",
+      "모든 솔리드 칼라는 투명으로 도장하지 않는 싱글 스테이지로만 적용이 가능하다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "솔리드 칼라도 내후성과 광택을 높이기 위해 베이스 코트 후 투명(클리어) 코트를 올리는 2코트 시스템을 널리 적용합니다."
+  },
+  {
+    "id": "cbt05-58",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 58,
+    "question": "프레임 파손이나 변형의 원인이라고 볼 수 없는 것은?",
+    "options": [
+      "추돌",
+      "굴러 떨어진 사고",
+      "극단적인 굽힘 모멘트 발생",
+      "장기간의 하중"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "정상 범위 내의 장기간 하중 자체는 프레임 파손·변형의 직접 원인으로 보지 않습니다."
+  },
+  {
+    "id": "cbt05-59",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 59,
+    "question": "자동차 보수 도장에서 메탈릭과 펄(마이카) 도료의 가장 큰 차이점은?",
+    "options": [
+      "불투명 및 반투명으로 인한 색상 및 명암 차이가 있다.",
+      "펄은 빛을 반사하고 투과하지 못한다.",
+      "메탈릭은 입자 크기와는 관계없이 컬러가 같다.",
+      "펄은 불투명하여 은폐력이 좋고 메탈릭은 반투명하여 은폐력이 약하다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "메탈릭(알루미늄)은 불투명해 빛을 반사하고, 펄(마이카)은 반투명해 빛의 반사와 투과·간섭으로 보는 각도에 따라 색상과 명암이 달라집니다."
+  },
+  {
+    "id": "cbt05-60",
+    "exam": "CBT 기출복원 5회",
+    "subject": "차체수리 및 도장",
+    "num": 60,
+    "question": "자동차의 차체 제작 성형은 철금속의 어떤 성질을 이용한 것인가?",
+    "options": [
+      "가공 경화",
+      "소성",
+      "가단성",
+      "탄성"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "프레스 가공으로 강판을 영구 변형시키는 것은 금속의 '소성'을 이용합니다."
+  }
+]
