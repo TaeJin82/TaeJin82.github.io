@@ -1,0 +1,963 @@
+[
+  {
+    "id": "20170305-01",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 1,
+    "question": "GDI 기관에서 고압펌프 고장 시 시동과 관련하여 나타날 수 있는 현상은?",
+    "options": [
+      "시동 불량",
+      "시동 직후 엔진 정지",
+      "시동 및 공회전 정상 유지",
+      "시동이 걸리나 엔진 부조가 발생"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "GDI 기관은 고압펌프가 고장 나더라도 연료탱크 내 저압펌프가 약 5 bar 압력으로 연료를 공급하므로 시동 및 공회전은 정상 유지되나 가속이 불량해집니다."
+  },
+  {
+    "id": "20170305-02",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 2,
+    "question": "가솔린기관의 점화장치에서 독립점화방식과 비교한 동시점화방식의 특징에 대한 설명으로 틀린 것은?",
+    "options": [
+      "시스템 구성이 간단하다.",
+      "점화에너지의 손실이 감소된다.",
+      "점화플러그의 전극소모가 빠르다.",
+      "배기행정에서도 점화 불꽃이 발생한다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "동시점화방식은 압축상사점과 배기상사점 실린더에 동시에 점화하므로 배기행정에서도 불꽃이 튀어 독립점화방식에 비해 점화에너지 손실이 '크고' 전극 소모가 빠릅니다."
+  },
+  {
+    "id": "20170305-03",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 3,
+    "question": "디젤기관의 연소 과정 중 급격히 화염이 전파되는 초기연소 기간은?",
+    "options": [
+      "착화지연 기간",
+      "직접연소 기간",
+      "폭발연소 기간",
+      "후기연소 기간"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "착화지연 기간 동안 분사·축적된 연료가 일시에 착화되어 급격히 화염이 전파되고 압력이 급상승하는 구간을 폭발연소(화염전파) 기간이라고 합니다."
+  },
+  {
+    "id": "20170305-04",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 4,
+    "question": "4행정 사이클 기관의 구조가 스퀘어 스트로크 엔진(square stroke engine)이며, 실제 흡입 공기량이 $1117.5\\text{ cc}$일 때 체적효율은 약 몇 $\\%$인가? (단, 실린더의 수는 $4$개이며, 행정은 $78\\text{ mm}$이다.)",
+    "options": [
+      "$65$",
+      "$70$",
+      "$75$",
+      "$80$"
+    ],
+    "answer": 2,
+    "formula": "$V = \\frac{\\pi}{4} D^2 L Z,\\quad \\eta_v = \\frac{V_a}{V} \\times 100$",
+    "explanation": "스퀘어 엔진이므로 $D = L = 7.8\\text{ cm}$:\n$$V = \\frac{\\pi}{4} \\times 7.8^2 \\times 7.8 \\times 4 \\approx 1490.9\\text{ cc}$$\n$$\\eta_v = \\frac{1117.5}{1490.9} \\times 100 \\approx 75\\%$$"
+  },
+  {
+    "id": "20170305-05",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 5,
+    "question": "기관의 밸브간극 조정에 사용되는 측정 기구는?",
+    "options": [
+      "딥스 게이지",
+      "다이얼 게이지",
+      "시크니스 게이지",
+      "버니어 캘리퍼스"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "밸브 간극(로커암과 밸브 스템 끝 사이 등)의 미세 틈새 측정 및 조정에는 시크니스 게이지(필러 게이지)를 사용합니다."
+  },
+  {
+    "id": "20170305-06",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 6,
+    "question": "4기통 기관에서 실린더 배열 순서로 점화하지 않는 이유 중 틀린 것은?",
+    "options": [
+      "기관의 발생 동력을 크게 한다.",
+      "인접 실린더의 진동을 억제한다.",
+      "기관의 발생 동력을 균등하게 한다.",
+      "크랭크축 회전에 무리가 없도록 한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "점화순서(1-3-4-2 등)를 배열하는 목적은 폭발 간격 균등화, 크랭크축 비틀림 진동 억제, 흡·배기 간섭 방지이며 발생 동력 자체를 크게 하지는 않습니다."
+  },
+  {
+    "id": "20170305-07",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 7,
+    "question": "디젤기관에서 연료 분사펌프의 분류로 틀린 것은?",
+    "options": [
+      "분배식",
+      "플런저식",
+      "독립 펌프식",
+      "축압 분배식"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "디젤 연료 분사펌프는 독립 펌프식(열형), 분배식(VE형), 축압 분배식(커먼레일)으로 분류됩니다."
+  },
+  {
+    "id": "20170305-08",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 8,
+    "question": "가솔린엔진의 전부하 성능곡선도에서 탄성영역에 대한 설명으로 옳은 것은?",
+    "options": [
+      "토크가 증가하는 회전속도에서 최대출력을 발생시키는 회전속도까지의 영역",
+      "연료소비율이 최저가 되는 회전속도에서 최대출력을 발생시키는 회전속도까지의 영역",
+      "최대토크를 발생시키는 회전속도에서 최대출력을 발생시키는 회전속도까지의 영역",
+      "최대토크를 발생시키는 회전속도에서 연료소비율이 최저가 되는 회전속도까지의 영역"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "기관 성능곡선도에서 최대토크 회전속도와 최대출력 회전속도 사이의 구간을 탄성영역(안정운전영역)이라고 합니다."
+  },
+  {
+    "id": "20170305-09",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 9,
+    "question": "인젝터 출력 파형의 설명으로 틀린 것은?",
+    "options": [
+      "a: 전원전압",
+      "b: TR on",
+      "c: 연료분사 시간",
+      "d: 코일감쇄 구간"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "파형에서 d는 접지전압(TR OFF 직전)이며, e가 역기전력(서지전압), f가 코일감쇄 구간입니다.",
+    "image": "data:image/webp;base64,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"
+  },
+  {
+    "id": "20170305-10",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 10,
+    "question": "삼원 촉매 변환기에 대한 설명으로 틀린 것은?",
+    "options": [
+      "산화 및 환원작용을 한다.",
+      "약 $400\\sim 800^\\circ\\text{C}$에서 최적의 효율을 보인다.",
+      "촉매는 엔진에서 가급적 멀리 설치되어야 한다.",
+      "담체에 백금(Pt), 팔라듐(Pd), 로듐(Rh)이 도포되어 있다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "삼원 촉매 변환기는 시동 후 빠르게 활성화 온도에 도달해야 정화효율이 높아지므로 엔진(배기다기관)에 가급적 '가깝게' 설치합니다."
+  },
+  {
+    "id": "20170305-11",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 11,
+    "question": "윤활 장치에서 유압이 낮아지는 원인은?",
+    "options": [
+      "윤활유의 온도가 낮을 때",
+      "윤활유의 점도가 높을 때",
+      "윤활 부분의 마멸량이 과대할 때",
+      "유압 조절 밸브 스프링 장력이 클 때"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "베어링 등 윤활부의 마멸로 오일 간극이 커지면 오일 누출량이 증가하여 유압이 낮아집니다."
+  },
+  {
+    "id": "20170305-12",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 12,
+    "question": "전자제어 가솔린기관의 연료계통에서 기관 정지 시 연료압력을 유지시키는 밸브는?",
+    "options": [
+      "체크 밸브",
+      "니들 밸브",
+      "릴리프 밸브",
+      "딜리버리 밸브"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "연료펌프 출구에 설치된 체크 밸브는 기관 정지 시 연료의 역류를 차단해 연료 라인의 잔압을 유지함으로써 재시동성을 높이고 베이퍼 록을 방지합니다."
+  },
+  {
+    "id": "20170305-13",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 13,
+    "question": "기관의 연소에서 공연비란 무엇인가?",
+    "options": [
+      "흡입공기량과 연료체적의 비",
+      "배기가스 중에 포함된 산소의 비",
+      "배기가스 체적과 연료량의 비",
+      "흡입공기량과 연료량의 중량비"
+    ],
+    "answer": 3,
+    "formula": "$A/F = \\frac{\\text{흡입공기 중량}}{\\text{연료 중량}}$",
+    "explanation": "공연비는 흡입공기량과 연료량의 중량비(질량비)입니다."
+  },
+  {
+    "id": "20170305-14",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 14,
+    "question": "실린더 내경 $7\\text{ cm}$, 크랭크 축 회전반경 $4.2\\text{ cm}$, 실린더 수가 $4$개인 가솔린엔진의 총 배기량은 약 몇 $\\text{cc}$인가?",
+    "options": [
+      "약 $646.5$",
+      "약 $1092.4$",
+      "약 $1293.1$",
+      "약 $1346.5$"
+    ],
+    "answer": 2,
+    "formula": "$L = 2r,\\quad V = \\frac{\\pi}{4} D^2 L Z$",
+    "explanation": "행정 $L = 2 \\times 4.2 = 8.4\\text{ cm}$이므로:\n$$V = \\frac{\\pi}{4} \\times 7^2 \\times 8.4 \\times 4 \\approx 1293.1\\text{ cc}$$"
+  },
+  {
+    "id": "20170305-15",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 15,
+    "question": "가솔린엔진의 가변흡기장치(variable induction control system)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "엔진 회전수와 엔진 부하에 따라 밸브 오버랩을 변화시킨다.",
+      "엔진 회전수와 엔진 부하에 따라 흡기다기관의 길이를 변화시킨다.",
+      "엔진 고속회전 시 흡기다기관의 길이를 길게 하여 흡입저항을 줄인다.",
+      "엔진 중속회전 시 흡기다기관의 길이를 짧게 하여 관성 과급효과를 얻는다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "가변흡기장치(VIS)는 중·저속 시 흡기 통로를 길게 해 관성 과급효과(토크 향상)를 얻고, 고속 시 통로를 짧게 해 흡입저항을 줄여 출력을 높입니다."
+  },
+  {
+    "id": "20170305-16",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 16,
+    "question": "산화 지르코니아 산소센서 점검에 관한 내용으로 틀린 것은?",
+    "options": [
+      "엔진을 충분히 웜업 시킨 후 점검한다.",
+      "디지털 회로시험기를 사용하여 점검한다.",
+      "엔진 회전수에 따른 저항값의 변화를 측정한다.",
+      "히티드(heated) 산소센서의 경우 히터 전원 공급도 점검한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "지르코니아 산소센서는 기전력 발생 소자이므로 저항값이 아니라 '출력 전압(약 0.1~0.9V)'의 변화를 측정합니다."
+  },
+  {
+    "id": "20170305-17",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 17,
+    "question": "내연기관에서의 열손실이 냉각손실은 $30\\%$, 배기 및 복사에 의한 열손실은 $26\\%$이다. 기계효율이 $80\\%$라면 정미효율은?",
+    "options": [
+      "$30.7\\%$",
+      "$35.2\\%$",
+      "$40.8\\%$",
+      "$45.7\\%$"
+    ],
+    "answer": 1,
+    "formula": "$\\eta_e = \\{100 - (\\text{냉각손실} + \\text{배기·복사손실})\\} \\times \\eta_m$",
+    "explanation": "도시열효율 $= 100 - (30 + 26) = 44\\%$이므로 정미열효율은:\n$$\\eta_e = 44\\% \\times 0.8 = 35.2\\%$$"
+  },
+  {
+    "id": "20170305-18",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차엔진",
+    "num": 18,
+    "question": "LPI(Liquified Petroleum Injection) 연료장치의 구성품이 아닌 것은?",
+    "options": [
+      "가스 온도 센서",
+      "과류 방지 밸브",
+      "펌프 구동 드라이브",
+      "메인 듀티 솔레노이드 밸브"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "메인 듀티 솔레노이드 밸브는 구형 기화기(믹서) 방식 LPG 차량의 구성품입니다."
+  },
+  {
+    "id": "20170305-19",
+    "exam": "2017년 03월 05일",
+    "subject": "공업경영",
+    "num": 19,
+    "question": "설비배치 및 개선의 목적을 설명한 내용으로 가장 관계가 먼 것은?",
+    "options": [
+      "재공품의 증가",
+      "설비투자의 최소화",
+      "이동거리의 감소",
+      "작업자 부하 평준화"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "설비배치 개선의 목적은 재공품의 '감소', 이동거리 단축, 설비투자 최소화, 작업자 부하 평준화입니다."
+  },
+  {
+    "id": "20170305-20",
+    "exam": "2017년 03월 05일",
+    "subject": "공업경영",
+    "num": 20,
+    "question": "워크 샘플링에 관한 설명 중 틀린 것은?",
+    "options": [
+      "워크 샘플링은 일명 스냅리딩(Snap Reading)이라 불린다.",
+      "워크 샘플링은 스톱워치를 사용하여 관측대상을 순간적으로 관측하는 것이다.",
+      "워크 샘플링은 영국의 통계학자 L.H.C. Tippet가 가동률 조사를 위해 창안한 것이다.",
+      "워크 샘플링은 사람의 상태나 기계의 가동상태 및 작업의 종류 등을 순간적으로 관측하는 것이다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "워크 샘플링은 스톱워치를 사용하지 않고 랜덤한 시각에 대상을 순간적으로 관측해 통계적으로 비율을 추정하는 기법입니다."
+  },
+  {
+    "id": "20170305-21",
+    "exam": "2017년 03월 05일",
+    "subject": "공업경영",
+    "num": 21,
+    "question": "검사의 종류 중 검사공정에 의한 분류에 해당되지 않는 것은?",
+    "options": [
+      "수입검사",
+      "출하검사",
+      "출장검사",
+      "공정검사"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "출장검사는 검사 '장소'에 의한 분류(정위치검사, 순회검사, 출장검사)에 해당합니다."
+  },
+  {
+    "id": "20170305-22",
+    "exam": "2017년 03월 05일",
+    "subject": "공업경영",
+    "num": 22,
+    "question": "부적합품률이 $20\\%$인 공정에서 생산되는 제품을 매 시간 $10$개씩 샘플링 검사하여 공정을 관리하려고 한다. 이때 측정되는 시료의 부적합품 수에 대한 기대값과 분산은 약 얼마인가?",
+    "options": [
+      "기대값: $1.6$, 분산: $1.3$",
+      "기대값: $1.6$, 분산: $1.6$",
+      "기대값: $2.0$, 분산: $1.3$",
+      "기대값: $2.0$, 분산: $1.6$"
+    ],
+    "answer": 3,
+    "formula": "$E(X) = np,\\quad V(X) = np(1-p)$",
+    "explanation": "$n=10, p=0.2$를 대입하면:\n$$E(X) = 10 \\times 0.2 = 2.0$$\n$$V(X) = 10 \\times 0.2 \\times (1 - 0.2) = 1.6$$"
+  },
+  {
+    "id": "20170305-23",
+    "exam": "2017년 03월 05일",
+    "subject": "공업경영",
+    "num": 23,
+    "question": "$3\\sigma$ 법의 $\\bar{X}$ 관리도에서 공정이 관리상태에 있는데도 불구하고 관리상태가 아니라고 판정하는 제1종 과오는 약 몇 $\\%$인가?",
+    "options": [
+      "$0.27$",
+      "$0.54$",
+      "$1.0$",
+      "$1.2$"
+    ],
+    "answer": 0,
+    "formula": "$\\alpha = (1 - 0.9973) \\times 100 = 0.27\\%$",
+    "explanation": "정규분포에서 $\\mu \\pm 3\\sigma$ 구간 내에 포함될 확률이 $99.73\\%$이므로, 관리한계 밖으로 벗어날 제1종 과오 확률은 $0.27\\%$입니다."
+  },
+  {
+    "id": "20170305-24",
+    "exam": "2017년 03월 05일",
+    "subject": "공업경영",
+    "num": 24,
+    "question": "설비보전조직 중 지역보전(area maintenance)의 장·단점에 해당하지 않는 것은?",
+    "options": [
+      "현장 왕복 시간이 증가한다.",
+      "조업요원과 지역보전요원과의 관계가 밀접해진다.",
+      "보전요원이 현장에 있으므로 생산 본위가 되며 생산의욕을 가진다.",
+      "같은 사람이 같은 설비를 담당하므로 설비를 잘 알며 충분한 서비스를 할 수 있다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "지역보전은 보전요원이 작업 현장 인근에 배치되므로 현장 왕복 시간이 '감소'합니다."
+  },
+  {
+    "id": "20170305-25",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 25,
+    "question": "하이드로 플래닝(hydro planing) 현상의 예방책으로 옳은 것은?",
+    "options": [
+      "타이어 패턴은 가능한 한 러그형을 채택한다.",
+      "앞보다 뒤를 더 무겁게 적재하고 고속 주행한다.",
+      "공기압을 규정값으로 하고, 주행 속도를 감소시킨다.",
+      "타이어 접지면적을 넓히기 위해 압력을 규정값보다 낮춘다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "수막현상(하이드로 플래닝) 예방을 위해 공기압을 규정값(또는 약간 높게) 유지하고, 주행속도를 낮추며 배수성이 좋은 리브 패턴 타이어를 사용합니다."
+  },
+  {
+    "id": "20170305-26",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 26,
+    "question": "사이드슬립 시험기로 측정한 결과 왼쪽바퀴가 바깥쪽으로 $6\\text{ mm/m}$이고, 오른쪽 바퀴는 안쪽으로 $8\\text{ mm/m}$이었을 때 슬립량은?",
+    "options": [
+      "안쪽으로 $1\\text{ mm/m}$",
+      "안쪽으로 $2\\text{ mm/m}$",
+      "바깥쪽으로 $1\\text{ mm/m}$",
+      "바깥쪽으로 $2\\text{ mm/m}$"
+    ],
+    "answer": 0,
+    "formula": "$S = \\frac{(+6) + (-8)}{2} = -1\\text{ mm/m}$",
+    "explanation": "바깥쪽 $(+6)$, 안쪽 $(-8)$의 평균을 구하면 $-1\\text{ mm/m}$, 즉 안쪽(IN)으로 $1\\text{ mm/m}$입니다."
+  },
+  {
+    "id": "20170305-27",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 27,
+    "question": "질량 $1200\\text{ kg}$의 자동차가 주행속도 $60\\text{ km/h}$에서 제동 정차하였다. 제동감속도가 $6\\text{ m/s}^2$일 때 브레이크 일과 브레이크 출력은?",
+    "options": [
+      "약 $166665\\text{ N}\\cdot\\text{m}$, 약 $60\\text{ kW}$",
+      "약 $196000\\text{ N}\\cdot\\text{m}$, 약 $25\\text{ kW}$",
+      "약 $333300\\text{ N}\\cdot\\text{m}$, 약 $75\\text{ kW}$",
+      "약 $369630\\text{ N}\\cdot\\text{m}$, 약 $100\\text{ kW}$"
+    ],
+    "answer": 0,
+    "formula": "$W = \\frac{1}{2}mv^2,\\quad t = \\frac{v}{a},\\quad P = \\frac{W}{t}$",
+    "explanation": "속도 $v = \\frac{60}{3.6} = 16.667\\text{ m/s}$:\n- 브레이크 일(운동에너지): $W = \\frac{1}{2} \\times 1200 \\times (16.667)^2 \\approx 166,667\\text{ N}\\cdot\\text{m}$\n- 정지 시간: $t = \\frac{16.667}{6} \\approx 2.778\\text{ s}$\n- 브레이크 출력: $P = \\frac{166667}{2.778} \\approx 60,000\\text{ W} = 60\\text{ kW}$"
+  },
+  {
+    "id": "20170305-28",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 28,
+    "question": "조향각을 일정하게 유지하고 차의 주행 속도를 증가시켰을 때 선회 반경이 커지는 현상은?",
+    "options": [
+      "오버 스티어링",
+      "언더 스티어링",
+      "뉴트럴 스티어링",
+      "리버스 스티어링"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "속도가 증가할수록 선회 반경이 커져 바깥쪽으로 밀리는 조향 특성을 언더 스티어링이라고 합니다."
+  },
+  {
+    "id": "20170305-29",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 29,
+    "question": "전자제어 제동장치(ABS)에서 제동력이 최대가 되는 슬립률은 일반적으로 약 몇 $\\%$인가?",
+    "options": [
+      "$15\\sim 20\\%$",
+      "$35\\sim 40\\%$",
+      "$55\\sim 60\\%$",
+      "$75\\sim 80\\%$"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "타이어의 제동력 계수와 횡력(조향성)이 동시에 최적으로 유지되는 ABS 제어 슬립률 구간은 약 $15\\sim 20\\%$입니다."
+  },
+  {
+    "id": "20170305-30",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 30,
+    "question": "자동차의 주행저항에 해당되지 않는 것은?",
+    "options": [
+      "구름저항",
+      "등판저항",
+      "공기저항",
+      "구동저항"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "자동차의 4대 주행저항은 구름저항, 공기저항, 등판(구배)저항, 가속저항입니다. 구동저항은 해당하지 않습니다."
+  },
+  {
+    "id": "20170305-31",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 31,
+    "question": "공기식 제동장치 차량에서 총 제동력 $4900\\text{ N}$, 자동차 질량 $1800\\text{ kg}$, 브레이크 공기압력 $7.0\\text{ bar}$, 블록킹 한계압력 $4.5\\text{ bar}$, 초기압력 $0.4\\text{ bar}$인 경우의 제동률은?",
+    "options": [
+      "약 $23.6\\%$",
+      "약 $44.7\\%$",
+      "약 $53.9\\%$",
+      "약 $60.4\\%$"
+    ],
+    "answer": 1,
+    "formula": "$Z = \\frac{(P_1 - P_0) \\cdot F}{(P_2 - P_0) \\cdot m g} \\times 100$",
+    "explanation": "$$Z = \\frac{(7.0 - 0.4) \\times 4900}{(4.5 - 0.4) \\times 1800 \\times 9.8} \\times 100 = \\frac{32340}{72324} \\times 100 \\approx 44.7\\%$$"
+  },
+  {
+    "id": "20170305-32",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 32,
+    "question": "앞 현가장치에서 차축식과 비교한 독립현가식의 특징으로 틀린 것은?",
+    "options": [
+      "승차감이 좋다.",
+      "타이어와 노면의 접지성이 좋다.",
+      "유연한 섀시 스프링을 사용할 수 있다.",
+      "차륜의 상하 운동에 의한 휠 얼라인먼트의 변화가 적다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "독립현가식은 차축식에 비해 바퀴 상하 운동 시 윤거와 휠 얼라인먼트 변화가 큽니다."
+  },
+  {
+    "id": "20170305-33",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 33,
+    "question": "자동차 및 자동차부품의 성능과 기준에 관한 규칙에 따른 주제동장치의 급제동정지거리 및 조작력 기준에서 최고속도 $80\\text{ km/h}$ 이상의 자동차 제동속도는?",
+    "options": [
+      "$25\\text{ km/h}$",
+      "$35\\text{ km/h}$",
+      "$50\\text{ km/h}$",
+      "당해 자동차의 최고속도"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "안전기준상 최고속도 $80\\text{ km/h}$ 이상 자동차의 제동초속도는 $50\\text{ km/h}$(정지거리 $22\\text{ m}$ 이하)입니다."
+  },
+  {
+    "id": "20170305-34",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 34,
+    "question": "거버너 방식의 자동변속기 차량에서 거버너 압력은?",
+    "options": [
+      "자동차의 주행 속도에 비례한다.",
+      "자동차의 주행 속도에 반비례한다.",
+      "스로틀 밸브 열림 각도에 비례한다.",
+      "스로틀 밸브 열림 각도에 반비례한다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "거버너 밸브는 변속기 출력축에 설치되어 차량 주행속도(출력축 회전속도)에 비례하는 유압을 발생시킵니다."
+  },
+  {
+    "id": "20170305-35",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 35,
+    "question": "자동변속기와 비교 시 무단변속기(CVT)의 장점으로 옳은 것은?",
+    "options": [
+      "변속 충격이 전혀 없어 승차감이 향상된다.",
+      "변속 시 엔진 토크를 감소시켜 연비가 향상된다.",
+      "자동차 주행속도와 상관없이 엔진을 최저연비 상태로 제어할 수 있다.",
+      "엔진을 최대 출력 상태로 지속적으로 제어할 수 있어 가속성이 우수하다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "CVT는 단수 구분 없이 연속적으로 변속비를 바꾸므로 변속 충격이 전혀 없어 승차감이 뛰어납니다."
+  },
+  {
+    "id": "20170305-36",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 36,
+    "question": "전자제어 제동장치(ABS)에 대한 설명으로 틀린 것은?",
+    "options": [
+      "고장 발생 시 전자제어 진단기기를 이용하여 고장 내용을 알 수 있다.",
+      "경고등 점등 시 ABS 시스템은 정상 작동하지 않지만, 통상적인 브레이크 작동은 유지된다.",
+      "미끄러운 노면에서 급제동 시 페달의 진동이 느껴진다면 ABS 시스템을 반드시 점검토록 한다.",
+      "주행 중 ABS 제어모듈은 항상 각 부를 모니터링하고 있으며, 고장 발생 시 경고등을 점등시킨다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "미끄러운 노면에서 급제동 시 브레이크 페달에 진동(킥백)이 느껴지는 것은 ABS 유압 모듈레이터가 정상 작동하고 있다는 신호입니다."
+  },
+  {
+    "id": "20170305-37",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 37,
+    "question": "전동식 동력조향장치의 제어방법 및 특성에 대한 설명으로 틀린 것은?",
+    "options": [
+      "주차 또는 저속주행 시에는 조향력이 가볍게 제어된다.",
+      "전동모터의 구동력은 조향 휠을 조작하는 토크에 비례한다.",
+      "전동모터에 가해지는 전류의 세기는 엔진 회전수에 비례한다.",
+      "시스템 고장 시 계기판에 경고등이 켜지도록 경고등 제어를 한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "전동식 동력조향장치(MDPS)는 엔진 회전수가 아니라 '차속'과 '조향 토크'에 따라 전동모터 전류를 제어합니다."
+  },
+  {
+    "id": "20170305-38",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 38,
+    "question": "자동변속기에서 토크 컨버터의 토크 변환율이 최대가 될 때는?",
+    "options": [
+      "터빈이 펌프의 $1/3$ 회전할 때",
+      "터빈이 펌프의 $1/2$ 회전할 때",
+      "터빈이 정지 상태에서 회전하려고 할 때",
+      "펌프와 터빈의 회전속도가 거의 같아졌을 때"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "토크 컨버터는 펌프가 회전하고 터빈이 정지해 있는 상태(속도비 0, 스톨 포인트)에서 토크 변환율(토크비)이 최대가 됩니다."
+  },
+  {
+    "id": "20170305-39",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 39,
+    "question": "입력축, 부축, 출력축으로 구성된 수동 변속기에서 변속비에 대한 설명으로 옳은 것은?",
+    "options": [
+      "부축기어 잇수 / 입력축기어 잇수",
+      "출력축 회전속도 / 엔진 회전속도",
+      "변속비가 1보다 작을 때는 감속이 된다.",
+      "변속비가 1일 때 구동축과 피동축의 회전속도는 같다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "변속비가 1이면 입력축(구동축)과 출력축(피동축)의 회전속도가 같은 직결 상태입니다."
+  },
+  {
+    "id": "20170305-40",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 40,
+    "question": "휠 얼라인먼트 요소 중 캠버에 대한 설명으로 틀린 것은?",
+    "options": [
+      "부(-)의 캠버는 선회 시 코너링 포스를 증가시킨다.",
+      "캠버는 핸들의 복원력을 좋게 하고 차축의 휨을 방지한다.",
+      "정(+)의 캠버란 차륜 중심선의 위쪽이 안으로 기울어진 상태를 말한다.",
+      "정면에서 보았을 때 차륜 중심선이 수직선에 대해 경사되어 있는 상태를 말한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "정(+)의 캠버는 바퀴 위쪽이 '바깥쪽'으로 기울어진 상태이며, 안쪽으로 기울어진 상태가 부(-)의 캠버입니다."
+  },
+  {
+    "id": "20170305-41",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 41,
+    "question": "자동차 드라이브 라인 중 등속 조인트의 종류가 아닌 것은?",
+    "options": [
+      "트랙터형(tractor type)",
+      "파르빌레형(parville type)",
+      "벤딕스 와이스형(bendix weiss type)",
+      "훅 조인트형(hooks joint type)"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "훅(Hooke's) 조인트(십자형 자재이음)는 교차각에 따라 회전속도 변동이 생기는 '부등속 조인트'입니다."
+  },
+  {
+    "id": "20170305-42",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 42,
+    "question": "공기식 전자제어 현가장치(ECS)에서 사용되는 센서 종류와 관계가 없는 것은?",
+    "options": [
+      "차고센서",
+      "차속센서",
+      "오일 압력센서",
+      "조향 휠 각도센서"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "공기식 ECS는 차고센서, 차속센서, 조향각센서, G센서, 공기압력 스위치 등을 사용하며 오일 압력센서와는 무관합니다."
+  },
+  {
+    "id": "20170305-43",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차섀시",
+    "num": 43,
+    "question": "에어백 시스템에서 제어 모듈의 주요 기능이 아닌 것은?",
+    "options": [
+      "고장 발생 시 자기 진단 기능",
+      "고장 발생 시 경고등 점등 기능",
+      "충돌 시 긴급 제동 시스템 작동 기능",
+      "축전지 파손에 대비한 비상전원 확보 기능"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "에어백 제어 모듈은 자기진단, 경고등 점등, 비상전원(백업 콘덴서) 및 승압 기능을 수행하며 긴급 제동 기능은 없습니다."
+  },
+  {
+    "id": "20170305-44",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 44,
+    "question": "무보수(MF) 축전지의 특징이 아닌 것은?",
+    "options": [
+      "자기 방전이 적다.",
+      "장시간 보존할 수 있다.",
+      "증류수를 보충할 필요가 없다.",
+      "격자의 재질을 납과 고안티몬 합금으로 개선하였다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "MF 배터리는 자기방전과 수분 증발을 억제하기 위해 납-칼슘 합금 또는 저안티몬 합금 격자를 사용합니다."
+  },
+  {
+    "id": "20170305-45",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 45,
+    "question": "전기회로에서 접촉 저항을 감소시키는 방법 중 틀린 것은?",
+    "options": [
+      "단자에 도금을 한다.",
+      "접촉 압력을 증가시킨다.",
+      "접촉 면적을 감소시킨다.",
+      "접촉 부위의 이물질을 제거한다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "접촉 저항을 줄이려면 접촉 면적을 '크게' 하고 접촉 압력을 높이며 이물질을 제거하거나 단자 도금을 합니다."
+  },
+  {
+    "id": "20170305-46",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 46,
+    "question": "기동전동기의 정류자에 대한 설명으로 틀린 것은?",
+    "options": [
+      "정류자편은 각각 절연하여 원형으로 결합한 것이다.",
+      "정류자편 사이에는 $1\\text{ mm}$ 정도의 두꺼운 운모판이 삽입되어 있다.",
+      "원심력에 의해 튀어나오지 않도록 V형 운모와 V형 클램프 링으로 고정되어 있다.",
+      "운모판은 브러시와의 접촉 불량을 방지하기 위해 정류자편의 표면보다 높게 설치되어 있다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "운모판은 브러시 편마모와 접촉 불량을 방지하기 위해 정류자편 표면보다 약 $0.5\\sim 0.8\\text{ mm}$ '낮게' 깎아(언더 컷) 설치합니다."
+  },
+  {
+    "id": "20170305-47",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 47,
+    "question": "차량 충돌 시 피해 경감기술 및 장치를 나열한 것이다. 거리가 먼 것은?",
+    "options": [
+      "탑승자 보호 기술",
+      "보행자 피해 경감 장치",
+      "충돌 시 충격 흡수 차체 구조",
+      "충돌 시 도어 록(door lock) 해제 장치"
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "충돌 시 도어 록 해제 장치는 충돌 사고 '이후' 탑승자의 안전한 탈출과 구조를 돕는 사후 안전장치입니다."
+  },
+  {
+    "id": "20170305-48",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 48,
+    "question": "차내 통신 시스템 중 플렉스레이(FlexRay) 배선에서의 전압수준으로 틀린 것은?",
+    "options": [
+      "BP(Bus Plus) 라인 데이터 미전송 시 전압은 $2.5\\text{ V}$이다.",
+      "BM(Bus Minus) 라인 데이터 미전송 시 전압은 $2.5\\text{ V}$이다.",
+      "BP(Bus Plus) 라인에서 값이 1인 비트(Bit)가 전송 시 전압은 $3.0\\text{ V}$에서 $3.5\\text{ V}$로 상승하고, 0인 비트가 전송되면 $1.5\\text{ V}$에서 $2.0\\text{ V}$로 하강한다.",
+      "BM(Bus Minus) 라인에서 값이 1인 비트가 전송되면 전압은 $3.5\\text{ V}$에서 $5.0\\text{ V}$로 상승하고, 0인 비트가 전송되면 $2.5\\text{ V}$에서 $1.5\\text{ V}$로 하강한다."
+    ],
+    "answer": 3,
+    "formula": "",
+    "explanation": "FlexRay에서 BM 라인은 BP와 대칭으로 동작해 1 전송 시 $1.5\\sim 2.0\\text{ V}$로 하강하고, 0 전송 시 $3.0\\sim 3.5\\text{ V}$로 상승합니다."
+  },
+  {
+    "id": "20170305-49",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 49,
+    "question": "기전력이 $2\\text{ V}$이고 내부저항이 $1\\,\\Omega$인 축전지 $15$개를 직렬로 연결하고, 끝단에 $5\\,\\Omega$의 외부저항을 접속했을 때 회로에 흐르는 전류는?",
+    "options": [
+      "$1\\text{ A}$",
+      "$1.5\\text{ A}$",
+      "$2\\text{ A}$",
+      "$2.5\\text{ A}$"
+    ],
+    "answer": 1,
+    "formula": "$I = \\frac{n E}{n r + R}$",
+    "explanation": "전체 기전력 $E_{\\text{총}} = 2 \\times 15 = 30\\text{ V}$, 전체 저항 $R_{\\text{총}} = (1 \\times 15) + 5 = 20\\,\\Omega$이므로:\n$$I = \\frac{30}{20} = 1.5\\text{ A}$$"
+  },
+  {
+    "id": "20170305-50",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 50,
+    "question": "계기장치에서 미터(meter)의 고장현상별 점검 내용으로 틀린 것은?",
+    "options": [
+      "지침 고정 - 미터부의 공급전원 점검",
+      "지시값 상이 - 입력신호선의 접촉 불량 점검",
+      "지침 떨림 - 센더(sender)부의 전원전압 점검",
+      "지침 고정 - 센더(sender)부의 입력신호선 단선 점검"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "지침 떨림은 계기 스프링 불량이나 센더부 접촉 불량 점검 사항이며, 전원전압 불량은 지침 고정·미작동 원인입니다."
+  },
+  {
+    "id": "20170305-51",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 51,
+    "question": "냉동사이클 중에서 냉매의 압력이 가장 낮을 때는?",
+    "options": [
+      "응축기를 지난 후",
+      "압축기를 지난 후",
+      "팽창밸브를 지난 후",
+      "리시버 드라이어를 지난 후"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "고온·고압 액체 냉매가 팽창밸브를 통과하면서 급격히 팽창(교축)되어 저온·저압 상태가 됩니다."
+  },
+  {
+    "id": "20170305-52",
+    "exam": "2017년 03월 05일",
+    "subject": "자동차전기",
+    "num": 52,
+    "question": "교류 발전기 조정기에 대한 설명으로 맞는 것은?",
+    "options": [
+      "트랜지스터만 제어하면 된다.",
+      "전류 조정기만 제어하면 된다.",
+      "전압 조정기만 제어하면 된다.",
+      "컷 아웃 릴레이만 제어하면 된다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "교류 발전기는 스테이터 자체의 자기 인덕턴스로 전류가 자동 제한되고 다이오드가 역류를 방지하므로 '전압 조정기'만 필요합니다."
+  },
+  {
+    "id": "20170305-53",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 53,
+    "question": "저항 용접의 종류가 아닌 것은?",
+    "options": [
+      "스폿 용접",
+      "프로젝션 용접",
+      "미그 용접",
+      "심 용접"
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "미그(MIG) 용접은 불활성 가스 아크 용접(융접)이며, 스폿·심·프로젝션 용접은 전기저항 용접(압접)입니다."
+  },
+  {
+    "id": "20170305-54",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 54,
+    "question": "자동차 보수용 상도 도료에 대한 설명으로 틀린 것은?",
+    "options": [
+      "자동차 보수도장에는 일반적으로 저온 건조형 또는 자연 건조형 도료가 사용된다.",
+      "자동차 보수용 도료의 품질은 모든 면에서 신차 도료보다 못하다.",
+      "자동차 보수도장용으로 우레탄 도료가 있다.",
+      "자동차 보수도장용으로 수용성 도료가 있다."
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "자동차 보수용 상도 도료는 신차 도료와 동등하거나 그 이상의 내후성·광택·품질 성능을 갖추도록 제조됩니다."
+  },
+  {
+    "id": "20170305-55",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 55,
+    "question": "퍼티와 경화제에 대한 설명으로 틀린 것은?",
+    "options": [
+      "경화제의 양에 관계없이 건조속도가 일정하다.",
+      "경화제는 인체에 해롭기 때문에 취급에 주의한다.",
+      "주제와 경화제의 혼합이 충분하지 않을 때는 결함이 발생한다.",
+      "주제와 경화제는 $100 : 1\\sim 3$ 정도의 무게비로 혼합하는 것이 바람직하다."
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "경화제 혼합 비율이 규정과 다르면 건조속도가 크게 변하고, 경화 불량·변색(블리딩)·크랙 등의 결함이 발생합니다."
+  },
+  {
+    "id": "20170305-56",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 56,
+    "question": "조색의 기본원칙으로 틀린 것은?",
+    "options": [
+      "도료를 혼합하면 명도 또는 채도가 낮아진다.",
+      "보색 관계에 있는 색을 혼합하면 회색이 된다.",
+      "색상환에서 주변 색을 혼합하면 채도가 낮아진다.",
+      "혼합하는 색이 많으면 많을수록 회색에 접근하게 된다."
+    ],
+    "answer": 2,
+    "formula": "",
+    "explanation": "색상환에서 멀리 떨어진 보색을 섞을 때 채도가 크게 낮아지며, 가까운 주변(유사) 색을 혼합하면 채도 저하가 적고 선명합니다."
+  },
+  {
+    "id": "20170305-57",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 57,
+    "question": "도막 결함 중 흐름현상의 원인이 아닌 것은?",
+    "options": [
+      "하절기에 동절기 경화제를 사용했을 때",
+      "지건성 희석제를 과량 사용했을 때",
+      "한 번에 너무 두껍게 도장했을 때",
+      "플래시 타임을 적게 주었을 때"
+    ],
+    "answer": 0,
+    "formula": "",
+    "explanation": "하절기에 반응이 빠른 동절기(속건성) 경화제를 사용하면 건조가 너무 빨라 흐름(sagging)이 아니라 핀홀·오렌지 필 등이 발생합니다."
+  },
+  {
+    "id": "20170305-58",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 58,
+    "question": "바디 패널의 프레스 라인 부위를 수정할 때 사용하는 수공구로 가장 적절한 것은?",
+    "options": [
+      "해머, 스크래퍼",
+      "해머, 판금 정",
+      "돌리, 주걱",
+      "돌리, 정반"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "바디 패널의 각진 프레스 라인(캐릭터 라인)을 정교하게 살려 수정할 때는 해머와 판금 정(치즐)을 함께 사용합니다."
+  },
+  {
+    "id": "20170305-59",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 59,
+    "question": "자동차 차체의 구성품 중 알루미늄 합금을 사용하지 않는 것은?",
+    "options": [
+      "후드",
+      "도어 트림",
+      "펜더",
+      "트렁크"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "도어 트림은 실내 내장 마감재로 주로 합성수지(플라스틱), 직물, 가죽 등으로 제작됩니다."
+  },
+  {
+    "id": "20170305-60",
+    "exam": "2017년 03월 05일",
+    "subject": "차체수리 및 도장",
+    "num": 60,
+    "question": "자동차의 차체 제작 성형은 철금속의 어떤 성질을 이용한 것인가?",
+    "options": [
+      "가공 경화",
+      "소성",
+      "가단성",
+      "탄성"
+    ],
+    "answer": 1,
+    "formula": "",
+    "explanation": "프레스로 강판에 외력을 가해 원하는 형상으로 영구 변형시키는 성형 공정은 금속의 '소성'을 이용합니다."
+  }
+]
